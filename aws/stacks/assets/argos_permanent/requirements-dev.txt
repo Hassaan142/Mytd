@@ -5,5 +5,5 @@ cryptography==42.0.5
 paho-mqtt==1.6.1
 pydantic_core==2.10.1
 sentry-sdk==1.32.0
-track-counting @ git+https://github.com/DataCollectGmbH/track-counting.git@b96c2fb74a80e8f3ae07ba6f06757fcb1121a693
+track-counting
 typing_extensions==4.8.0
