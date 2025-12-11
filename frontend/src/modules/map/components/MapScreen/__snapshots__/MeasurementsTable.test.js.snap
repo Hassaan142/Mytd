@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<table
+  className="ui selectable sortable table"
+>
+  <thead
+    className=""
+  >
+    <tr
+      className=""
+    >
+      <th
+        className="center aligned"
+        colSpan={2}
+        onClick={[Function]}
+        style={
+          Object {
+            "borderLeft": "0px",
+          }
+        }
+      >
+        Location
+      </th>
+      <th
+        className="center aligned"
+        colSpan={2}
+        onClick={[Function]}
+        style={
+          Object {
+            "borderLeft": "0px",
+          }
+        }
+      >
+        Measurement date
+      </th>
+    </tr>
+  </thead>
+  <tbody
+    className=""
+  />
+</table>
+`;

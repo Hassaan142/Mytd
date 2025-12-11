@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<button
+  className="ui basic icon positive left labeled button"
+  onClick={[Function]}
+  type="submit"
+>
+  <i
+    aria-hidden="true"
+    className="checkmark icon"
+    onClick={[Function]}
+  />
+  Save
+</button>
+`;

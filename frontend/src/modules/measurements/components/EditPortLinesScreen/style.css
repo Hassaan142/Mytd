@@ -1,0 +1,59 @@
+.portline-wrapper {
+    align-items: center;
+}
+
+.portline-options-container {
+    position: relative;
+    margin: 64px 0;
+}
+
+.portline-options-container .checkbox-field {
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+.portline-options-container .checkbox-field div:first-child {
+    margin-right: 8px;
+}
+
+.form_error {
+    margin-bottom: 10px;
+}
+
+.track-controls-base {
+    margin-bottom: 16px;
+    width: 100%
+}
+
+.track-controls-base .track-controls-wrapper {
+    margin-top: 16px
+}
+
+.track-controls-base .track-controls-wrapper .track-controls-holder {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.track-controls-base .track-controls-wrapper .track-controls-holder .track-controls-section-heading {
+    text-align: center;
+}
+
+.track-controls-base .track-controls-wrapper .track-controls-holder .track-controls-section-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.track-controls-base .track-controls-wrapper .track-controls-holder .track-controls-section-content .action-icon {
+    margin: 0 !important;
+    width: fit-content !important;
+}
+
+.track-controls-base .track-controls-wrapper .track-controls-holder .track-controls-section-content .track-control-action-button {
+    margin-right: 8px;
+    margin-left: 8px;
+    padding-right: 12px;
+    padding-left: 12px;
+    font-size: 16px;
+}

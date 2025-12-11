@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<Fragment>
+  <DatePicker
+    locale="de"
+    onChange={[Function]}
+    t={[Function]}
+    tz="Europe/Berlin"
+    value={2018-12-24T11:00:00.000Z}
+  />
+  <TimePicker
+    interval={30}
+    maxHours={23}
+    maxMinutes={30}
+    minHours={0}
+    minMinutes={0}
+    onChange={[Function]}
+    style={
+      Object {
+        "marginLeft": 8,
+      }
+    }
+    t={[Function]}
+    value="12:00"
+  />
+</Fragment>
+`;

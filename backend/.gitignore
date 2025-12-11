@@ -1,0 +1,10 @@
+# Add any directories, files, or patterns you don't want to be tracked by version control
+__pycache__/
+*.py[cod]
+
+.idea
+.vscode
+
+/src/runtime_helpers
+/api_collection/http-client.private.env.json
+/api_collection/playground.rest

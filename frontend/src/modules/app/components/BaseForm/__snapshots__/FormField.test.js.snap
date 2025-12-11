@@ -1,0 +1,24 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="inline fields"
+>
+  <div
+    className="ui input"
+    style={
+      Object {
+        "minWidth": 500,
+      }
+    }
+  >
+    <input
+      autoComplete="none"
+      name="name"
+      onChange={[Function]}
+      type="text"
+      value=""
+    />
+  </div>
+</div>
+`;

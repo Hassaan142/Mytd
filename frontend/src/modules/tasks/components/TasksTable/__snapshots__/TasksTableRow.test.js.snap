@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<DocumentFragment>
+  abce393ae...name24 December 2022 at 10:33:30state
+  <div
+    class="ui green small progress"
+    data-percent="20"
+  >
+    <div
+      class="bar"
+      style="width: 20%;"
+    >
+      <div
+        class="progress"
+      >
+        20%
+      </div>
+    </div>
+  </div>
+  <i
+    aria-hidden="true"
+    class="grey close disabled icon"
+  />
+</DocumentFragment>
+`;

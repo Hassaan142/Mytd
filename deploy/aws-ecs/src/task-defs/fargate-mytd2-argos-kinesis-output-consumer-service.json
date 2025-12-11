@@ -1,0 +1,28 @@
+{
+    "family": "fargate-mytd2-argos-kinesis-output-consumer",
+    "networkMode": "awsvpc",
+    "taskRoleArn": "${ecs_task_execution_role_arn}",
+    "executionRoleArn": "${ecs_task_execution_role_arn}",
+    "containerDefinitions": [
+        {
+            "name": "${service_id}-app",
+            "image": "475614049024.dkr.ecr.eu-central-1.amazonaws.com/mytrafficdata2/app:latest",
+            "command": ["/code/serve.sh"],
+            "essential": true,
+            "environment": [${environment}],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-argos-kinesis-output-consumer-app",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-argos-kinesis-output-consumer"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "1024",
+    "memory": "4096"
+}

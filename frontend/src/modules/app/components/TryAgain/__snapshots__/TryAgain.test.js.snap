@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `"Children"`;
+
+exports[`renders correctly in error state 1`] = `
+<div
+  className="ui card"
+  onClick={[Function]}
+>
+  <div
+    className="content"
+  >
+    <div
+      className="header"
+    >
+      There was a problem loading the requested data.
+    </div>
+  </div>
+  <div
+    className="content"
+  >
+    Do you want to try again?
+  </div>
+  <div
+    className="content"
+  >
+    <button
+      className="ui fluid icon primary left labeled button"
+      onClick={[Function]}
+    >
+      <i
+        aria-hidden="true"
+        className="refresh icon"
+        onClick={[Function]}
+      />
+      Try again
+    </button>
+  </div>
+</div>
+`;
+
+exports[`renders correctly in loading state 1`] = `
+<div
+  className="sc-aYaIB kriAJR"
+>
+  <div
+    className="ui active inline loader"
+  />
+</div>
+`;

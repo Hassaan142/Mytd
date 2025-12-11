@@ -1,0 +1,161 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<tr
+  className="positive"
+  onBlur={[Function]}
+  onFocus={[Function]}
+  onMouseOut={[Function]}
+  onMouseOver={[Function]}
+  style={
+    Object {
+      "cursor": "pointer",
+      "fontWeight": "bold",
+    }
+  }
+  title="Not edited"
+>
+  <td
+    className=""
+  >
+    <i
+      aria-hidden="true"
+      className="tag icon"
+      onClick={[Function]}
+    />
+    <i
+      aria-hidden="true"
+      className="certificate icon"
+      onClick={[Function]}
+    />
+  </td>
+  <td
+    className=""
+    onClick={[Function]}
+  />
+  <td
+    className=""
+    onClick={[Function]}
+  >
+    No data
+  </td>
+  <td
+    className=""
+  >
+    <div
+      aria-expanded={false}
+      className="ui floating right pointing dropdown"
+      onBlur={[Function]}
+      onChange={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onKeyDown={[Function]}
+      onMouseDown={[Function]}
+      role="listbox"
+      tabIndex={0}
+    >
+      <i
+        aria-hidden="true"
+        className="caret down icon"
+        onClick={[Function]}
+      />
+      <div
+        className="menu transition"
+      >
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="folder open outline icon"
+            onClick={[Function]}
+          />
+          Open
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="edit icon"
+            onClick={[Function]}
+          />
+          Edit
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="delete icon"
+            onClick={[Function]}
+          />
+          Delete
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="sticky note outline icon"
+            onClick={[Function]}
+          />
+          Unmark measurement
+        </div>
+        <div
+          className="divider"
+        />
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="map icon"
+            onClick={[Function]}
+          />
+          Edit measuring site
+        </div>
+        <div
+          aria-disabled={true}
+          className="disabled item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="pin icon"
+            onClick={[Function]}
+          />
+          Select measuring site
+        </div>
+        <div
+          className="divider"
+        />
+        <div
+          aria-disabled={true}
+          className="disabled item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="close icon"
+            onClick={[Function]}
+          />
+          Unmark all measurements
+        </div>
+      </div>
+    </div>
+  </td>
+</tr>
+`;

@@ -1,0 +1,15 @@
+# @name: Login superuser
+POST {{base_url}}/accounts/token/
+Content-Type: application/json
+
+{
+  "email": "{{username}}",
+  "password": "{{password}}"
+}
+
+> {%
+    // Response Handler Script
+    client.global.set("auth_token", response.body.access);
+%}
+
+###

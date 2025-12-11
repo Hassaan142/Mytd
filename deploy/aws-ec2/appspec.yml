@@ -1,0 +1,14 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /opt/mytd2
+hooks:
+  ApplicationStart:
+    - location: scripts/codedeploy/compose-up.sh
+      timeout: 300
+      runas: root
+  ApplicationStop:
+    - location: scripts/codedeploy/compose-down.sh
+      timeout: 300
+      runas: root

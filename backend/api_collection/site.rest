@@ -1,0 +1,86 @@
+# @name: Get measuring sites
+GET {{base_url}}/measuring/measuring-sites/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Measuring sites listed", 200);
+%}
+
+###
+
+# @name: Create measuring site
+POST {{base_url}}/measuring/measuring-sites/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "Test Site",
+  "coordinates": {
+    "latitude": 51.658330973900476,
+    "longitude": 6.454124450683595
+  },
+  "address": {
+    "street": "Fildersteg",
+    "postalCode": "46509",
+    "city": "Xanten",
+    "region": "North Rhine – Westphalia",
+    "countryCode": "DE"
+  }
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Measuring site created", 201);
+    client.global.set("test_measuring_site_id", response.body.id)
+%}
+
+###
+
+# @name: Get measuring sites by id
+GET {{base_url}}/measuring/measuring-sites/{{test_measuring_site_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("New measuring site found", 200);
+
+%}
+
+###
+
+# @name: Update measuring site
+PATCH {{base_url}}/measuring/measuring-sites/{{test_measuring_site_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "Test Site Updated Name"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Measuring site updated", 200);
+%}
+
+###
+
+# @name: Delete measuring site
+DELETE {{base_url}}/measuring/measuring-sites/{{test_measuring_site_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Measuring site deleted", 204);
+    client.global.clear("test_measuring_site_id")
+%}
+
+###

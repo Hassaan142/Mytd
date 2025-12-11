@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `"Children"`;
+
+exports[`renders correctly in error state 1`] = `"Children"`;
+
+exports[`renders correctly in loading state 1`] = `"Children"`;

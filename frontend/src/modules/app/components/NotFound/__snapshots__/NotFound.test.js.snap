@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="ui message"
+  style={
+    Object {
+      "margin": 20,
+    }
+  }
+>
+  <h1>
+    Page not found
+  </h1>
+  The desired page does not exist
+  <p>
+    <a
+      href="/"
+      onClick={[Function]}
+    >
+      Back to start page
+    </a>
+  </p>
+</div>
+`;

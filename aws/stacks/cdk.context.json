@@ -1,0 +1,26 @@
+{
+  "availability-zones:account=905418189753:region=eu-central-1": [
+    "eu-central-1a",
+    "eu-central-1b",
+    "eu-central-1c"
+  ],
+  "ssm:account=905418189753:parameterName=/aws/service/ami-amazon-linux-latest/amzn2-ami-kernel-5.10-hvm-x86_64-gp2:region=eu-central-1": "ami-098efcc0d4f80810e",
+  "hosted-zone:account=905418189753:domainName=mytd2.com:privateZone=false:region=eu-central-1": {
+    "Id": "/hostedzone/Z0734460PFF50T10YYHS",
+    "Name": "mytd2.com."
+  },
+  "hosted-zone:account=905418189753:domainName=dev.mytrafficdata2.com:privateZone=false:region=eu-central-1": {
+    "Id": "/hostedzone/Z03745061KRSXA8LMBNSB",
+    "Name": "dev.mytrafficdata2.com."
+  },
+  "hosted-zone:account=171494743915:domainName=test.mytrafficdata2.com:privateZone=false:region=eu-central-1": {
+    "Id": "/hostedzone/Z09598453A188V2IEUUSK",
+    "Name": "test.mytrafficdata2.com."
+  },
+  "availability-zones:account=171494743915:region=eu-central-1": [
+    "eu-central-1a",
+    "eu-central-1b",
+    "eu-central-1c"
+  ],
+  "ssm:account=171494743915:parameterName=/aws/service/ami-amazon-linux-latest/amzn2-ami-kernel-5.10-hvm-x86_64-gp2:region=eu-central-1": "ami-04484aa281f291951"
+}

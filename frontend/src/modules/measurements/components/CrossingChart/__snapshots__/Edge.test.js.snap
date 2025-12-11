@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<g
+  pointerEvents="none"
+  transform="rotate(undefined 100 100)"
+>
+  <path
+    d="M 100 90 H 100"
+    stroke="black"
+    strokeOpacity="0.5"
+    strokeWidth="1"
+  />
+  <path
+    d="M 100 90 V 93"
+    stroke="grey"
+    strokeOpacity=".5"
+    strokeWidth=".5"
+  />
+  <path
+    className="arrowhead"
+    d="M101,89 L100,89 L101,86  L101,89Z"
+    strokeWidth="0"
+  />
+  <text
+    className="edgeLabel"
+    fill="#AAA"
+    fontFamily="Verdana"
+    fontSize="7"
+    onBlur={[Function]}
+    onFocus={[Function]}
+    onMouseOut={[Function]}
+    onMouseOver={[Function]}
+    pointerEvents="all"
+    textAnchor="middle"
+    transform=""
+    x="100"
+    y={66}
+  >
+    South – S
+  </text>
+  <text
+    fontFamily="Verdana"
+    fontSize="3"
+    pointerEvents="none"
+    textAnchor="middle"
+    transform=""
+    x={99}
+    y={74}
+  >
+    In: 10 - Out: 20
+  </text>
+</g>
+`;

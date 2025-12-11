@@ -1,0 +1,2882 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: Wed Oct 09 2024 11:21:56 GMT+0000 (Coordinated Universal "
+"Time)\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.5\n"
+
+#: src/lib/breadcrumbs.js:6
+msgid "Start"
+msgstr "Start"
+
+#: src/lib/breadcrumbs.js:7
+#: src/modules/app/components/AppLayout/MenuInner.js:48
+#: src/modules/measurements/components/MeasuringInstrumentListScreen/MeasuringInstrumentListScreen.js:49
+msgid "Measuring instruments"
+msgstr "Measuring instruments"
+
+#: src/lib/breadcrumbs.js:8 src/lib/breadcrumbs.js:31 src/lib/breadcrumbs.js:34
+#: src/modules/app/components/EditEntityHeader/EditEntityHeader.js:22
+msgid "Create new"
+msgstr "Create new"
+
+#: src/lib/breadcrumbs.js:9 src/lib/breadcrumbs.js:32 src/lib/breadcrumbs.js:35
+#: src/lib/breadcrumbs.js:38 src/lib/breadcrumbs.js:42
+#: src/lib/breadcrumbs.js:50
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:100
+#: src/modules/map/components/MapScreen/MeasuringSiteDisplay.js:65
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:43
+msgid "Edit"
+msgstr "Edit"
+
+#: src/lib/breadcrumbs.js:12
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/EditMeasuringInstrumentScreen.js:116
+#: src/modules/measurements/components/MeasuringInstrumentConfigListScreen/MeasuringInstrumentConfigListScreen.js:33
+msgid "Configurations"
+msgstr "Configurations"
+
+#: src/lib/breadcrumbs.js:16 src/lib/breadcrumbs.js:37
+#: src/lib/breadcrumbs.js:41
+msgid "New"
+msgstr "New"
+
+#: src/lib/breadcrumbs.js:20
+msgid "View"
+msgstr "View"
+
+#: src/lib/breadcrumbs.js:24
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/EditMeasuringInstrumentScreen.js:140
+#: src/modules/measurements/components/MeasuringInstrumentPatchListScreen/MeasuringInstrumentPatchListScreen.js:54
+msgid "Patches"
+msgstr ""
+
+#: src/lib/breadcrumbs.js:28
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/EditMeasuringInstrumentScreen.js:157
+#: src/modules/measurements/components/MeasuringInstrumentUpdateListScreen/MeasuringInstrumentUpdateListScreen.js:21
+msgid "Updates"
+msgstr ""
+
+#: src/lib/breadcrumbs.js:30
+#: src/modules/app/components/AppLayout/MenuInner.js:50
+msgid "Distributors"
+msgstr "Distributors"
+
+#: src/lib/breadcrumbs.js:33
+#: src/modules/app/components/AppLayout/MenuInner.js:52
+msgid "Customers"
+msgstr "Customers"
+
+#: src/lib/breadcrumbs.js:36 src/lib/breadcrumbs.js:40
+#: src/modules/customers/components/EditOrganizationScreen/EditOrganisationScreen.js:75
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:150
+msgid "Accounts"
+msgstr "Accounts"
+
+#: src/lib/breadcrumbs.js:39 src/lib/breadcrumbs.js:43
+#: src/modules/customers/components/EditOrganizationScreen/EditOrganisationScreen.js:93
+msgid "Billing History"
+msgstr ""
+
+#: src/lib/breadcrumbs.js:44 src/lib/breadcrumbs.js:45
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:160
+#: src/modules/map/components/MapScreen/DuplicateDialog.js:44
+#: src/modules/measurements/components/CreateReportScreen/Form.js:159
+msgid "Organization"
+msgstr "Organization"
+
+#: src/lib/breadcrumbs.js:46
+msgid "User profile"
+msgstr "User profile"
+
+#: src/lib/breadcrumbs.js:47
+#: src/modules/auth/components/ChangePasswordScreen/ChangePasswordScreen.js:43
+#: src/modules/auth/components/ChangePasswordScreen/Form.js:67
+#: src/modules/auth/components/EditUserScreen/Form.js:58
+msgid "Change password"
+msgstr "Change password"
+
+# msgid "Compare measurements"
+#: src/lib/breadcrumbs.js:48
+msgid "Create measurement"
+msgstr "Create measurement"
+
+#: src/lib/breadcrumbs.js:49
+#: src/modules/measurements/components/ComparisonChart/ComparisonChart.js:68
+#: src/modules/measurements/components/ComparisonChart/ComparisonChart.js:74
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:324
+msgid "Measurement"
+msgstr "Measurement"
+
+#: src/lib/breadcrumbs.js:53
+#: src/modules/measurements/components/CreateReportScreen/CreateReportScreen.js:112
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:70
+msgid "Create report"
+msgstr "Create report"
+
+#: src/lib/breadcrumbs.js:55
+msgid "Compare measurements"
+msgstr "Compare measurements"
+
+#: src/lib/breadcrumbs.js:56
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/ChooseMeasurementSite.js:76
+msgid "Create new measuring site"
+msgstr "Create new measuring site"
+
+#: src/lib/breadcrumbs.js:57
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:115
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/ChooseMeasurementSite.js:58
+msgid "Edit measuring site"
+msgstr "Edit measuring site"
+
+#: src/lib/breadcrumbs.js:58
+msgid "Upload measurement"
+msgstr "Upload measurement"
+
+#: src/lib/breadcrumbs.js:59
+msgid "My Tasks"
+msgstr ""
+
+# msgid "Send activation information"
+#: src/lib/breadcrumbs.js:60
+msgid "Backend System Information"
+msgstr "Backend System Information"
+
+#: src/lib/breadcrumbs.js:61
+msgid "Postpaid Billing Dashboard"
+msgstr ""
+
+#: src/modules/app/components/AppLayout/LoadingError.js:17
+msgid "Error"
+msgstr "Error"
+
+# msgid ""
+# "An error occured during the loading process. The application needs to be "
+# "restarted."
+#: src/modules/app/components/AppLayout/LoadingError.js:22
+msgid ""
+"\n"
+"            An error occurred during the loading process. The application "
+"needs to be restarted.\n"
+"          "
+msgstr ""
+"\n"
+"            An error occurred during the loading process. The application "
+"needs to be restarted.\n"
+"          "
+
+#: src/modules/app/components/AppLayout/LoadingError.js:29
+msgid "Restart"
+msgstr "Restart"
+
+#: src/modules/app/components/AppLayout/MenuInner.js:47
+msgid "Overview map"
+msgstr "Overview map"
+
+#: src/modules/app/components/AppLayout/MenuInner.js:56
+#: src/modules/tasks/components/TasksListScreen/TasksListScreen.js:67
+msgid "Tasks"
+msgstr ""
+
+#: src/modules/app/components/AppLayout/MenuInner.js:71
+msgid "Postpaid Billing"
+msgstr ""
+
+#: src/modules/app/components/AppLayout/MenuInner.js:74
+msgid "System"
+msgstr ""
+
+#: src/modules/app/components/AppLayout/NavigationBar.js:70
+msgid "Edit profile"
+msgstr "Edit profile"
+
+#: src/modules/app/components/AppLayout/NavigationBar.js:73
+msgid "Log out"
+msgstr "Log out"
+
+# msgid "Back"
+#: src/modules/app/components/BackendSystemInfoScreen/BackendSystemInfoScreen.js:17
+msgid "Backend"
+msgstr "Backend"
+
+#: src/modules/app/components/BaseForm/FormErrorMessage.js:26
+msgid "Data could not be saved."
+msgstr "Data could not be saved."
+
+# msgid "Data could not be saved."
+#: src/modules/app/components/BaseForm/FormErrorMessage.js:32
+msgid "Data could not be deleted."
+msgstr "Data could not be deleted."
+
+#: src/modules/app/components/BaseForm/FormSuccessMessage.js:21
+msgid "Data has been saved."
+msgstr "Data has been saved."
+
+#: src/modules/app/components/Button/BackButton.js:22
+#: src/modules/auth/components/ActivateUserScreen/ActivateUserScreen.js:52
+#: src/modules/auth/components/ChangePasswordScreen/ChangePasswordScreen.js:49
+#: src/modules/auth/components/ResetPasswordScreen/ResetPasswordScreen.js:44
+#: src/modules/auth/components/SetPasswordScreen/SetPasswordScreen.js:53
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:633
+msgid "Back"
+msgstr "Back"
+
+#: src/modules/app/components/Button/DeleteButton.js:23
+#: src/modules/app/components/Confirm/ConfirmDelete.js:25
+#: src/modules/app/components/Confirm/DoubleConfirmDelete.js:23
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:94
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:209
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:103
+msgid "Delete"
+msgstr "Delete"
+
+#: src/modules/app/components/Button/SaveButton.js:17
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/CreateOrUpdateMeasuringSite.js:52
+msgid "Save"
+msgstr "Save"
+
+#: src/modules/app/components/Confirm/ConfirmDelete.js:23
+#: src/modules/app/components/Confirm/DoubleConfirmDelete.js:28
+#: src/modules/auth/components/ChangePasswordScreen/Form.js:57
+#: src/modules/auth/components/ResetPasswordScreen/Form.js:45
+#: src/modules/map/components/MapScreen/CompareDialog.js:40
+#: src/modules/map/components/MapScreen/DateRangeFilter.js:38
+#: src/modules/map/components/MapScreen/DuplicateDialog.js:54
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/CreateOrUpdateMeasuringSite.js:60
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/modules/app/components/Confirm/ConfirmDelete.js:24
+#: src/modules/app/components/Confirm/DoubleConfirmDelete.js:30
+msgid "OK"
+msgstr "OK"
+
+#: src/modules/app/components/Confirm/ConfirmDelete.js:26
+#: src/modules/app/components/Confirm/DoubleConfirmDelete.js:25
+msgid "Are you sure?"
+msgstr "Are you sure?"
+
+#: src/modules/app/components/CountrySelect/CountrySelect.js:18
+#: src/modules/app/components/CountrySelect/CountrySelect.test.js:45
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:109
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:231
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:84
+#: src/modules/measurements/components/CreateReportScreen/Form.js:178
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:151
+msgid "Country"
+msgstr "Country"
+
+#: src/modules/app/components/DatePicker/DatePicker.js:57
+msgid "Select day"
+msgstr "Select day"
+
+#: src/modules/app/components/DayPicker/DayPicker.js:44
+#: src/modules/map/components/MapScreen/DateRangeFilter.js:62
+msgid "Reset"
+msgstr "Reset"
+
+#: src/modules/app/components/LoadingOrErrorWrapper/LoadingOrErrorWrapper.js:30
+#: src/modules/app/components/TryAgain/TryAgain.js:30
+msgid "There was a problem loading the requested data."
+msgstr "There was a problem loading the requested data."
+
+#: src/modules/app/components/LoadingOrErrorWrapper/LoadingOrErrorWrapper.js:34
+#: src/modules/app/components/TryAgain/TryAgain.js:34
+msgid "Do you want to try again?"
+msgstr "Do you want to try again?"
+
+#: src/modules/app/components/LoadingOrErrorWrapper/LoadingOrErrorWrapper.js:39
+#: src/modules/app/components/TryAgain/TryAgain.js:39
+msgid "Try again"
+msgstr "Try again"
+
+#: src/modules/app/components/NotFound/NotFound.js:11
+msgid "Page not found"
+msgstr "Page not found"
+
+#: src/modules/app/components/NotFound/NotFound.js:13
+msgid "The desired page does not exist"
+msgstr "The desired page does not exist"
+
+#: src/modules/app/components/NotFound/NotFound.js:16
+msgid "Back to start page"
+msgstr "Back to start page"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:11
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:53
+msgid "morning"
+msgstr "morning"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:12
+msgid "afternoon"
+msgstr "afternoon"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:13
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:55
+msgid "evening"
+msgstr "evening"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:15
+msgid "German"
+msgstr "German"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:16
+msgid "English"
+msgstr "English"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:17
+msgid "Begin"
+msgstr "Begin"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:18
+msgid "Earliest begin"
+msgstr "Earliest begin"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:19
+msgid "End"
+msgstr "End"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:20
+msgid "Latest end"
+msgstr "Latest end"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:23
+msgid "Sunday"
+msgstr "Sunday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:24
+msgid "Monday"
+msgstr "Monday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:25
+msgid "Tuesday"
+msgstr "Tuesday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:26
+msgid "Wednesday"
+msgstr "Wednesday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:27
+msgid "Thursday"
+msgstr "Thursday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:28
+msgid "Friday"
+msgstr "Friday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:29
+msgid "Saturday"
+msgstr "Saturday"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:31
+msgid "Sun"
+msgstr "Sun"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:32
+msgid "Mon"
+msgstr "Mon"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:33
+msgid "Tue"
+msgstr "Tue"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:34
+msgid "Wed"
+msgstr "Wed"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:35
+msgid "Thu"
+msgstr "Thu"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:36
+msgid "Fri"
+msgstr "Fri"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:37
+msgid "Sat"
+msgstr "Sat"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:39
+msgid "January"
+msgstr "January"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:40
+msgid "February"
+msgstr "February"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:41
+msgid "March"
+msgstr "March"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:42
+msgid "April"
+msgstr "April"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:43
+msgid "May"
+msgstr "May"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:44
+msgid "June"
+msgstr "June"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:45
+msgid "July"
+msgstr "July"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:46
+msgid "August"
+msgstr "August"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:47
+msgid "September"
+msgstr "September"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:48
+msgid "October"
+msgstr "October"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:49
+msgid "November"
+msgstr "November"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:50
+msgid "December"
+msgstr "December"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:52
+msgid "night"
+msgstr "night"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:54
+msgid "noon"
+msgstr "noon"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:58
+msgid "This field may not be blank."
+msgstr "This field may not be blank."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:59
+msgid "Enter a valid URL."
+msgstr "Enter a valid URL."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:62
+msgid "Bicycle"
+msgstr "Bicycle"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:63
+msgid "Bus"
+msgstr "Bus"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:64
+msgid "Car"
+msgstr "Car"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:65
+msgid "Car with trailer"
+msgstr "Car with trailer"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:66
+msgid "Motorbike"
+msgstr "Motorbike"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:67
+msgid "Semi-trailer truck"
+msgstr "Semi-trailer truck"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:68
+msgid "Transporter with window"
+msgstr "Transporter with window"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:69
+msgid "Transporter without window"
+msgstr "Transporter without window"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:70
+msgid "Truck"
+msgstr "Truck"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:71
+msgid "Truck with trailer"
+msgstr "Truck with trailer"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:72
+msgid "Passenger car"
+msgstr ""
+
+# msgid "Night to"
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:73
+msgid "Light truck"
+msgstr "Light truck"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:74
+msgid "Single unit truck"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:75
+msgid "Combination unit truck"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:76
+msgid "Pedestrian"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:79
+msgid "North"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:80
+msgid "South"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:81
+msgid "West"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:82
+msgid "East"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:83
+msgid "Northwest"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:84
+msgid "Northeast"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:85
+msgid "Southwest"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:86
+msgid "Southeast"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:89
+msgid "v15"
+msgstr "v15"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:90
+msgid "v50"
+msgstr "v50"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:91
+msgid "v85"
+msgstr "v85"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:94
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:109
+msgid "This field is required."
+msgstr "This field is required."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:95
+msgid "Invalid hyperlink - Object does not exist."
+msgstr "Invalid hyperlink - Object does not exist."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:96
+msgid "Enter a valid email address."
+msgstr "Enter a valid email address."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:97
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:107
+msgid "This password is too short. It must contain at least 8 characters."
+msgstr "This password is too short. It must contain at least 8 characters."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:98
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:108
+msgid "You do not have permission to perform this action."
+msgstr "You do not have permission to perform this action."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:99
+msgid ""
+"Datetime has wrong format. Use one of these formats instead: YYYY-MM-DDThh:"
+"mm[:ss[.uuuuuu]][+HH:MM-HH:MMZ]."
+msgstr ""
+"Datetime has wrong format. Use one of these formats instead: YYYY-MM-DDThh:"
+"mm[:ss[.uuuuuu]][+HH:MM-HH:MMZ]."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:102
+msgid ""
+"Time has wrong format. Use one of these formats instead: hh:mm[:ss[.uuuuuu]]."
+msgstr ""
+"Time has wrong format. Use one of these formats instead: hh:mm[:ss[.uuuuuu]]."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:103
+msgid "This password is entirely numeric."
+msgstr "This password is entirely numeric."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:104
+msgid "This password is too common."
+msgstr "This password is too common."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:105
+msgid "Max. number of active accounts reached."
+msgstr "Max. number of active accounts reached."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:106
+msgid "User with this Email address already exists."
+msgstr "User with this Email address already exists."
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:109
+msgid "Values are not unique."
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:112
+msgid "Succeeded"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:113
+msgid "In Progress"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:114
+msgid "Pending"
+msgstr ""
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:115
+msgid "Failed"
+msgstr ""
+
+# msgid "Cancel"
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:116
+msgid "Canceled"
+msgstr "Canceled"
+
+#: src/modules/app/components/StaticTranslations/StaticTranslations.js:117
+msgid "Retrying"
+msgstr ""
+
+#: src/modules/app/components/TimelineList/TimelineRow.js:76
+msgid "Fragment Start"
+msgstr ""
+
+#: src/modules/app/components/TimelineList/TimelineRow.js:92
+msgid "Fragment End"
+msgstr ""
+
+#: src/modules/app/components/TimePicker/TimePicker.js:78
+msgid "Day time"
+msgstr "Day time"
+
+#: src/modules/app/components/TimezoneSelect/TimezoneSelect.js:18
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:51
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:202
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:85
+msgid "Timezone"
+msgstr "Timezone"
+
+#: src/modules/auth/components/ActivateUserScreen/ActivateUserScreen.js:47
+msgid "Activate account"
+msgstr "Activate account"
+
+#: src/modules/auth/components/ActivateUserScreen/ActivateUserScreen.js:51
+msgid "Activation successful."
+msgstr ""
+
+#: src/modules/auth/components/ActivateUserScreen/ActivateUserScreen.js:58
+msgid "Activation link invalid."
+msgstr ""
+
+#: src/modules/auth/components/ChangePasswordScreen/ChangePasswordScreen.js:48
+msgid "Password successfully changed"
+msgstr "Password successfully changed"
+
+#: src/modules/auth/components/ChangePasswordScreen/Form.js:35
+#: src/modules/auth/components/LoginScreen/Form.js:58
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:48
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:53
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:90
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:73
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:33
+msgid "Password"
+msgstr "Password"
+
+#: src/modules/auth/components/ChangePasswordScreen/Form.js:47
+msgid "Repeat password"
+msgstr "Repeat password"
+
+# msgid "First name"
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:86
+msgid "Group name"
+msgstr "Group name"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:93
+#: src/modules/measurements/components/CreateReportScreen/Form.js:196
+#: src/modules/measurements/components/CreateReportScreen/Form.js:200
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:484
+#: src/modules/measurements/components/MeasurementScreen/VehicleClassesDropdown.js:25
+msgid "Vehicle classes"
+msgstr "Vehicle classes"
+
+# msgid "Day time"
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:108
+msgid "Day times"
+msgstr "Day times"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:113
+msgid "Morning from"
+msgstr "Morning from"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:119
+msgid "Morning to"
+msgstr "Morning to"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:127
+msgid "Afternoon from"
+msgstr "Afternoon from"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:133
+msgid "Afternoon to"
+msgstr "Afternoon to"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:141
+msgid "Evening from"
+msgstr "Evening from"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:147
+msgid "Evening to"
+msgstr "Evening to"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:155
+msgid "Night from"
+msgstr "Night from"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:161
+msgid "Night to"
+msgstr "Night to"
+
+# msgid "Marked measurements"
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:168
+msgid "Speed measurements"
+msgstr "Speed measurements"
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:173
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:177
+msgid "Speed metric"
+msgstr ""
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:180
+msgid "Kilometers per hour"
+msgstr ""
+
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:180
+msgid "Miles per hour"
+msgstr ""
+
+# msgid "Vehicles"
+#: src/modules/auth/components/EditUserScreen/ConfigurationForm.js:188
+msgid "Vehicle Groups"
+msgstr "Vehicle Groups"
+
+#: src/modules/auth/components/EditUserScreen/EditUserScreen.js:26
+#: src/modules/customers/components/EditOrganizationScreen/EditOrganisationScreen.js:52
+msgid "Base properties"
+msgstr "Base properties"
+
+#: src/modules/auth/components/EditUserScreen/EditUserScreen.js:35
+#: src/modules/customers/components/CreateOrganizationAccountScreen/CreateOrganizationAccountScreen.js:19
+#: src/modules/customers/components/EditOrganizationAccountScreen/EditOrganizationAccountScreen.js:27
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:152
+msgid "User"
+msgstr "User"
+
+#: src/modules/auth/components/EditUserScreen/EditUserScreen.js:48
+#: src/modules/auth/components/EditUserScreen/EditUserScreen.js:58
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:235
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/CreateMeasuringInstrumentConfigScreen.js:40
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:19
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ViewMeasuringInstrumentConfigScreen.js:63
+msgid "Configuration"
+msgstr "Configuration"
+
+#: src/modules/auth/components/EditUserScreen/Form.js:49
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:21
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:58
+msgid "First name"
+msgstr "First name"
+
+#: src/modules/auth/components/EditUserScreen/Form.js:50
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:22
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:59
+msgid "Last name"
+msgstr "Last name"
+
+#: src/modules/auth/components/LoginScreen/Form.js:42
+#: src/modules/auth/components/ResetPasswordScreen/Form.js:37
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:23
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:60
+#: src/modules/customers/components/OrganizationAccountListScreen/TableHeader.js:14
+#: src/modules/measurements/components/CreateReportScreen/Form.js:162
+msgid "E-Mail"
+msgstr "E-Mail"
+
+#: src/modules/auth/components/LoginScreen/Form.js:68
+msgid "Login"
+msgstr "Login"
+
+#: src/modules/auth/components/LoginScreen/LoginScreen.js:45
+msgid "Forgot password?"
+msgstr "Forgot password?"
+
+#: src/modules/auth/components/ResetPasswordScreen/Form.js:57
+msgid "Reset password"
+msgstr "Reset password"
+
+#: src/modules/auth/components/ResetPasswordScreen/ResetPasswordScreen.js:42
+msgid "A mail has been sent with information about resetting your password."
+msgstr "A mail has been sent with information about resetting your password."
+
+#: src/modules/auth/components/SetPasswordScreen/SetPasswordScreen.js:43
+msgid "Set new password"
+msgstr "Set new password"
+
+#: src/modules/auth/components/SetPasswordScreen/SetPasswordScreen.js:52
+msgid "Password successfully set"
+msgstr "Password successfully set"
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:175
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:281
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:369
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:289
+msgid "Billing"
+msgstr ""
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:190
+msgid "Billing Dashboard"
+msgstr ""
+
+# msgid "Organization"
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:196
+#: src/modules/map/components/MapScreen/FilterBox.js:165
+msgid "Select Organization"
+msgstr "Select Organization"
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:243
+msgid "Include invoiced records"
+msgstr ""
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:258
+msgid "Update Selected Invoices"
+msgstr ""
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:266
+msgid "Export"
+msgstr ""
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:273
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:97
+msgid "Excel"
+msgstr ""
+
+#: src/modules/billing/components/BillingScreen/BillingScreen.js:278
+msgid "CSV"
+msgstr ""
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:117
+msgid "'Selected invoices updated successfully'"
+msgstr ""
+
+# msgid "Could not update record."
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:122
+msgid "'Could not update selected invoices.'"
+msgstr "Could not update selected invoices."
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:154
+#: src/modules/customers/components/CreateOrganizationScreen/CreateOrganizationScreen.js:25
+#: src/modules/customers/components/EditOrganizationScreen/PaneBase.js:39
+#: src/modules/customers/components/OrganizationListScreen/OrganizationListScreen.js:27
+msgid "Distributor"
+msgstr "Distributor"
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:166
+#: src/modules/measurements/components/EditMeasurementScreen/Form.js:68
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementODMatrixForm.js:71
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementODMatrixForm.js:100
+#: src/modules/measurements/components/MeasurementWizard/MeasurementUplodData.js:20
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:175
+msgid "Serial"
+msgstr "Serial"
+
+# msgid "Measuring site"
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:172
+msgid "Measuring Site"
+msgstr "Measuring site"
+
+# msgid "Created at"
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:178
+#: src/modules/tasks/components/TasksTable/TasksList.js:183
+msgid "Created At"
+msgstr "Created at"
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:183
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementODMatrixForm.js:65
+msgid "From"
+msgstr ""
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:184
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementODMatrixForm.js:68
+msgid "To"
+msgstr ""
+
+# msgid "Total sum"
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:186
+msgid "Total Hours"
+msgstr "Total Hours"
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:191
+msgid "Price"
+msgstr ""
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:193
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:373
+msgid "Currency"
+msgstr ""
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:199
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:301
+msgid "External Invoice Number"
+msgstr ""
+
+# msgid "Selection"
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:205
+msgid "Select"
+msgstr "Select"
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:294
+msgid "Updated selected invoices"
+msgstr ""
+
+#: src/modules/billing/InvoicesTable/InvoicesTable.js:296
+msgid "Will update "
+msgstr ""
+
+#: src/modules/customers/components/CreateOrganizationAccountScreen/CreateOrganizationAccountScreen.js:29
+msgid "User ({{ email }}) created."
+msgstr ""
+
+#: src/modules/customers/components/CreateOrganizationScreen/CreateOrganizationScreen.js:25
+#: src/modules/customers/components/EditOrganizationScreen/PaneBase.js:39
+#: src/modules/customers/components/OrganizationListScreen/OrganizationListScreen.js:27
+msgid "Customer"
+msgstr "Customer"
+
+# msgid "Customer has been created."
+#: src/modules/customers/components/CreateOrganizationScreen/CreateOrganizationScreen.js:30
+msgid "Customer ({{ name }}) created."
+msgstr "Customer ({{ name }}) created."
+
+# msgid "Distributor has been created."
+#: src/modules/customers/components/CreateOrganizationScreen/CreateOrganizationScreen.js:32
+msgid "Distributor ({{ name }}) created."
+msgstr "Distributor ({{ name }}) created."
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:24
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:61
+msgid "Honorific prefix"
+msgstr "Honorific prefix"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:25
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:62
+msgid "Honorific suffix"
+msgstr "Honorific suffix"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:34
+msgid "Account data"
+msgstr "Account data"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:49
+#: src/modules/customers/components/OrganizationAccountListScreen/TableHeader.js:17
+msgid "Created"
+msgstr "Created"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:58
+#: src/modules/customers/components/OrganizationAccountListScreen/TableHeader.js:23
+msgid "Activated"
+msgstr "Activated"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/AccountDisplay.js:67
+msgid "Confirmed"
+msgstr "Confirmed"
+
+#: src/modules/customers/components/EditOrganizationAccountScreen/EditOrganizationAccountScreen.js:44
+msgid "User ({{ email }}) deleted."
+msgstr ""
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:20
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:184
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:88
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:152
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:135
+msgid "Base data"
+msgstr "Base data"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:27
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:186
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:82
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:108
+#: src/modules/measurements/components/CreateReportScreen/Form.js:160
+#: src/modules/measurements/components/MeasurementWizard/MeasurementUplodData.js:17
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:136
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:55
+msgid "Name"
+msgstr "Name"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:35
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:187
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:86
+msgid "Unit"
+msgstr "Unit"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:43
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:198
+msgid "Homepage"
+msgstr "Homepage"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:59
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:148
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:193
+msgid "Admin"
+msgstr "Admin"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:76
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:215
+#: src/modules/measurements/components/CreateReportScreen/Form.js:164
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:22
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:138
+msgid "Address"
+msgstr "Address"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:83
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:216
+#: src/modules/measurements/components/CreateReportScreen/Form.js:165
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:139
+msgid "Street"
+msgstr "Street"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:91
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:221
+#: src/modules/measurements/components/CreateReportScreen/Form.js:170
+msgid "Postal code / city"
+msgstr "Postal code / city"
+
+#: src/modules/customers/components/EditOrganizationScreen/DisplayOrganization.js:101
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:227
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:147
+msgid "Region"
+msgstr "Region"
+
+# msgid "Customer has been deleted."
+#: src/modules/customers/components/EditOrganizationScreen/PaneBase.js:74
+msgid "Customer ({{ name }}) deleted."
+msgstr "Customer ({{ name }}) deleted."
+
+# msgid "Distributor has been deleted."
+#: src/modules/customers/components/EditOrganizationScreen/PaneBase.js:76
+msgid "Distributor ({{ name }}) deleted."
+msgstr "Distributor ({{ name }}) deleted."
+
+#: src/modules/customers/components/OrganizationAccountForm/OrganizationAccountForm.js:57
+msgid "Personal data"
+msgstr "Personal data"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:50
+msgid "Invitation sent to"
+msgstr "Invitation sent to"
+
+# msgid "Data could not be saved."
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:56
+msgid "Invitation could not be sent."
+msgstr "Invitation could not be sent."
+
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:66
+msgid "Account ({{ email }}) activated."
+msgstr ""
+
+# msgid "Data could not be saved."
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:75
+msgid "Account ({{ email }}) could not be activated."
+msgstr "Account ({{ email }}) could not be activated."
+
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:88
+msgid "Account ({{ email }}) deactivated."
+msgstr ""
+
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:97
+msgid "Account ({{ email }}) could not be deactivated."
+msgstr ""
+
+# msgid "Account has been deleted."
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:110
+msgid "Account ({{ email }}) deleted."
+msgstr "Account ({{ email }}) deleted."
+
+# msgid "Account has been deleted."
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:119
+msgid "Account ({{ email }}) could not be deleted."
+msgstr "Account ({{ email }}) could not be deleted."
+
+#: src/modules/customers/components/OrganizationAccountListScreen/OrganizationAccountListScreen.js:155
+msgid "Create new account"
+msgstr "Create new account"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/ShowInvitationLink.js:20
+msgid "Invitation link for {{ email }}"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableHeader.js:11
+#: src/modules/measurements/components/ArgosReleasesTable/ArgosReleasesTable.js:71
+msgid "ID"
+msgstr "ID"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableHeader.js:20
+msgid "Role"
+msgstr "Role"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:80
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:197
+msgid "Resend invitation"
+msgstr "Resend invitation"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:81
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:199
+msgid "Send invitation"
+msgstr "Send invitation"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:106
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:186
+msgid "Activate"
+msgstr "Activate"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:118
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:189
+msgid "Deactivate"
+msgstr "Deactivate"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:135
+msgid "Logged in"
+msgstr "Logged in"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:174
+msgid "Log in as user"
+msgstr "Log in as user"
+
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:180
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:96
+msgid "Open"
+msgstr "Open"
+
+# msgid "Send invitation"
+#: src/modules/customers/components/OrganizationAccountListScreen/TableRow.js:207
+msgid "Show invitation link"
+msgstr "Show invitation link"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:160
+#: src/modules/measurements/components/CreateReportScreen/CreateReportScreen.js:134
+msgid "Could not upload file. Please ensure it is a valid image file."
+msgstr "Could not upload file. Please ensure it is a valid image file."
+
+# msgid "Could not create record."
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:163
+msgid "Could not remove logo."
+msgstr "Could not remove logo."
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:166
+#: src/modules/measurements/components/CreateReportScreen/CreateReportScreen.js:137
+msgid "Logo image"
+msgstr "Logo image"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:179
+msgid "ERP"
+msgstr "ERP"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:180
+msgid "ERP ID"
+msgstr "ERP ID"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:197
+#: src/modules/measurements/components/CreateReportScreen/Form.js:161
+msgid "Phone"
+msgstr "Phone"
+
+# msgid "Distributor"
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:210
+msgid "Parent Distributor"
+msgstr "Parent Distributor"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:240
+msgid "Max. active users"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:247
+msgid "Validity Period"
+msgstr ""
+
+# msgid "Start date"
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:252
+msgid "Start Date"
+msgstr "Start date"
+
+# msgid "End date"
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:267
+msgid "End Date"
+msgstr "End date"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:282
+msgid ""
+"\n"
+"                  Please confirm that DataCollect TrafficSystems GmbH "
+"charges for the selected time\n"
+"                  period. If not otherwise agreed, DataCollect "
+"TrafficSystems GmbH will reach out to\n"
+"                  you for billing.\n"
+"                "
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:295
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:359
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:340
+msgid "Yes, I confirm!"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:303
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:306
+msgid "Quota"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:315
+msgid "Used"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:323
+msgid "Usage"
+msgstr ""
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:326
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:327
+msgid "h"
+msgstr ""
+
+# msgid "Peak hours"
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:336
+msgid "Add hours"
+msgstr "Add hours"
+
+#: src/modules/customers/components/OrganizationForm/OrganizationForm.js:346
+msgid ""
+"\n"
+"                  Please confirm that DataCollect TrafficSystems GmbH "
+"charges for adding quota\n"
+"                  hours. If not otherwise agreed, DataCollect TrafficSystems "
+"GmbH will contact you\n"
+"                  for billing purposes. Attention: The action cannot be "
+"undone.\n"
+"                "
+msgstr ""
+
+#: src/modules/customers/components/OrganizationListScreen/OrganizationListScreen.js:33
+msgid "Create new customer"
+msgstr "Create new customer"
+
+#: src/modules/customers/components/OrganizationListScreen/OrganizationListScreen.js:33
+msgid "Create new distributor"
+msgstr "Create new distributor"
+
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:80
+msgid "Id"
+msgstr "Id"
+
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:81
+msgid "Master data id"
+msgstr "Master data id"
+
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:83
+#: src/modules/map/components/MapScreen/MeasurementsTable.js:106
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:116
+msgid "Location"
+msgstr "Location"
+
+#: src/modules/customers/components/OrganizationsTable/OrganizationsTable.js:87
+msgid "# Accounts"
+msgstr "# Accounts"
+
+#: src/modules/map/components/Geocoder/Geocoder.js:88
+msgid "Enter address"
+msgstr "Enter address"
+
+#: src/modules/map/components/Geocoder/Geocoder.js:89
+msgid "No search results"
+msgstr "No search results"
+
+#: src/modules/map/components/MapScreen/CompareDialog.js:30
+msgid "Compare measuring sites"
+msgstr "Compare measuring sites"
+
+#: src/modules/map/components/MapScreen/CompareDialog.js:34
+msgid "Choose measuring site for comparison"
+msgstr "Choose measuring site for comparison"
+
+#: src/modules/map/components/MapScreen/CompareDialog.js:47
+#: src/modules/map/components/MapScreen/DuplicateDialog.js:63
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:508
+msgid "Continue"
+msgstr "Continue"
+
+#: src/modules/map/components/MapScreen/DateRangeFilter.js:47
+msgid "Date range"
+msgstr "Date range"
+
+#: src/modules/map/components/MapScreen/DateRangeFilter.js:52
+msgid "No date range selected"
+msgstr "No date range selected"
+
+#: src/modules/map/components/MapScreen/DateRangeFilter.js:58
+msgid "Select date range"
+msgstr "Select date range"
+
+#: src/modules/map/components/MapScreen/DuplicateDialog.js:30
+#: src/modules/map/components/MapScreen/MeasuringSiteDisplay.js:70
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:60
+msgid "Duplicate"
+msgstr ""
+
+# msgid "Organization"
+#: src/modules/map/components/MapScreen/DuplicateDialog.js:34
+msgid "Choose organization"
+msgstr "Choose organization"
+
+#: src/modules/map/components/MapScreen/Map.js:41
+msgid "Your current position"
+msgstr "Your current position"
+
+# msgid "Measuring site has been created."
+#: src/modules/map/components/MapScreen/MapScreen.js:77
+msgid "Measuring site ({{ name }}) duplicated."
+msgstr "Measuring site ({{ name }}) duplicated."
+
+# msgid "Measuring site has been created."
+#: src/modules/map/components/MapScreen/MapScreen.js:81
+msgid "Measuring site was not duplicated."
+msgstr "Measuring site was not duplicated."
+
+#: src/modules/map/components/MapScreen/MapScreen.js:137
+msgid "Measurement has been deleted."
+msgstr "Measurement has been deleted."
+
+#: src/modules/map/components/MapScreen/MapScreen.js:349
+msgid "Compare"
+msgstr "Compare"
+
+#: src/modules/map/components/MapScreen/MapScreen.js:370
+msgid "No measurements"
+msgstr "No measurements"
+
+#: src/modules/map/components/MapScreen/MapScreen.js:372
+msgid "No measurements found"
+msgstr "No measurements found"
+
+#: src/modules/map/components/MapScreen/MarkedMeasurementsFilter.js:50
+msgid "Marked measurements"
+msgstr "Marked measurements"
+
+#: src/modules/map/components/MapScreen/MeasurementsTable.js:115
+msgid "Measurement date"
+msgstr "Measurement date"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:57
+msgid "Not edited"
+msgstr "Not edited"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:82
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:92
+msgid "No data"
+msgstr "No data"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:109
+msgid "Unmark measurement"
+msgstr "Unmark measurement"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:109
+msgid "Mark measurement"
+msgstr "Mark measurement"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:120
+msgid "Select measuring site"
+msgstr "Select measuring site"
+
+#: src/modules/map/components/MapScreen/MeasurementsTableRow.js:128
+msgid "Unmark all measurements"
+msgstr "Unmark all measurements"
+
+#: src/modules/map/components/MapScreen/MeasuringSiteDisplay.js:20
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:333
+msgid "Upload"
+msgstr "Upload"
+
+#: src/modules/map/components/MapScreen/MeasuringSiteDisplay.js:47
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/ChooseMeasurementSite.js:43
+msgid "Please choose a measuring site"
+msgstr "Please choose a measuring site"
+
+#: src/modules/measurements/components/ArgosReleasesListScreen/ArgosReleasesListScreen.js:20
+msgid "Argos Releases"
+msgstr ""
+
+# msgid "UI Version"
+#: src/modules/measurements/components/ArgosReleasesTable/ArgosReleasesTable.js:72
+#: src/modules/measurements/components/MeasuringInstrumentsTable/MeasuringInstrumentsTable.js:87
+#: src/modules/measurements/components/MeasuringInstrumentUpdatesTable/MeasuringInstrumentUpdatesTable.js:73
+msgid "Version"
+msgstr "Version"
+
+#: src/modules/measurements/components/ArgosReleasesTable/ArgosReleasesTable.js:73
+msgid "Dependencies"
+msgstr ""
+
+#: src/modules/measurements/components/CompareMeasurementsScreen/CompareMeasurementsScreen.js:80
+msgid "Comparison: Vehicle amount"
+msgstr "Comparison: Vehicle amount"
+
+#: src/modules/measurements/components/CompareMeasurementsScreen/CompareMeasurementsScreen.js:86
+msgid "Comparison"
+msgstr "Comparison"
+
+#: src/modules/measurements/components/CompareMeasurementsScreen/MeasurementInfo.js:24
+msgid "Measurement data"
+msgstr "Measurement data"
+
+#: src/modules/measurements/components/CompareMeasurementsScreen/Navigation.js:14
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:37
+msgid "Back to the map"
+msgstr "Back to the map"
+
+#: src/modules/measurements/components/ComparisonChart/ComparisonChart.js:61
+#: src/modules/measurements/components/MeasurementWizard/MeasurementUplodData.js:18
+#: src/modules/measurements/components/SpeedChart/SpeedChart.js:149
+#: src/modules/measurements/components/TimeVehiclesChart/TimeVehiclesChart.js:156
+msgid "Time"
+msgstr "Time"
+
+#: src/modules/measurements/components/ComparisonChart/ComparisonChart.js:65
+#: src/modules/measurements/components/MeasurementScreen/PeakHours.js:42
+#: src/modules/measurements/components/TimeVehiclesChart/TimeVehiclesChart.js:168
+msgid "Amount"
+msgstr "Amount"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:89
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:72
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:27
+msgid "Username"
+msgstr "Username"
+
+# msgid "Username"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:96
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:41
+msgid "Admin Username"
+msgstr "Admin Username"
+
+# msgid "Password"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:103
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:47
+msgid "Admin Password"
+msgstr "Admin Password"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:109
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:77
+#: src/modules/measurements/components/MeasuringInstrumentUpdatesTable/MeasuringInstrumentUpdatesTable.js:74
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:61
+msgid "Description"
+msgstr "Description"
+
+# msgid "Mark measurement"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:113
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:67
+msgid "Distance measurement"
+msgstr "Distance measurement"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:118
+msgid "Advanced"
+msgstr ""
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:123
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:82
+msgid "Debug mode"
+msgstr ""
+
+# msgid "Record saved"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:130
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:95
+msgid "Record video"
+msgstr "Record video"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:138
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:141
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:108
+msgid "Video Quality"
+msgstr "Video Quality"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:150
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:115
+msgid "Battery type"
+msgstr ""
+
+# msgid "Peak hours"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:156
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:121
+msgid "Battery ta hours"
+msgstr "Battery ta hours"
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:162
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:127
+msgid "Battery standby hours"
+msgstr ""
+
+# msgid "Activate account"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/ArgosConfigForm.js:168
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:133
+msgid "Battery count"
+msgstr "Battery count"
+
+# msgid "Configuration"
+#: src/modules/measurements/components/CreateMeasuringInstrumentConfigScreen/CreateMeasuringInstrumentConfigScreen.js:48
+msgid "Configuration created."
+msgstr "Configuration created."
+
+#: src/modules/measurements/components/CreateMeasuringInstrumentScreen/CreateMeasuringInstrumentScreen.js:11
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/PaneEditMeasuringInstrument.js:25
+msgid "Measuring instrument"
+msgstr "Measuring instrument"
+
+# msgid "Measuring instrument has been created."
+#: src/modules/measurements/components/CreateMeasuringInstrumentScreen/CreateMeasuringInstrumentScreen.js:16
+msgid "Measuring instrument ({{ serial }}) created."
+msgstr "Measuring instrument ({{ serial }}) created."
+
+#: src/modules/measurements/components/CreateMeasuringSiteScreen/CreateMeasuringSiteScreen.js:13
+#: src/modules/measurements/components/EditMeasuringSiteScreen/EditMeasuringSiteScreen.js:18
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:20
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:51
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:320
+msgid "Measuring site"
+msgstr "Measuring site"
+
+# msgid "Measuring site has been created."
+#: src/modules/measurements/components/CreateMeasuringSiteScreen/CreateMeasuringSiteScreen.js:17
+msgid "Measuring site ({{ name }}) created."
+msgstr "Measuring site ({{ name }}) created."
+
+#: src/modules/measurements/components/CreateReportScreen/CreateReportScreen.js:73
+msgid ""
+"No data available to generate the report. Please make sure the measurement "
+"has data and that your filter settings are correct."
+msgstr ""
+
+# msgid "No measurement data available"
+#: src/modules/measurements/components/CreateReportScreen/CreateReportScreen.js:118
+msgid "No measuring site available"
+msgstr "No measuring site available"
+
+#: src/modules/measurements/components/CreateReportScreen/DownloadReport.js:32
+msgid "Download report"
+msgstr "Download report"
+
+#: src/modules/measurements/components/CreateReportScreen/DropzonePanel.js:31
+msgid "Upload logo file"
+msgstr "Upload logo file"
+
+#: src/modules/measurements/components/CreateReportScreen/DropzonePanel.js:39
+msgid "Drop file or click to select"
+msgstr "Drop file or click to select"
+
+#: src/modules/measurements/components/CreateReportScreen/DropzonePanel.js:44
+msgid "Logo"
+msgstr "Logo"
+
+#: src/modules/measurements/components/CreateReportScreen/DropzonePanel.js:51
+msgid "Remove logo"
+msgstr "Remove logo"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:143
+msgid "Report format"
+msgstr "Report format"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:182
+msgid "Times"
+msgstr "Times"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:186
+#: src/modules/measurements/components/CreateReportScreen/Form.js:188
+msgid "Weekdays"
+msgstr "Weekdays"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:192
+msgid "Misc"
+msgstr "Misc"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:209
+msgid "Begin evaluation period"
+msgstr "Begin evaluation period"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:225
+msgid "End evaluation period"
+msgstr "End evaluation period"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:242
+msgid "Time Interval"
+msgstr "Time Interval"
+
+#: src/modules/measurements/components/CreateReportScreen/Form.js:256
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:121
+#: src/modules/measurements/components/ViewMeasuringInstrumentConfigScreen/ArgosConfigDataTable.js:144
+msgid "Download"
+msgstr "Download"
+
+#: src/modules/measurements/components/CrossingChart/CrossingChart.js:207
+msgid "No measurement data available"
+msgstr "No measurement data available"
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:100
+msgid "N"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:101
+msgid "NE"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:102
+msgid "E"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:103
+msgid "SE"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:104
+msgid "S"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:105
+msgid "SW"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:106
+msgid "W"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:107
+msgid "NW"
+msgstr ""
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:199
+#: src/modules/measurements/components/CrossingChart/Edge.js:200
+msgid "Out"
+msgstr "Out"
+
+#: src/modules/measurements/components/CrossingChart/Edge.js:199
+#: src/modules/measurements/components/CrossingChart/Edge.js:200
+msgid "In"
+msgstr "In"
+
+#: src/modules/measurements/components/CrossingChart/Tooltip.js:22
+msgid "Incoming"
+msgstr "Incoming"
+
+#: src/modules/measurements/components/CrossingChart/Tooltip.js:37
+msgid "Outgoing"
+msgstr "Outgoing"
+
+#: src/modules/measurements/components/CrossingChart/Tooltip.js:49
+#: src/modules/measurements/components/MeasurementScreen/ChartOverlay.js:77
+#: src/modules/tasks/components/TaskArtifactModal/TaskArtifactModal.js:150
+msgid "Close"
+msgstr "Close"
+
+#: src/modules/measurements/components/CrossingChartWrappers/NearNeighborChart.js:149
+msgid "Pedestrian Crossing Chart"
+msgstr "Pedestrian Crossing Chart"
+
+# msgid "Measurement date"
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:101
+msgid "Measurement data updated."
+msgstr "Measurement data updated."
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:107
+msgid "Track counting failed."
+msgstr ""
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:186
+msgid "Measurement ({{ name }}) deleted."
+msgstr "Measurement ({{ name }}) deleted."
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:195
+msgid "Measurement could not be deleted."
+msgstr "Measurement could not be deleted."
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:229
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/EditMeasuringInstrumentScreen.js:104
+msgid "Properties"
+msgstr "Properties"
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:246
+msgid "Change measuring site"
+msgstr "Change measuring site"
+
+# msgid "Edit profile"
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:264
+msgid "Edit port lines"
+msgstr "Edit port lines"
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:289
+msgid "OD Matrix"
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:313
+msgid "Data is calculated."
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:315
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:561
+msgid "This may take some time."
+msgstr ""
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:332
+msgid "Measurement set up required."
+msgstr "Measurement set up required."
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:335
+msgid "Please follow the steps below to finish measurement set up"
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:339
+msgid "Verify the directions in the \"Edit port lines\" tab."
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:344
+msgid "Complete the settings in the \"OD Matrix\" tab."
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/EditMeasurementScreen.js:349
+msgid ""
+"\n"
+"                        Measurement data is not valid any more. Please "
+"confirm the settings in the\n"
+"                        \"Edit port lines\" tab.\n"
+"                      "
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/Form.js:64
+#: src/modules/measurements/components/MeasurementWizard/MeasurementUplodData.js:19
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:159
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:162
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:169
+#: src/modules/measurements/components/MeasuringInstrumentsTable/MeasuringInstrumentsTable.js:88
+msgid "Instrument type"
+msgstr "Instrument type"
+
+#: src/modules/measurements/components/EditMeasurementScreen/Form.js:76
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:185
+#: src/modules/measurements/components/MeasuringInstrumentsTable/MeasuringInstrumentsTable.js:90
+#: src/modules/tasks/components/TasksTable/TasksList.js:185
+msgid "Owner"
+msgstr "Owner"
+
+#: src/modules/measurements/components/EditMeasurementScreen/Form.js:88
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:41
+msgid "Remark"
+msgstr ""
+
+# msgid "not available"
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementODMatrixForm.js:80
+msgid "No directions available."
+msgstr "No directions available."
+
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementPortLinesForm.js:95
+msgid "Update failed."
+msgstr ""
+
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementPortLinesForm.js:191
+msgid "Loading port lines."
+msgstr ""
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementPortLinesForm.js:197
+msgid "Measurement cannot be recounted"
+msgstr "Measurement cannot be recounted"
+
+#: src/modules/measurements/components/EditMeasurementScreen/MeasurementPortLinesForm.js:200
+msgid ""
+"\n"
+"              Recounting period for this measurement has passed. Changing "
+"portlines, polygons, or\n"
+"              distance lines after this period is not allowed and will not "
+"invoke a recounting\n"
+"              process.\n"
+"            "
+msgstr ""
+
+# msgid "Measuring site has been created."
+#: src/modules/measurements/components/EditMeasurementScreen/PaneSelectMeasuringSite.js:38
+msgid "Measuring site has been accepted."
+msgstr "Measuring site has been accepted."
+
+#: src/modules/measurements/components/EditMeasurementScreen/PaneSelectMeasuringSite.js:48
+msgid "Accept"
+msgstr ""
+
+# msgid "Measuring instrument has been deleted."
+#: src/modules/measurements/components/EditMeasuringInstrumentScreen/PaneEditMeasuringInstrument.js:37
+msgid "Measuring instrument ({{ serial }}) deleted."
+msgstr "Measuring instrument ({{ serial }}) deleted."
+
+# msgid "Measuring site has been deleted."
+#: src/modules/measurements/components/EditMeasuringSiteScreen/EditMeasuringSiteScreen.js:25
+msgid "Measuring site ({{ name }}) deleted."
+msgstr "Measuring site ({{ name }}) deleted."
+
+#: src/modules/measurements/components/EditPortLinesScreen/DrawableSnapshotImage.js:692
+#: src/modules/measurements/components/EditPortLinesScreenV2/Lines.js:342
+msgid "Clear all lines."
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/DrawableSnapshotImage.js:705
+#: src/modules/measurements/components/EditPortLinesScreenV2/Lines.js:356
+msgid "Reset to initial state."
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/DrawableSnapshotImage.js:721
+msgid "Add Line"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/DrawableSnapshotImage.js:723
+msgid "Max Lines Drawn"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:166
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:304
+msgid "Line"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:254
+msgid "Pedestrian Polygon"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:361
+msgid "Distance Line Length"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:384
+msgid "m"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreen/EditPortLinesScreen.js:516
+msgid "Show Tracks"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreenV2/Lines.js:231
+msgid "Add a Vehicle Polygon"
+msgstr ""
+
+#: src/modules/measurements/components/EditPortLinesScreenV2/Lines.js:256
+msgid "Add a Pedestrian Polygon"
+msgstr ""
+
+# msgid "Send invitation"
+#: src/modules/measurements/components/EditPortLinesScreenV2/Lines.js:328
+msgid "Save Modifications"
+msgstr "Save Modifications"
+
+#: src/modules/measurements/components/EditPortLinesScreenV2/SnapshotImage.js:340
+msgid "Pedestrian polygons shall not overlap each other."
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:215
+msgid "Measurement hours exceeded available quota that is "
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:236
+msgid "No credits will be used."
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:244
+msgid "Billing Type:"
+msgstr ""
+
+# msgid "Postal code"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:247
+msgid "Postpaid"
+msgstr "Postpaid"
+
+# msgid "Organization"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:247
+msgid "Organization Quota"
+msgstr "Organization Quota"
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:253
+msgid "Rate Per Hour:"
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:262
+msgid "Used Hours:"
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:269
+msgid "Estimate:"
+msgstr ""
+
+# msgid "Peak hours"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:276
+msgid "hours"
+msgstr "hours"
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:276
+msgid "hour"
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:276
+msgid "used up in organization quota."
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:298
+msgid "Plan Your Import"
+msgstr ""
+
+# msgid "Measurement 1"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:303
+msgid "Measurement Time"
+msgstr "Measurement Time"
+
+# msgid "Start"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:307
+msgid "Start:"
+msgstr "Start:"
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:316
+msgid "End: "
+msgstr ""
+
+# msgid "Measurement 1"
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:325
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:352
+msgid "Measurement Cost"
+msgstr "Measurement Cost"
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:342
+msgid "Resolve the errors to continue."
+msgstr ""
+
+#: src/modules/measurements/components/ImportPlanningScreen/ImportPlanningScreen.js:348
+msgid "You are ready to import. Click on the \"Continue\" button below."
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:23
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:39
+msgid "not available"
+msgstr "not available"
+
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:25
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:116
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:223
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:251
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:311
+msgid "Start date"
+msgstr "Start date"
+
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:26
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:126
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:237
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:258
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:317
+msgid "End date"
+msgstr "End date"
+
+# msgid "Devices"
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:28
+msgid "Device"
+msgstr "Device"
+
+#: src/modules/measurements/components/MeasurementBaseData/MeasurementBaseData.js:36
+msgid "Coordinates"
+msgstr "Coordinates"
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:137
+msgid "Measurement ({{ name }}) duplicated."
+msgstr "Measurement ({{ name }}) duplicated."
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:144
+msgid "Measurement ({{ name }}) was not duplicated."
+msgstr "Measurement ({{ name }}) was not duplicated."
+
+# msgid "Measurement 1"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:302
+msgid "Measurement (Vehicles)"
+msgstr "Measurement (Vehicles)"
+
+# msgid "Measurement 1"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:320
+msgid "Measurement (Bicycles)"
+msgstr "Measurement (Bicycles)"
+
+# msgid "Measurement data"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:341
+msgid "Measurement (Pedestrians)"
+msgstr "Measurement (Pedestrians)"
+
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:362
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:378
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:141
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:207
+msgid "Vehicles"
+msgstr "Vehicles"
+
+# msgid "Bicycle"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:396
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:412
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:177
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:222
+msgid "Bicycles"
+msgstr "Bicycles"
+
+# msgid "Crossing chart"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:430
+#: src/modules/measurements/components/MeasurementScreen/ChartOverlay.js:66
+msgid "Vehicles Crossing chart"
+msgstr "Vehicles Crossing chart"
+
+# msgid "Crossing chart"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:460
+#, fuzzy
+# msgid "Crossing chart"
+msgid "Pedestrian Route Chart"
+msgstr "Pedestrian Route Chart"
+
+# msgid "Vehicles"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:503
+msgid "Vehicle groups"
+msgstr "Vehicle groups"
+
+# msgid "Crossing chart"
+#: src/modules/measurements/components/MeasurementScreen/ArgosMeasurementScreenContent.js:530
+#: src/modules/measurements/components/MeasurementScreen/ChartOverlay.js:68
+msgid "Bicycles Crossing chart"
+msgstr "Bicycles Crossing chart"
+
+# msgid "Crossing chart"
+#: src/modules/measurements/components/MeasurementScreen/ChartOverlay.js:69
+msgid "Pedestrians Crossing chart"
+msgstr "Pedestrians Crossing chart"
+
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:137
+msgid "Objects Analysis"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:184
+msgid "Pedestrians"
+msgstr ""
+
+# msgid "Speed values"
+#: src/modules/measurements/components/MeasurementScreen/CurrentSelectionData/CurrentSelectionData.js:193
+msgid "Speed Analysis"
+msgstr "Speed Analysis"
+
+#: src/modules/measurements/components/MeasurementScreen/MediaData.js:53
+msgid "Selected timeframe"
+msgstr "Selected timeframe"
+
+#: src/modules/measurements/components/MeasurementScreen/MediaData.js:76
+msgid "no image"
+msgstr "no image"
+
+#: src/modules/measurements/components/MeasurementScreen/MediaData.js:101
+msgid "Selection"
+msgstr "Selection"
+
+#: src/modules/measurements/components/MeasurementScreen/MediaData.js:111
+msgid "Map"
+msgstr "Map"
+
+#: src/modules/measurements/components/MeasurementScreen/MediaData.js:119
+msgid "Image"
+msgstr "Image"
+
+# msgid "Create report"
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:81
+msgid "CSV Report"
+msgstr "CSV Report"
+
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:87
+msgid "Default"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:92
+msgid "Default + Meta / VZA Web"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/Navigation.js:102
+msgid "LISA+"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/PeakHours.js:30
+msgid "Peak hours"
+msgstr "Peak hours"
+
+#: src/modules/measurements/components/MeasurementScreen/PeakHours.js:36
+msgid "Phase"
+msgstr "Phase"
+
+#: src/modules/measurements/components/MeasurementScreen/PeakHours.js:39
+msgid "Peak time"
+msgstr "Peak time"
+
+# msgid "Tracking Version"
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:18
+msgid "Tracking results"
+msgstr "Tracking results"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:20
+msgid "Modified Configuration"
+msgstr "Modified Configuration"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:21
+msgid "Track Count Info"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:22
+msgid "Output Log"
+msgstr "Output Log"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:23
+msgid "Error Log"
+msgstr "Error Log"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:24
+msgid "Tegrastats Log"
+msgstr "Tegrastats Log"
+
+# msgid "Measurement 1"
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:25
+msgid "Measurement Argos File"
+msgstr "Measurement Argos File"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:28
+msgid "UI Version"
+msgstr "UI Version"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:29
+msgid "Detector Version"
+msgstr "Detector Version"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:30
+msgid "Tracking Version"
+msgstr "Tracking Version"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:31
+msgid "Counting Version"
+msgstr "Counting Version"
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:50
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:104
+msgid "Operation mode"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:61
+msgid "DataSet UUID"
+msgstr ""
+
+# msgid "Password"
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:84
+msgid "Zip Password"
+msgstr "Zip Password"
+
+# msgid "Download report"
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:134
+msgid "Download Argos"
+msgstr "Download Argos"
+
+# msgid "Upload"
+#: src/modules/measurements/components/MeasurementScreen/UploadData.js:160
+msgid "Upload data"
+msgstr "Upload data"
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementUplodData.js:17
+msgid "Unknown"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:61
+msgid ""
+"Measurement has already been uploaded. {{ location:Click here to get to the "
+"Measurement }}"
+msgstr ""
+
+# msgid "Upload a measurement file"
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:74
+msgid "Not a valid measurement file."
+msgstr "Not a valid measurement file."
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:77
+msgid "Can not merge files recorded with the same instrument."
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:80
+msgid "Can not match files with different measurement times."
+msgstr ""
+
+# msgid "This field is required."
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:86
+msgid "The flat rate is expired."
+msgstr "The flat rate is expired."
+
+# msgid "The device has not been provisioned yet."
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:89
+msgid "The flat rate has not been started yet."
+msgstr "The flat rate has not been started yet."
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:92
+msgid "The flat rate is expired and maximum quota has been exceeded."
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:95
+msgid ""
+"The flat rate has not been started yet and maximum quota has been exceeded."
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:98
+msgid ""
+"You are not allowed to import measurements for this measuring instrument."
+msgstr ""
+
+# msgid "Customer has been created."
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:101
+msgid "The operation has been canceled."
+msgstr "The operation has been canceled."
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:110
+msgid "An unknown error occurred."
+msgstr ""
+
+# msgid "Upload logo file"
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:120
+msgid "Upload failed"
+msgstr "Upload failed"
+
+# msgid "Upload logo file"
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:128
+msgid "Upload failed."
+msgstr "Upload failed."
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:344
+msgid "Plan"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:355
+msgid "Draw port lines"
+msgstr ""
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:392
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:412
+msgid "Measurement ({{ name }}) has been created."
+msgstr "Measurement ({{ name }}) has been created."
+
+# msgid "Measurement has been deleted."
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:410
+msgid "Measurement ({{ name }}) has been updated."
+msgstr "Measurement ({{ name }}) has been updated."
+
+# msgid "Measurement date"
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:486
+msgid "Measurement(s) created."
+msgstr "Measurement(s) created."
+
+# msgid "Personal data"
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:554
+msgid "Preparing data"
+msgstr "Preparing data"
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:574
+msgid "The following files are not valid"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:609
+msgid "Cancel Upload and Reset"
+msgstr ""
+
+#: src/modules/measurements/components/MeasurementWizard/MeasurementWizard.js:619
+msgid "The following file(s) will be used"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentConfigListScreen/MeasuringInstrumentConfigListScreen.js:38
+msgid "Create new configuration"
+msgstr "Create new configuration"
+
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:71
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:79
+#: src/modules/measurements/components/MeasuringInstrumentUpdatesTable/MeasuringInstrumentUpdatesTable.js:76
+msgid "Created at"
+msgstr "Created at"
+
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:74
+msgid "Customer name"
+msgstr "Customer name"
+
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:75
+msgid "Customer description"
+msgstr "Customer description"
+
+#: src/modules/measurements/components/MeasuringInstrumentConfigsTable/MeasuringInstrumentConfigsTable.js:77
+msgid "Creator"
+msgstr "Creator"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:50
+msgid "De-Provision successful."
+msgstr ""
+
+# msgid "Login failed"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:54
+msgid "De-Provision failed."
+msgstr "De-Provision failed."
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:98
+msgid "Status"
+msgstr "Status"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:100
+msgid "The device has not been provisioned yet."
+msgstr "The device has not been provisioned yet."
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:110
+msgid "WiFi SSID"
+msgstr "WiFi SSID"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:114
+msgid "WiFi password"
+msgstr "WiFi password"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:120
+msgid "Jetson version"
+msgstr "Jetson version"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:124
+msgid "Jetpack version"
+msgstr "Jetpack version"
+
+# msgid "Set new password"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:129
+msgid "System User Password"
+msgstr "System User Password"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:140
+msgid "External Wi-Fi Connection"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:142
+msgid "Connected to WiFi"
+msgstr ""
+
+# msgid "Address"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:146
+msgid "IP Address"
+msgstr "IP Address"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:153
+msgid "Teltonika RMS"
+msgstr ""
+
+# msgid "Password"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:156
+msgid "RMS Password"
+msgstr "RMS Password"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:165
+msgid "Connection To RMS"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:168
+msgid "Connected"
+msgstr ""
+
+# msgid "Not edited"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:180
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:196
+msgid "Not Connected"
+msgstr "Not Connected"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:184
+msgid "Connection Open Until"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:204
+msgid "Connect"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:214
+msgid "Provisioning Details"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:218
+msgid "Initial GUI Admin User"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:222
+msgid "Initial GUI Admin Password"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentArgosStatusInfo.js:228
+msgid "De-Provision"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:111
+msgid "Start date can not be greater than end date."
+msgstr ""
+
+# msgid "Jetson version"
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:197
+msgid "System version"
+msgstr "Version"
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:219
+msgid "Flat Rate"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:268
+msgid "Flexible Postpaid"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:272
+msgid "Postpaid Plan"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:277
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:303
+msgid "Rate Per Hour"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:291
+msgid "Billing method"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:293
+msgid "POSTPAID"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:295
+msgid "FLAT RATE"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:297
+msgid "ORGANIZATION QUOTA"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentForm/MeasuringInstrumentForm.js:326
+msgid ""
+"\n"
+"                    Please confirm that DataCollect TrafficSystems GmbH "
+"charges for activating the\n"
+"                    flat rate. If not otherwise agreed, DataCollect "
+"TrafficSystems GmbH will contact\n"
+"                    you for billing purposes. Attention: The flat rate "
+"cannot be changed afterwards.\n"
+"                    Only once it has expired can a new flat rate be "
+"activated.\n"
+"                  "
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringInstrumentListScreen/MeasuringInstrumentListScreen.js:56
+msgid "Create new instrument"
+msgstr "Create new instrument"
+
+# msgid "Download"
+#: src/modules/measurements/components/MeasuringInstrumentListScreen/MeasuringInstrumentListScreen.js:62
+msgid "Download as CSV"
+msgstr "Download as CSV"
+
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:76
+msgid "Patch"
+msgstr ""
+
+# msgid "Measurement Date"
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:78
+#: src/modules/measurements/components/MeasuringInstrumentUpdatesTable/MeasuringInstrumentUpdatesTable.js:75
+msgid "Target instrument version"
+msgstr "Target instrument version"
+
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:80
+msgid "Applied"
+msgstr ""
+
+# msgid "Reset password"
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:83
+msgid "Old system user password"
+msgstr "Old system user password"
+
+# msgid "Set new password"
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:89
+msgid "New system user password"
+msgstr "New system user password"
+
+# msgid "Location"
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:96
+#: src/modules/measurements/components/MeasuringInstrumentUpdatesTable/MeasuringInstrumentUpdatesTable.js:78
+msgid "Action"
+msgstr "Action"
+
+#: src/modules/measurements/components/MeasuringInstrumentPatchesTable/MeasuringInstrumentPatchesTable.js:115
+msgid "Apply patch"
+msgstr ""
+
+# msgid "Confirmed"
+#: src/modules/measurements/components/MeasuringInstrumentPatchListScreen/MeasuringInstrumentPatchListScreen.js:32
+msgid "Patch confirmed."
+msgstr "Patch confirmed."
+
+# msgid "Data could not be saved."
+#: src/modules/measurements/components/MeasuringInstrumentPatchListScreen/MeasuringInstrumentPatchListScreen.js:37
+msgid "Patch could not be confirmed."
+msgstr "Patch could not be confirmed."
+
+#: src/modules/measurements/components/MeasuringInstrumentsTable/MeasuringInstrumentsTable.js:86
+msgid "Serial #"
+msgstr "Serial #"
+
+#: src/modules/measurements/components/MeasuringInstrumentsTable/MeasuringInstrumentsTable.js:110
+msgid "Unprovisioned"
+msgstr ""
+
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:118
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:300
+msgid "Search address"
+msgstr "Search address"
+
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:143
+msgid "Postal code"
+msgstr "Postal code"
+
+#: src/modules/measurements/components/MeasuringSiteForm/MeasuringSiteForm.js:146
+msgid "City"
+msgstr "City"
+
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/CreateOrUpdateMeasuringSite.js:38
+msgid "Name for new measuring site"
+msgstr "Name for new measuring site"
+
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/CreateOrUpdateMeasuringSite.js:52
+msgid "Create"
+msgstr "Create"
+
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:248
+msgid "Measuring site has been deleted."
+msgstr "Measuring site has been deleted."
+
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:251
+msgid "Measuring site has been created."
+msgstr "Measuring site has been created."
+
+# msgid "Measuring site has been created."
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:254
+msgid "Measuring site has been updated."
+msgstr "Measuring site has been updated."
+
+# msgid "User with this Email address already exists."
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:268
+msgid "Measuring site with this coordinates already exists."
+msgstr "Measuring site with this coordinates already exists."
+
+#: src/modules/measurements/components/SelectMeasuringSiteScreen/SelectMeasuringSiteScreen.js:270
+msgid "Unknown error."
+msgstr ""
+
+#: src/modules/measurements/components/SelectTimeIntervalsScreen/SelectTimeIntervalsScreen.js:84
+msgid "Check price"
+msgstr "Check price"
+
+#: src/modules/measurements/components/SelectTimeIntervalsScreen/SelectTimeIntervalsScreen.js:99
+msgid "No time interval selected"
+msgstr "No time interval selected"
+
+#: src/modules/measurements/components/SelectTimeIntervalsScreen/SelectTimeIntervalsScreen.js:109
+msgid "Total"
+msgstr "Total"
+
+#: src/modules/measurements/components/SpeedChart/SpeedChart.js:166
+msgid "Speed"
+msgstr "Speed"
+
+#: src/modules/measurements/components/SpeedChart/SpeedChart.js:168
+msgid "Ø Speed"
+msgstr "Ø Speed"
+
+#: src/modules/measurements/components/TimeVehiclesChart/TimeVehiclesChart.js:75
+msgid "Reset zoom"
+msgstr "Reset zoom"
+
+#: src/modules/measurements/components/TimeVehiclesChart/TimeVehiclesChart.js:104
+msgid "Pinch to zoom. Use two fingers to move viewport"
+msgstr "Pinch to zoom. Use two fingers to move viewport"
+
+#: src/modules/measurements/components/TimeVehiclesChart/TimeVehiclesChart.js:110
+msgid "Unset time selection"
+msgstr "Unset time selection"
+
+#: src/modules/measurements/components/VehicleClassDistributionChart/VehicleDistributionChart.js:76
+msgid "Other"
+msgstr ""
+
+#: src/modules/tasks/components/TaskArtifactModal/TaskArtifactModal.js:62
+msgid "Failed Measurement Upload object not found"
+msgstr ""
+
+#: src/modules/tasks/components/TaskArtifactModal/TaskArtifactModal.js:112
+msgid "["
+msgstr ""
+
+#: src/modules/tasks/components/TaskArtifactModal/TaskArtifactModal.js:145
+msgid "Resolve"
+msgstr ""
+
+#: src/modules/tasks/components/TasksTable/TasksList.js:181
+msgid "Task ID"
+msgstr ""
+
+# msgid "Last Name"
+#: src/modules/tasks/components/TasksTable/TasksList.js:182
+msgid "Task Name"
+msgstr "Task Name"
+
+# msgid "Status"
+#: src/modules/tasks/components/TasksTable/TasksList.js:186
+msgid "State"
+msgstr "State"
+
+#: src/modules/tasks/components/TasksTable/TasksList.js:187
+msgid "Progress"
+msgstr ""
+
+# msgid "Location"
+#: src/modules/tasks/components/TasksTable/TasksList.js:188
+msgid "Actions"
+msgstr ""
+
+#: src/modules/tasks/components/TasksTable/TasksTableRow.js:40
+msgid "Import"
+msgstr ""
+
+#: src/modules/tasks/components/TasksTable/TasksTableRow.js:42
+msgid "Merge"
+msgstr ""
+
+#: src/modules/tasks/components/TasksTable/TasksTableRow.js:44
+#: src/modules/tasks/components/TasksTable/TasksTableRow.js:46
+msgid "Split"
+msgstr ""
+
+#~ msgid "Record created."
+#~ msgstr "Record created."
+
+#~ msgid "Could not delete record"
+#~ msgstr "Could not delete record"
+
+#~ msgid "Record deleted."
+#~ msgstr "Record deleted."
+
+#~ msgid "Record updated."
+#~ msgstr "Record updated."
+
+#~ msgid "Do you want to try again?1"
+#~ msgstr "Do you want to try again?"
+
+#~ msgid "Try again1"
+#~ msgstr "Try again"
+
+#~ msgid "There was a problem loading the requested data.2"
+#~ msgstr "There was a problem loading the requested data."
+
+#~ msgid "Customer has been updated."
+#~ msgstr "Customer has been updated."
+
+#~ msgid "Distributor has been updated."
+#~ msgstr "Distributor has been updated."
+
+#~ msgid "Account has been updated."
+#~ msgstr "Account has been updated."
+
+#~ msgid "Account has been created."
+#~ msgstr "Account has been created."
+
+#~ msgid "No measuring site selected"
+#~ msgstr "No measuring site selected"
+
+#~ msgid "Total vehicles"
+#~ msgstr "Total vehicles"
+
+#~ msgid "Measurement already existed before upload."
+#~ msgstr "Measurement already existed before upload."
+
+#~ msgid "Deselect"
+#~ msgstr "Deselect"
+
+#~ msgid "MOT"
+#~ msgstr "MOT"
+
+#~ msgid "Measuring Instruments"
+#~ msgstr "Measuring Instruments"
+
+#~ msgid "Edit Measuring site"
+#~ msgstr "Edit Measuring site"
+
+#~ msgid "Create new:"
+#~ msgstr "Create new:"
+
+#~ msgid "Measuring Instrument"
+#~ msgstr "Measuring Instrument"
+
+#~ msgid "Account-ID"
+#~ msgstr "Account-ID"
+
+#~ msgid "First Name"
+#~ msgstr "First Name"
+
+#~ msgid "Delete account?"
+#~ msgstr "Delete account?"
+
+#~ msgid "Measurement 2"
+#~ msgstr "Measurement 2"
+
+#~ msgid "Instrument Type"
+#~ msgstr "Instrument Type"
+
+#~ msgid "User activities"
+#~ msgstr "User activities"
+
+#~ msgid "Please select an account"
+#~ msgstr "Please select an account"
+
+#~ msgid "Checkout"
+#~ msgstr "Checkout"
+
+#~ msgid "I accept the {{ link:terms and conditions }}"
+#~ msgstr "I accept the {{ link:terms and conditions }}"
+
+#~ msgid "Time interval"
+#~ msgstr "Time interval"
+
+#~ msgid "Buy now"
+#~ msgstr "Buy now"
+
+#~ msgid "Upload logo file: Drop file or click to select"
+#~ msgstr "Upload logo file: Drop file or click to select"
+
+#~ msgid "Assign to other measuring site"
+#~ msgstr "Assign to other measuring site"
+
+#~ msgid "Contact person"
+#~ msgstr "Contact person"
+
+#~ msgid "Comment"
+#~ msgstr "Comment"
+
+#~ msgid "Password must be given"
+#~ msgstr "Password must be given"
+
+#~ msgid "New customer"
+#~ msgstr "New customer"
+
+#~ msgid "New distributor"
+#~ msgstr "New distributor"
+
+#~ msgid "E-Mail address is invalid"
+#~ msgstr "E-Mail address is invalid"
+
+#~ msgid "Average Speed"
+#~ msgstr "Average Speed"
+
+#~ msgid "Amount samples"
+#~ msgstr "Amount samples"
+
+#~ msgid "Average speed"
+#~ msgstr "Average speed"
+
+#~ msgid "Adresse"
+#~ msgstr "Adresse"
+
+#~ msgid "URL"
+#~ msgstr "URL"
+
+#~ msgid "Name is required"
+#~ msgstr "Name is required"
+
+#~ msgid "unit"
+#~ msgstr "unit"
+
+#~ msgid "url"
+#~ msgstr "url"
+
+#~ msgid "timezone"
+#~ msgstr "timezone"
+
+#~ msgid "Click to select"
+#~ msgstr "Click to select"
+
+#~ msgid "Finished"
+#~ msgstr "Finished"
+
+#~ msgid "Finish"
+#~ msgstr "Finish"
+
+#~ msgid "Time of day"
+#~ msgstr "Time of day"
+
+#~ msgid "Go to today"
+#~ msgstr "Go to today"
+
+#~ msgid "YYYY/MM/DD"
+#~ msgstr "YYYY/MM/DD"
+
+#~ msgid "HH:MM"
+#~ msgstr "HH:MM"
+
+#~ msgid "Available time intervals"
+#~ msgstr "Available time intervals"
+
+#~ msgid ""
+#~ "Select a measuring site on the map to assign the measurement to that site."
+#~ msgstr ""
+#~ "Select a measuring site on the map to assign the measurement to that site."
+
+#~ msgid ""
+#~ "If the measurement does not belong to an existing measuring site, you can "
+#~ "create a new one"
+#~ msgstr ""
+#~ "If the measurement does not belong to an existing measuring site, you can "
+#~ "create a new one"
+
+#~ msgid ""
+#~ "\n"
+#~ "                Select a measuring site on the map to assign the "
+#~ "measurement to that site. If the\n"
+#~ "                measurement does not belong to an existing measuring "
+#~ "site, you can create a new one\n"
+#~ "              "
+#~ msgstr ""
+#~ "\n"
+#~ "                Select a measuring site on the map to assign the "
+#~ "measurement to that site. If the\n"
+#~ "                measurement does not belong to an existing measuring "
+#~ "site, you can create a new one\n"
+#~ "              "
+
+#~ msgid "This measuring site does not contain any measurements"
+#~ msgstr "This measuring site does not contain any measurements"
+
+#~ msgid "Change language"
+#~ msgstr "Change language"

@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<path
+  className="arrowhead"
+  d="M101,89 L110,89 L106,86  L101,89Z"
+  strokeWidth="0"
+/>
+`;

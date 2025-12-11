@@ -1,0 +1,49 @@
+# @name: Get billing info
+GET {{base_url}}/billing/invoices/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Bills listed", 200);
+%}
+
+###
+
+# @name: Update external invoice number on an internal invoices
+# Update data here
+PUT {{base_url}}/billing/invoices/set-invoice-number/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "invoices": [
+    0
+  ],
+  "external_invoice_number": "string"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Bills updated", 200);
+%}
+
+###
+
+# @name: Update external invoice number on an internal invoice
+# Update data here
+PUT {{base_url}}/billing/invoices/{{bill_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "external_invoice_number": "string"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Bill updated", 200);
+%}

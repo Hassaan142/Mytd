@@ -1,0 +1,118 @@
+# @name: Provision Mobile Argos Instrument
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "system_version": "1.6.1",
+  "jetsonSerial": "4.4",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operationMode": "mobile"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument provisioned", 200);
+%}
+
+###
+# @name: Provision Mobile-Online Argos Instrument
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "jetsonSerial": "4.4",
+  "system_version": "1.6.1",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operationMode": "mobile_online",
+  "teltonikaGateway": {
+    "deviceSeries": "rut",
+    "serial": "1126493131",
+    "mac": "001E42562D1B",
+    "imei": "864677067688200",
+    "name": "42_test_dtc",
+    "password": "Satf5dJE8MOJ"
+  }
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument provisioned", 200);
+%}
+
+###
+
+
+# @name: Provision Near-Realtime Argos Instrument (Argos Permanent)
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "jetsonSerial": "4.4",
+  "system_version": "1.6.1",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operation_mode": "near-realtime",
+  "teltonikaGateway": {
+    "deviceSeries": "rut",
+    "serial": "1126493131",
+    "mac": "001E42562D1B",
+    "imei": "864677067688200",
+    "name": "42_test_dtc",
+    "password": "Satf5dJE8MOJ"
+  },
+  "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIIEijCCAnICAQAwRTELMAkGA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUx\nITAfBgNVBAoMGEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDCCAiIwDQYJKoZIhvcN\nAQEBBQADggIPADCCAgoCggIBAMJhlcBXC4c+Pf5iDofk1rlD67Mjp4aU9n1cTLFK\nK/L+qYUF56Jwosh3SI/eQZwq9ZzNY1znk+8Ko2U1aCrHBxV1Uvjl0X45EigO46Iw\ng5kgxYkxg51A9e6BCR2GXXyyZk1g8yaKGGO1W0OE63cq/oyvQ0BcCKleeuKSxq+g\n0EahwNJ1WMzjIo/wnXkfkNtcGBeUVJOPQ1Ol5ToZskODx2K86z/J5lSCH/SECWW6\n+TnJILddAF0W6/RgNI+BkrD4vE/W8Usw7kjm63I1SuNfVXObRL1ZGJBj/PQmozlP\nAxx6Qs5aHaWSSxcu/EneRIjRHA/rZ1obEHMW9NwQTg1qzlRsu1lWF5XoiQxr7SBE\nsyNUkec8mXbh0NX87W+WKfnfZDvzUlDUKU4GN5POd0XEwsuXp444NJtgJRAr3oWg\nx2TNW2ZI2GB7Uy1g9Hh+EvGgKXSZb+E9RXlF8ERzPDe1G9aj6ZRpXPjQokMuQFVG\nixdL86Rrd2yUaQQtEpEXklJRmt11Q2tt6qdJFSpZnUSHu6W7vmDLkCsQk69TuI+t\nGnG5wvDmIxn7BlgI0KrRx8BEvB3RPlpv0KKN9nsGM3k7fCsBNfI1u0lxmywyByas\nE0Pg3QVp2l8KfUAZXlZlpuNm/oO/ucSbNIQmeR3qv5xlLR3CBGYEL+6W84aWDfc0\noBmNAgMBAAGgADANBgkqhkiG9w0BAQsFAAOCAgEAm8sUFNMPV9ZK0n40QnPUKlSO\ndiTI2kfnRj0MIeffQphPyM7J12q/p+4LEH1aUYsDNGOi5+USzP+OFh/mKkT7bwbA\ntMu4R/etB0NjmAmyguRbN8QE+GrLwJpnHRrXK6otmgxl/jzcrezqZpccBr2XHwfb\nXv8h4OQ8w9r9XBy+hmfyFmOAnki/yO8TjcsPIMYc5vqtvKHZkJCM+IEGjoTUvCjV\nq1lOBx0v85qLsjEXUVE+7So4tG6TwANg+ah0BbkBqVQPAKiFJXiY0zzQkShmnM0+\n1uEWtdtZg5+fFGFiSZltbT38MnOvM4wADWTYHxGb5h6BwgFFtd49CZtRxgi48vJK\n9IwlRNYQNhyu82vuwYnvASgdDsH8O7dkCJ4olje3/tqAu7hjpV6bw6b+DzTgm/iy\nyWVldDm3orIMVOef7Jhl3kgCljOQj0wBb1q466rMHb5AjeqKThqIlMG+dKFovLkl\ndUUtrRCpL5qwjn1NiW+VRuK2jPnxozeSgwVNjQiFECRkuH6i6iVJBPj8yrXSuve8\nPq4RTPyPNmeISc6NN+wuGlYnM6hfb09D8i/GEOOgbVRX9vZCLf4yOFy/omkQ5c2a\niww+IYU/5bMAK7DANjuB2yYNZzAwhKsk210pFx4+6ZcVilkEsw9tVNvrx/RXx0oi\nRcWTNkOfauuH878FmDc=\n-----END CERTIFICATE REQUEST-----\n"
+}
+
+# @name: Provision Mobile LTE MYTD2 Argos Instrument
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "jetsonSerial": "4.4",
+  "system_version": "1.6.1",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operation_mode": "mobile_lte_mytd",
+  "teltonikaGateway": {
+    "deviceSeries": "rut",
+    "serial": "1126493131",
+    "mac": "001E42562D1B",
+    "imei": "864677067688200",
+    "name": "42_test_dtc",
+    "password": "Satf5dJE8MOJ"
+  },
+  "csr": "-----BEGIN CERTIFICATE REQUEST-----\nMIIEijCCAnICAQAwRTELMAkGA1UEBhMCQVUxEzARBgNVBAgMClNvbWUtU3RhdGUx\nITAfBgNVBAoMGEludGVybmV0IFdpZGdpdHMgUHR5IEx0ZDCCAiIwDQYJKoZIhvcN\nAQEBBQADggIPADCCAgoCggIBAMJhlcBXC4c+Pf5iDofk1rlD67Mjp4aU9n1cTLFK\nK/L+qYUF56Jwosh3SI/eQZwq9ZzNY1znk+8Ko2U1aCrHBxV1Uvjl0X45EigO46Iw\ng5kgxYkxg51A9e6BCR2GXXyyZk1g8yaKGGO1W0OE63cq/oyvQ0BcCKleeuKSxq+g\n0EahwNJ1WMzjIo/wnXkfkNtcGBeUVJOPQ1Ol5ToZskODx2K86z/J5lSCH/SECWW6\n+TnJILddAF0W6/RgNI+BkrD4vE/W8Usw7kjm63I1SuNfVXObRL1ZGJBj/PQmozlP\nAxx6Qs5aHaWSSxcu/EneRIjRHA/rZ1obEHMW9NwQTg1qzlRsu1lWF5XoiQxr7SBE\nsyNUkec8mXbh0NX87W+WKfnfZDvzUlDUKU4GN5POd0XEwsuXp444NJtgJRAr3oWg\nx2TNW2ZI2GB7Uy1g9Hh+EvGgKXSZb+E9RXlF8ERzPDe1G9aj6ZRpXPjQokMuQFVG\nixdL86Rrd2yUaQQtEpEXklJRmt11Q2tt6qdJFSpZnUSHu6W7vmDLkCsQk69TuI+t\nGnG5wvDmIxn7BlgI0KrRx8BEvB3RPlpv0KKN9nsGM3k7fCsBNfI1u0lxmywyByas\nE0Pg3QVp2l8KfUAZXlZlpuNm/oO/ucSbNIQmeR3qv5xlLR3CBGYEL+6W84aWDfc0\noBmNAgMBAAGgADANBgkqhkiG9w0BAQsFAAOCAgEAm8sUFNMPV9ZK0n40QnPUKlSO\ndiTI2kfnRj0MIeffQphPyM7J12q/p+4LEH1aUYsDNGOi5+USzP+OFh/mKkT7bwbA\ntMu4R/etB0NjmAmyguRbN8QE+GrLwJpnHRrXK6otmgxl/jzcrezqZpccBr2XHwfb\nXv8h4OQ8w9r9XBy+hmfyFmOAnki/yO8TjcsPIMYc5vqtvKHZkJCM+IEGjoTUvCjV\nq1lOBx0v85qLsjEXUVE+7So4tG6TwANg+ah0BbkBqVQPAKiFJXiY0zzQkShmnM0+\n1uEWtdtZg5+fFGFiSZltbT38MnOvM4wADWTYHxGb5h6BwgFFtd49CZtRxgi48vJK\n9IwlRNYQNhyu82vuwYnvASgdDsH8O7dkCJ4olje3/tqAu7hjpV6bw6b+DzTgm/iy\nyWVldDm3orIMVOef7Jhl3kgCljOQj0wBb1q466rMHb5AjeqKThqIlMG+dKFovLkl\ndUUtrRCpL5qwjn1NiW+VRuK2jPnxozeSgwVNjQiFECRkuH6i6iVJBPj8yrXSuve8\nPq4RTPyPNmeISc6NN+wuGlYnM6hfb09D8i/GEOOgbVRX9vZCLf4yOFy/omkQ5c2a\niww+IYU/5bMAK7DANjuB2yYNZzAwhKsk210pFx4+6ZcVilkEsw9tVNvrx/RXx0oi\nRcWTNkOfauuH878FmDc=\n-----END CERTIFICATE REQUEST-----\n"
+}
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument provisioned", 200);
+%}
+
+###
+
+# @name: Delete measuring instrument
+DELETE {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument deleted", 204);
+%}

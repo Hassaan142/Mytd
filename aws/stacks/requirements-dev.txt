@@ -1,0 +1,3 @@
+-r requirements.txt
+-r requirements-boto3_stubs.txt
+pytest==6.2.5

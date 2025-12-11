@@ -1,0 +1,3302 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-08 19:05+0000\n"
+"PO-Revision-Date: 2024-12-08 20:14+0100\n"
+"Last-Translator: Falk Brüggen <brueggen@datacollect.com>\n"
+"Language-Team: German <https://weblate.datacollect.com/projects/mytd2/mytd2-"
+"backend/de/>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.5\n"
+
+#: accounts/models.py:53
+msgid "Email address"
+msgstr "E-Mail Adresse"
+
+#: accounts/models.py:56
+msgid "Date created"
+msgstr "Erstellungsdatum"
+
+#: accounts/models.py:57
+msgid "Date of confirm"
+msgstr "Bestätigungsdatum"
+
+#: accounts/models.py:59
+msgid "Date of last sent activation eMail"
+msgstr "Datum der letzten gesendeten Aktivierungs-Mail"
+
+#: accounts/models.py:62
+msgid "active"
+msgstr "aktiv"
+
+#: accounts/models.py:65
+msgid ""
+"Designates whether this user should be treated as active. Unselect this "
+"instead of deleting accounts."
+msgstr ""
+"Bestimmt ob dieser Benutzer aktiv ist. Ein Benutzer sollte nie gelöscht "
+"werden sondern nur deaktiviert."
+
+#: accounts/models.py:70
+msgid "staff status"
+msgstr "Mitarbeiter Status"
+
+#: accounts/models.py:72
+msgid "Designates whether the user can log into this admin site."
+msgstr ""
+"Bestimmt ob sich ein Benutzer in den Administrationsbereich einloggen kann."
+
+#: accounts/models.py:76
+msgid "First name"
+msgstr "Vorname"
+
+#: accounts/models.py:77
+msgid "Last name"
+msgstr "Nachname"
+
+#: accounts/models.py:80
+msgid "Honorific prefix"
+msgstr "Titel"
+
+#: accounts/models.py:83
+msgid "Honorific suffix"
+msgstr "Ehrensuffix"
+
+#: accounts/models.py:90
+msgid "Is being delete?"
+msgstr "Wird gelöscht?"
+
+#: accounts/models.py:103
+msgid "User"
+msgstr "Benutzer"
+
+#: accounts/models.py:104
+msgid "Users"
+msgstr "Benutzer"
+
+#: accounts/models.py:168
+msgid "Invitation for"
+msgstr "Einladung für"
+
+#: accounts/models.py:202
+msgid "Registration completed"
+msgstr "Registrierung abgeschlossen"
+
+#: accounts/models.py:221
+msgid "Password reset on"
+msgstr "Passwort Reset am"
+
+#: accounts/serializers.py:63
+msgid "Your account has been deactivated. Please contact your distributor."
+msgstr "Ihr Konto wurde deaktiviert. Bitte wenden Sie sich an Ihren Händler."
+
+#: accounts/serializers.py:66
+msgid "Your account has been deactivated. Please contact DataCollect."
+msgstr "Ihr Konto wurde deaktiviert. Bitte wenden Sie sich an DataCollect."
+
+#: accounts/serializers.py:231
+msgid "Max. number of accounts reached."
+msgstr "Max. Anzahl Benutzerkonten erreicht."
+
+#: accounts/serializers.py:239
+msgid "Max. number of active accounts reached."
+msgstr "Max. Anzahl aktiver Benutzerkonten erreicht."
+
+#: accounts/tasks.py:14
+msgid "Your account was deleted."
+msgstr "Ihr Benutzerkonto wurde gelöscht."
+
+#: accounts/tasks.py:15
+#, python-brace-format
+msgid "Your account {user.email} was deleted."
+msgstr "Ihr Benutzerkonto {user.email} wurde gelöscht."
+
+#: accounts/templates/accounts/invitation.html:3
+#, python-format
+msgid ""
+"\n"
+"<p>You're receiving this email because someone invited you to %(site_name)s."
+"</p>"
+msgstr ""
+"\n"
+"<p>Sie erhalten diese Mail, da jemand Sie zu %(site_name)s eingeladen hat.</"
+"p>"
+
+#: accounts/templates/accounts/invitation.html:6
+#: accounts/templates/accounts/invitation.txt:5
+msgid "Please go to the following page to complete the registration process:"
+msgstr ""
+"Bitte gehen Sie zu folgender Seite um den Prozess der Registrierung "
+"abzuschließen:"
+
+#: accounts/templates/accounts/invitation.html:9
+#: accounts/templates/accounts/invitation.txt:8
+#: accounts/templates/accounts/password_reset.html:9
+#: accounts/templates/accounts/password_reset.txt:9
+#: accounts/templates/accounts/registration_completed.html:5
+#: accounts/templates/accounts/registration_completed.txt:5
+#: measuring/templates/measuring/email_object_delete_confirm.html:7
+#: measuring/templates/measuring/email_object_delete_confirm.txt:7
+msgid "Thanks for using our site!"
+msgstr "Vielen Dank für das Interesse an unserem Service!"
+
+#: accounts/templates/accounts/invitation.html:11
+#: accounts/templates/accounts/invitation.txt:10
+#: accounts/templates/accounts/password_reset.html:11
+#: accounts/templates/accounts/password_reset.txt:11
+#: accounts/templates/accounts/registration_completed.html:7
+#: accounts/templates/accounts/registration_completed.txt:7
+#: measuring/templates/measuring/email_object_delete_confirm.html:9
+#: measuring/templates/measuring/email_object_delete_confirm.txt:9
+#: measuring/templates/measuring/email_object_delete_fail.html:7
+#: measuring/templates/measuring/email_object_delete_fail.txt:7
+#, python-format
+msgid "The %(site_name)s team"
+msgstr "Das %(site_name)s Team"
+
+#: accounts/templates/accounts/invitation.txt:3
+#, python-format
+msgid ""
+"You're receiving this email because someone invited you to %(site_name)s."
+msgstr ""
+"Sie erhalten diese Mail, da jemand Sie zu %(site_name)s eingeladen hat."
+
+#: accounts/templates/accounts/password_reset.html:3
+#: accounts/templates/accounts/password_reset.txt:3
+#, python-format
+msgid ""
+"You're receiving this email because you requested a password reset for your "
+"user account at %(site_name)s."
+msgstr ""
+"Sie erhalten diese Mail, weil Sie einen Rücksetzung des Passwortes für Ihr "
+"Benutzerkonto auf %(site_name)s angefordert haben."
+
+#: accounts/templates/accounts/password_reset.html:5
+#: accounts/templates/accounts/password_reset.txt:5
+msgid "Please go to the following page and choose a new password:"
+msgstr ""
+"Bitte gehen Sie zu folgender Seite und legen Sie ein neues Kennwort fest:"
+
+#: accounts/templates/accounts/password_reset.html:7
+#: accounts/templates/accounts/password_reset.txt:7
+msgid "Your username, in case you've forgotten:"
+msgstr "Ihr Benutzername für den Fall, dass Sie ihn vergessen haben:"
+
+#: accounts/templates/accounts/registration_completed.html:3
+#: accounts/templates/accounts/registration_completed.txt:3
+msgid "Your account is ready to use!"
+msgstr "Ihr Benutzerkonto ist einsatzbereit!"
+
+#: accounts/views.py:233
+msgid "The organization admin user can not be deleted."
+msgstr "Der Administrator der Organisation kann nicht gelöscht werden."
+
+#: accounts/views.py:246 accounts/views.py:279
+msgid "User is not activated."
+msgstr "Benutzer ist nicht aktiviert."
+
+#: billing/models.py:22 measuring/model_fields.py:146 measuring/models.py:310
+msgid "Measuring Instrument"
+msgstr "Gerät"
+
+#: billing/models.py:28 measuring/models.py:226 measuring/models.py:2293
+#: measuring/tasks.py:388
+msgid "Measurement"
+msgstr "Messung"
+
+#: billing/models.py:40 measuring/models.py:641 measuring/models.py:929
+#: measuring/models.py:2243 measuring/models.py:3006 reporting/models.py:135
+msgid "Creator"
+msgstr "Ersteller"
+
+#: billing/models.py:48 measuring/models.py:274 measuring/models.py:650
+#: measuring/models.py:2254 measuring/models.py:3017 measuring/models.py:3218
+#: reporting/models.py:145
+msgid "Owner"
+msgstr "Besitzer"
+
+#: billing/models.py:55 measuring/models.py:803
+msgid "Data start"
+msgstr "Start der Daten"
+
+#: billing/models.py:56 measuring/models.py:804
+msgid "Data end"
+msgstr "Ende der Daten"
+
+#: billing/models.py:60 measuring/models.py:442 measuring/models.py:700
+#: measuring/models.py:2250 measuring/models.py:3013 reporting/models.py:141
+#: system/models.py:40 system/models.py:69 system/models.py:187
+#: system/models.py:220
+msgid "Created at"
+msgstr "Erstellt am"
+
+#: billing/models.py:70 measuring/models.py:270
+msgid "Serial"
+msgstr "Seriennummer"
+
+#: billing/models.py:72
+msgid "Measuring Site Name"
+msgstr "Name des Messstandorts"
+
+#: billing/models.py:73
+msgid "Creator Email"
+msgstr "E-Mail-Adresse des Erstellers"
+
+#: billing/models.py:76
+msgid "Creator First name"
+msgstr "Ersteller Vorname"
+
+#: billing/models.py:79
+msgid "Creator Last name"
+msgstr "Ersteller Nachname"
+
+#: billing/models.py:81
+msgid "Owner UUID"
+msgstr "Eigentümer-UUID"
+
+#: billing/models.py:83
+msgid "Owner Master data ID"
+msgstr "Stammdaten-ID des Eigentümers"
+
+#: billing/models.py:85
+msgid "Owner Name"
+msgstr "Eigentümer Name"
+
+#: billing/models.py:87
+msgid "Owner's Parent Distributor UUID"
+msgstr "UUID des übergeordneten Distributors des Eigentümers"
+
+#: billing/models.py:90
+msgid "Owner's Parent Distributor Master data ID"
+msgstr "Stammdaten-ID des übergeordneten Distributors des Eigentümers"
+
+#: billing/models.py:93
+msgid "Owner's Parent Distributor Name"
+msgstr "Name des übergeordneten Vertriebspartners des Eigentümers"
+
+#: configurations/models.py:74
+msgid "Time frame morning"
+msgstr "Zeitfenster morgens"
+
+#: configurations/models.py:80
+msgid "Time frame afternoon"
+msgstr "Zeitfenster mittags"
+
+#: configurations/models.py:86
+msgid "Time frame evening"
+msgstr "Zeitfenster abends"
+
+#: configurations/models.py:92
+msgid "Time frame night"
+msgstr "Zeitfenster nachts"
+
+#: configurations/models.py:135
+msgid "Speed metric"
+msgstr "Geschwindigkeits-Metrik"
+
+#: configurations/models.py:146 configurations/models.py:217
+#: measuring/reporting/core/xls.py:226
+msgid "Configuration"
+msgstr "Konfiguration"
+
+#: configurations/models.py:147
+msgid "Configurations"
+msgstr "Konfigurationen"
+
+#: configurations/models.py:211 measuring/models.py:948
+#: measuring/models.py:2993 measuring/reporting/core/xls.py:187
+#: organizations/models.py:91 reporting/models.py:219
+msgid "Name"
+msgstr "Name"
+
+#: configurations/models.py:212
+msgid "Interval from"
+msgstr "Intervall von"
+
+#: configurations/models.py:213
+msgid "Interval to"
+msgstr "Intervall bis"
+
+#: configurations/models.py:223
+msgid "Speed interval for Configuration"
+msgstr "Geschwindigkeitsintervall für Konfiguration"
+
+#: configurations/models.py:224
+msgid "Speed intervals for Configuration"
+msgstr "Geschwindigkeitsintervalle für Konfiguration"
+
+#: configurations/serializers.py:43
+msgid "Afternoon should begin after morning."
+msgstr "Mittag sollte nach dem Morgen beginnen."
+
+#: configurations/serializers.py:45
+msgid "Evening should begin after afternoon."
+msgstr "Abend sollte nach dem Mittag beginnen."
+
+#: configurations/serializers.py:47
+msgid "Night should begin after evening."
+msgstr "Nacht sollte nach dem Abend beginnen."
+
+#: configurations/serializers.py:49
+msgid "Night should end before morning."
+msgstr "Nacht sollte vor dem Morgen enden."
+
+#: configurations/serializers.py:82
+msgid "End should be greater than or equal to start."
+msgstr "Ende sollte größer oder gleich dem Beginn sein."
+
+#: measuring/admin.py:188 organizations/admin.py:16
+msgid "Base"
+msgstr "Basis"
+
+#: measuring/admin.py:199
+msgid "Sales model"
+msgstr "Vertriebsmodell"
+
+#: measuring/data/models.py:32 measuring/reporting/core/xls.py:72
+msgid "North"
+msgstr "Norden"
+
+#: measuring/data/models.py:36 measuring/reporting/core/xls.py:73
+msgid "South"
+msgstr "Süden"
+
+#: measuring/data/models.py:40 measuring/reporting/core/xls.py:74
+msgid "West"
+msgstr "Westen"
+
+#: measuring/data/models.py:44 measuring/reporting/core/xls.py:75
+msgid "East"
+msgstr "Osten"
+
+#: measuring/data/models.py:48 measuring/data/models.py:60
+msgid "North west"
+msgstr "Nordwesten"
+
+#: measuring/data/models.py:52
+msgid "South west"
+msgstr "Südwesten"
+
+#: measuring/data/models.py:56
+msgid "North east"
+msgstr "Nordosten"
+
+#: measuring/data/models.py:67 measuring/export/csv.py:316
+#: measuring/export/csv.py:323 measuring/reporting/core/xls.py:315
+msgid "Origin"
+msgstr "Quelle"
+
+#: measuring/data/models.py:71 measuring/export/csv.py:316
+#: measuring/export/csv.py:324 measuring/reporting/core/xls.py:317
+msgid "Destination"
+msgstr "Ziel"
+
+#: measuring/data/models.py:76 measuring/reporting/core/pdf.py:1112
+msgid "Vehicle Class"
+msgstr "Fahrzeugklasse"
+
+#: measuring/data/models.py:81 measuring/reporting/core/base.py:37
+#: reporting/models.py:106
+msgid "Car"
+msgstr "PKW"
+
+#: measuring/data/models.py:85 measuring/reporting/core/base.py:38
+#: reporting/models.py:107
+msgid "Bicycle"
+msgstr "Fahrrad"
+
+#: measuring/data/models.py:89 measuring/reporting/core/base.py:39
+#: reporting/models.py:108
+msgid "Motorbike"
+msgstr "Motorrad"
+
+#: measuring/data/models.py:93 measuring/reporting/core/base.py:40
+#: reporting/models.py:109
+msgid "Car with trailer"
+msgstr "PKW mit Anhänger"
+
+#: measuring/data/models.py:97 measuring/reporting/core/base.py:41
+#: reporting/models.py:110
+msgid "Transporter with window"
+msgstr "Transporter mit Fenster"
+
+#: measuring/data/models.py:101 measuring/reporting/core/base.py:42
+#: reporting/models.py:111
+msgid "Transporter without window"
+msgstr "Transporter ohne Fenster"
+
+#: measuring/data/models.py:105 measuring/reporting/core/base.py:43
+#: reporting/models.py:112
+msgid "Truck"
+msgstr "LKW"
+
+#: measuring/data/models.py:109 measuring/reporting/core/base.py:44
+#: reporting/models.py:113
+msgid "Truck with trailer"
+msgstr "LKW mit Anhänger"
+
+#: measuring/data/models.py:113 measuring/reporting/core/base.py:45
+#: reporting/models.py:114
+msgid "Semi trailer truck"
+msgstr "Sattelschlepper"
+
+#: measuring/data/models.py:117 measuring/reporting/core/base.py:46
+#: reporting/models.py:115
+msgid "Bus"
+msgstr "Bus"
+
+#: measuring/data/models.py:121 measuring/reporting/core/base.py:47
+#: measuring/reporting/reporter/pdf.py:503 reporting/models.py:116
+msgid "Pedestrian"
+msgstr "Fußgänger"
+
+#: measuring/data/models.py:125
+msgid "Passenger Car"
+msgstr "PKW"
+
+#: measuring/data/models.py:129
+msgid "Light Truck"
+msgstr "Leichter Lastkraftwagen"
+
+#: measuring/data/models.py:133
+msgid "Single-unit Truck"
+msgstr "LKW ohne Anhänger"
+
+#: measuring/data/models.py:137
+msgid "Combination Unit Truck"
+msgstr "Sattelkraftfahrzeug"
+
+#: measuring/data/models.py:144 measuring/export/csv.py:326
+msgid "Speed"
+msgstr "Geschwindigkeit"
+
+#: measuring/data/models.py:148
+msgid "Timestamp"
+msgstr "Zeitstempel"
+
+#: measuring/data/models.py:181
+msgid "Qualifier"
+msgstr "Güte"
+
+#: measuring/data/models.py:182
+msgid "Object ID"
+msgstr "Object ID"
+
+#: measuring/data/models.py:185
+msgid "Path taken by pedestrian"
+msgstr "Weg des Fußgängers"
+
+#: measuring/data/models.py:199
+msgid "ARGOS Measurement Object"
+msgstr "ARGOS Messobjekt"
+
+#: measuring/data/models.py:200
+msgid "ARGOS Measurement Objects"
+msgstr "ARGOS Messobjekte"
+
+#: measuring/data/models.py:238
+msgid "Internally generated track id"
+msgstr "Intern erzeugte Spur-ID"
+
+#: measuring/data/models.py:240
+msgid "Internally generated event id of track"
+msgstr "Intern erzeugte Ereignis-ID der Spur"
+
+#: measuring/data/models.py:242
+msgid "Track started at"
+msgstr "Track gestartet um"
+
+#: measuring/data/models.py:243
+msgid "Track ended at"
+msgstr "Spur endete um"
+
+#: measuring/data/models.py:248
+msgid "ARGOS Analysis Track Object"
+msgstr "ARGOS Analyse Track-Objekt"
+
+#: measuring/data/models.py:249
+msgid "ARGOS Analysis Track Objects"
+msgstr "ARGOS Analyse Track-Objekte"
+
+#: measuring/data/serializers.py:32
+#, python-brace-format
+msgid "\"{input}\" is not a valid choice."
+msgstr "\"{input}\" ist keine gültige Auswahl."
+
+#: measuring/data/serializers.py:33
+#, python-brace-format
+msgid "Expected a list of items but got type \"{input_type}\"."
+msgstr ""
+"Eine Liste von Elementen wurde erwartet, aber der Type \"{input_type}\" "
+"wurde erhalten."
+
+#: measuring/data/serializers.py:34
+msgid "This selection may not be empty."
+msgstr "Die Auswahl darf nicht leer sein."
+
+#: measuring/data/serializers.py:35
+#, python-brace-format
+msgid "Ensure this field has no more than {max_length} elements."
+msgstr ""
+"Vergewissern Sie sich, dass das Feld nicht mehr als {max_length} Elemente "
+"hat."
+
+#: measuring/export/csv.py:316 measuring/export/csv.py:321
+msgid "Date"
+msgstr "Datum"
+
+#: measuring/export/csv.py:316 measuring/export/csv.py:322
+#: measuring/reporting/core/xls.py:314 measuring/reporting/core/xls.py:407
+#: measuring/reporting/core/xls.py:680
+msgid "Time"
+msgstr "Zeit"
+
+#: measuring/export/csv.py:316 measuring/export/csv.py:325
+#: measuring/reporting/core/xls.py:320 measuring/reporting/core/xls.py:408
+msgid "Class"
+msgstr "Klasse"
+
+#: measuring/model_fields.py:156
+msgid "Postpaid Price Per Hour"
+msgstr "Postpaid-Preis pro Stunde"
+
+#: measuring/model_fields.py:178
+msgid "Postpaid Currency"
+msgstr "Postpaid-Währung"
+
+#: measuring/model_fields.py:182
+msgid "Euro"
+msgstr "Euro"
+
+#: measuring/model_fields.py:186
+msgid "United States Dollar"
+msgstr "US Dollar"
+
+#: measuring/model_fields.py:190
+msgid "Canadian Dollar"
+msgstr "Kanadischer Dollar"
+
+#: measuring/model_fields.py:194
+msgid "Mexican Peso"
+msgstr "Mexikanischer Peso"
+
+#: measuring/model_fields.py:198
+msgid "British Pount Sterling"
+msgstr "Britisches Pfund Sterling"
+
+#: measuring/models.py:207
+msgid "Instrument type"
+msgstr "Gerätetyp"
+
+#: measuring/models.py:217
+msgid "Video quality"
+msgstr "Video Qualität"
+
+#: measuring/models.py:267 measuring/models.py:2278 measuring/models.py:3038
+msgid "Is being deleted?"
+msgstr "Wird gelöscht?"
+
+#: measuring/models.py:269 system/models.py:36 system/models.py:327
+msgid "Version"
+msgstr "Version"
+
+#: measuring/models.py:281
+msgid "Public key of the device"
+msgstr "Öffentlicher Schlüssel des Gerätes"
+
+#: measuring/models.py:287
+msgid "Public key of the server"
+msgstr "Öffentlicher Schlüssel des Servers"
+
+#: measuring/models.py:294
+msgid "Private key of the server"
+msgstr "Private Schlüssel des Servers"
+
+#: measuring/models.py:301
+msgid "Flat Rate Start Date"
+msgstr "Flatrate Startdatum"
+
+#: measuring/models.py:304
+msgid "Flat Rate End Date"
+msgstr "Flatrate Enddatum"
+
+#: measuring/models.py:306
+msgid "Postpaid Active"
+msgstr "Postpaid Aktiv"
+
+#: measuring/models.py:311
+msgid "Measuring Instruments"
+msgstr "Geräte"
+
+#: measuring/models.py:343
+msgid "Is provision completed"
+msgstr "Ist die Bereitstellung abgeschlossen"
+
+#: measuring/models.py:436
+msgid "Jetpack software version used on the device"
+msgstr "Jetpack Software Version des Gerätes"
+
+#: measuring/models.py:439
+msgid "Jetson software version used on the device"
+msgstr "Jetson Software Version des Gerätes"
+
+#: measuring/models.py:445
+msgid "WIFI SSID"
+msgstr "WIFI SSID"
+
+#: measuring/models.py:449
+msgid "WIFI Password"
+msgstr "WIFI Passwort"
+
+#: measuring/models.py:453
+msgid "External WIFI SSID"
+msgstr "Externe WLAN-SSID"
+
+#: measuring/models.py:459
+msgid "External WIFI IP Address"
+msgstr "Externe WLAN-IP-Adresse"
+
+#: measuring/models.py:464
+msgid "WIFI Protocol"
+msgstr "WIFI Protokoll"
+
+#: measuring/models.py:468 measuring/models.py:670
+msgid "GUI Admin Password"
+msgstr "GUI Administrator Passwort"
+
+#: measuring/models.py:473
+msgid "System User Password"
+msgstr "System-Benutzer Passwort"
+
+#: measuring/models.py:477
+msgid "Operation Mode"
+msgstr "Betriebsmodus"
+
+#: measuring/models.py:484
+msgid "Teltonika RMS Information"
+msgstr "Teltonika RMS-Informationen"
+
+#: measuring/models.py:488 measuring/models.py:985
+msgid "UI Version"
+msgstr "UI Version"
+
+#: measuring/models.py:493 measuring/models.py:990
+msgid "Detector Version"
+msgstr "Detektor Version"
+
+#: measuring/models.py:498 measuring/models.py:995
+msgid "Tracking Version"
+msgstr "Tracking Version"
+
+#: measuring/models.py:503 measuring/models.py:1005
+msgid "Counting Version"
+msgstr "Counting Version"
+
+#: measuring/models.py:517 measuring/models.py:518
+msgid "Argos Instrument Status"
+msgstr "Argos Geräte Status"
+
+#: measuring/models.py:520
+msgid "Can provision ARGOS instrument"
+msgstr "Darf ARGOS Geräte provisionieren"
+
+#: measuring/models.py:631 measuring/models.py:795 measuring/models.py:919
+#: measuring/models.py:1458 measuring/models.py:2216 measuring/models.py:2991
+#: organizations/models.py:50 reporting/models.py:128 system/models.py:212
+msgid "UUID"
+msgstr "UUID"
+
+#: measuring/models.py:634 measuring/models.py:976
+msgid "Configuration file"
+msgstr "Konfigurationsdatei"
+
+#: measuring/models.py:657
+msgid "GUI Username"
+msgstr "GUI Benutzername"
+
+#: measuring/models.py:661
+msgid "GUI Password"
+msgstr "GUI Passwort"
+
+#: measuring/models.py:665
+msgid "GUI Admin Username"
+msgstr "GUI Administrator Benutzername"
+
+#: measuring/models.py:673
+msgid "GUI Customer name"
+msgstr "GUI Kunden Benutzername"
+
+#: measuring/models.py:677
+msgid "GUI Customer description"
+msgstr "GUI Kunden Beschreibung"
+
+#: measuring/models.py:681
+msgid "Debug mode"
+msgstr "Debug Modus"
+
+#: measuring/models.py:682
+msgid "Record video"
+msgstr "Video aufnehmen"
+
+#: measuring/models.py:685
+msgid "Distance measurement"
+msgstr "Distanz Messung"
+
+#: measuring/models.py:688
+msgid "Battery type"
+msgstr "Battery Typ"
+
+#: measuring/models.py:691
+msgid "Battery ta hours"
+msgstr "Batterie ta Stunden"
+
+#: measuring/models.py:694
+msgid "Battery standby hours"
+msgstr "Batterie Standby Stunden"
+
+#: measuring/models.py:697
+msgid "Battery count"
+msgstr "Anzahl Batterien"
+
+#: measuring/models.py:708
+msgid "Argos Instrument Configuration"
+msgstr "ARGOS Geräte Konfiguration"
+
+#: measuring/models.py:709
+msgid "Argos Instrument Configurations"
+msgstr "ARGOS Geräte Konfigurationen"
+
+#: measuring/models.py:792
+msgid "Start can not be greater than end."
+msgstr "Start darf nicht größer als Ende sein."
+
+#: measuring/models.py:806
+msgid "Is speed measured?"
+msgstr "Wurde Geschwindigkeit gemessen?"
+
+#: measuring/models.py:808
+msgid "Indicates if the measurement data contains speed information."
+msgstr "Zeigt an, ob die Messdaten Geschwindigkeitsinformationen enthalten."
+
+#: measuring/models.py:810
+msgid "Data count"
+msgstr "Anzahl der Daten"
+
+#: measuring/models.py:815
+msgid "Valid"
+msgstr "Gültig"
+
+#: measuring/models.py:816
+msgid "Stale"
+msgstr "Veraltet"
+
+#: measuring/models.py:817
+msgid "In progress"
+msgstr "In Bearbeitung"
+
+#: measuring/models.py:820
+msgid "Data status"
+msgstr "Status der Daten"
+
+#: measuring/models.py:827
+msgid "Measurement data set"
+msgstr "Messdatensatz"
+
+#: measuring/models.py:828
+msgid "Measurement data sets"
+msgstr "Messdatensätze"
+
+#: measuring/models.py:922 measuring/models.py:1461
+msgid "Data set"
+msgstr "Datensatz"
+
+#: measuring/models.py:936
+msgid "Uploaded at"
+msgstr "Hochgeladen am"
+
+#: measuring/models.py:946 measuring/models.py:1465
+msgid "Measurement time"
+msgstr "Messzeit"
+
+#: measuring/models.py:950
+msgid "ARGOS file"
+msgstr "ARGOS-Datei"
+
+#: measuring/models.py:951
+msgid "ARGOS file."
+msgstr "ARGOS-Datei."
+
+#: measuring/models.py:958
+msgid "Tracking results file"
+msgstr "Datei mit den Tracking-Ergebnissen"
+
+#: measuring/models.py:959
+msgid "Tracking file generated by the ARGOS device."
+msgstr "Tracking-Datei, die vom ARGOS-Gerät generiert wurde."
+
+#: measuring/models.py:966 measuring/models.py:1467
+msgid "Counting file"
+msgstr "Zähldatei"
+
+#: measuring/models.py:967 measuring/models.py:1468
+msgid "Result of the MOT based counting."
+msgstr "Ergebnis der MOT basierten Zählung."
+
+#: measuring/models.py:973
+msgid "S3 directory containing file blocks"
+msgstr "S3-Verzeichnis mit Dateiblöcken"
+
+#: measuring/models.py:981
+msgid "Zip password"
+msgstr "Zip Passwort"
+
+#: measuring/models.py:1000
+msgid "Counting Version On Upload"
+msgstr "Counting Version bei Upload"
+
+#: measuring/models.py:1009
+msgid "Counting configuration"
+msgstr "Counting Konfiguration"
+
+#: measuring/models.py:1012
+msgid "Measurement ARGOS upload"
+msgstr "ARGOS Messung Upload"
+
+#: measuring/models.py:1013
+msgid "Measurement ARGOS uploads"
+msgstr "ARGOS Messung Uploads"
+
+#: measuring/models.py:1487
+msgid "Measurement ARGOS counting results file"
+msgstr "ARGOS Messung Zähldatei"
+
+#: measuring/models.py:1488
+msgid "Measurement ARGOS counting results files"
+msgstr "ARGOS Messung Zähldateien"
+
+#: measuring/models.py:1529
+msgid "Argos measurement"
+msgstr "ARGOS Messung"
+
+#: measuring/models.py:1537
+msgid "Upload"
+msgstr "Upload"
+
+#: measuring/models.py:1541
+msgid "Stream"
+msgstr "Stream"
+
+#: measuring/models.py:1545
+msgid "Counting results file"
+msgstr "Zähldatei"
+
+#: measuring/models.py:1549
+msgid "System generated"
+msgstr "Systemgeneriert"
+
+#: measuring/models.py:1553
+msgid "Data source type"
+msgstr "Daten Quelltyp"
+
+#: measuring/models.py:1561 measuring/reporting/core/xls.py:679
+msgid "Directions"
+msgstr "Richtungen"
+
+#: measuring/models.py:1568
+msgid "Pedestrian Directions"
+msgstr "Fußgänger Richtungen"
+
+#: measuring/models.py:1575
+msgid "Port lines"
+msgstr "Port Line"
+
+#: measuring/models.py:1583
+msgid "Polygons"
+msgstr "Polygone"
+
+#: measuring/models.py:1591
+msgid "Distances"
+msgstr "Distanzen"
+
+#: measuring/models.py:1598
+msgid "Origin destination filter"
+msgstr "Quell-/Ziel Filter"
+
+#: measuring/models.py:1604
+msgid "Snapshot file"
+msgstr "Snapshot Datei"
+
+#: measuring/models.py:1613 measuring/models.py:2233
+msgid "Snapshot width"
+msgstr "Snapshot Breite"
+
+#: measuring/models.py:1616 measuring/models.py:2236
+msgid "Snapshot height"
+msgstr "Snapshot Höhe"
+
+#: measuring/models.py:1622
+msgid "Invalidate."
+msgstr "Ungültig machen."
+
+#: measuring/models.py:1623
+msgid "Recalculate based on port lines."
+msgstr "Neuberechnung auf Basis der Port Lines."
+
+#: measuring/models.py:1624
+msgid "Do nothing and keep the current value."
+msgstr "Nichts tun und den aktuellen Wert beibehalten."
+
+#: measuring/models.py:1627
+msgid "Directions strategy on port line change."
+msgstr "Richtungs-Strategie, wenn sich die Port Lines ändern."
+
+#: measuring/models.py:1629
+msgid "Determine what happens with the directions when the port lines change."
+msgstr ""
+"Bestimmen Sie, was mit den Richtungen passiert, wenn sich die Port Lines "
+"ändern."
+
+#: measuring/models.py:1635
+msgid "Directions valid?"
+msgstr "Gültige Richtungen?"
+
+#: measuring/models.py:1638
+msgid "Camera Pitch Angle"
+msgstr "Kamera Neigungswinkel"
+
+#: measuring/models.py:1645
+msgid "ARGOS measurement data set"
+msgstr "ARGOS Messdatensatz"
+
+#: measuring/models.py:1646
+msgid "ARGOS measurement data sets"
+msgstr "ARGOS Messdatensätze"
+
+#: measuring/models.py:2218 measuring/models.py:2994
+#: measuring/reporting/core/pdf.py:513 measuring/reporting/core/xls.py:217
+#: organizations/models.py:93
+msgid "Coordinates"
+msgstr "Koordinaten"
+
+#: measuring/models.py:2222
+msgid "Accuracy in meters"
+msgstr "Genauigkeit in Metern"
+
+#: measuring/models.py:2224
+msgid "Snapshot"
+msgstr "Snapshot"
+
+#: measuring/models.py:2259
+msgid "Direction names"
+msgstr "Richtungsnamen"
+
+#: measuring/models.py:2270
+msgid "Is accepted?"
+msgstr "Akzeptiert?"
+
+#: measuring/models.py:2273
+msgid ""
+"Indicates if the measurement has been accepted by the user. Unaccepted "
+"measurements can not be accessed."
+msgstr ""
+"Zeigt an, ob die Messung vom Benutzer akzeptiert wurde. Auf nicht "
+"akzeptierte Messungen kann nicht zugegriffen werden."
+
+#: measuring/models.py:2280
+msgid "Is merge?"
+msgstr "Ist zusammengeführt?"
+
+#: measuring/models.py:2282
+msgid "Is merge valid?"
+msgstr "Ist Zusammenführung gültig?"
+
+#: measuring/models.py:2288
+msgid "Remark"
+msgstr "Bemerkung"
+
+#: measuring/models.py:2294
+msgid "Measurements"
+msgstr "Messungen"
+
+#: measuring/models.py:2636
+msgid "Pedestrian Polygon Direction names"
+msgstr "Richtungsnamen für Fußgängerpolygone"
+
+#: measuring/models.py:2652
+msgid "ARGOS measurement"
+msgstr "ARGOS Messung"
+
+#: measuring/models.py:2653
+msgid "ARGOS measurements"
+msgstr "ARGOS Messungen"
+
+#: measuring/models.py:2996 organizations/models.py:127
+msgid "Address Street"
+msgstr "Straßen Adresse"
+
+#: measuring/models.py:2997 organizations/models.py:128 reporting/models.py:214
+msgid "Postal Code"
+msgstr "Postleitzahl"
+
+#: measuring/models.py:2998 organizations/models.py:129 reporting/models.py:216
+msgid "City"
+msgstr "Stadt"
+
+#: measuring/models.py:2999 organizations/models.py:130
+msgid "Region"
+msgstr "Region"
+
+#: measuring/models.py:3001 organizations/models.py:132 reporting/models.py:222
+msgid "Country"
+msgstr "Land"
+
+#: measuring/models.py:3023
+msgid "Static map"
+msgstr "Statische Karte"
+
+#: measuring/models.py:3032
+msgid "Static map width"
+msgstr "Statische Karte Breite"
+
+#: measuring/models.py:3035
+msgid "Static map height"
+msgstr "Statische Karte Höhe"
+
+#: measuring/models.py:3043 measuring/reporting/core/pdf.py:495
+msgid "Measuring Site"
+msgstr "Messstelle"
+
+#: measuring/models.py:3044
+msgid "Measuring Sites"
+msgstr "Messstellen"
+
+#: measuring/models.py:3141 measuring/models.py:3181
+msgid "AirGreen measurement"
+msgstr "AirGreen-Messung"
+
+#: measuring/models.py:3142
+msgid "AirGreen measurements"
+msgstr "AirGreen Messungen"
+
+#: measuring/models.py:3145
+msgid "Can create AirGreen measurement"
+msgstr "Kann AirGreen-Messungen erstellen"
+
+#: measuring/models.py:3187
+msgid "AirGreen measurement data set"
+msgstr "AirGreen Messdatensatz"
+
+#: measuring/models.py:3188
+msgid "AirGreen measurement data sets"
+msgstr "AirGreen Messdatensätze"
+
+#: measuring/models.py:3202
+msgid "Creator Or Owner of Creating Device"
+msgstr "Ersteller oder Besitzer des erstellenden Geräts"
+
+#: measuring/models.py:3210
+msgid "Creating Device"
+msgstr "Gerät anlegen"
+
+#: measuring/models.py:3250
+msgid "Import stage when this error occurred"
+msgstr "Importstufe, in der dieser Fehler auftrat"
+
+#: measuring/reporting/core/base.py:27 reporting/models.py:75
+msgid "Sun"
+msgstr "So"
+
+#: measuring/reporting/core/base.py:28 reporting/models.py:69
+msgid "Mon"
+msgstr "Mo"
+
+#: measuring/reporting/core/base.py:29 reporting/models.py:70
+msgid "Tue"
+msgstr "Di"
+
+#: measuring/reporting/core/base.py:30
+msgid "Wed"
+msgstr "Mi"
+
+#: measuring/reporting/core/base.py:31 reporting/models.py:72
+msgid "Thu"
+msgstr "Do"
+
+#: measuring/reporting/core/base.py:32 reporting/models.py:73
+msgid "Fri"
+msgstr "Fr"
+
+#: measuring/reporting/core/base.py:33 reporting/models.py:74
+msgid "Sat"
+msgstr "Sa"
+
+#: measuring/reporting/core/base.py:48 reporting/models.py:117
+msgid "Passenger car"
+msgstr "PKW"
+
+#: measuring/reporting/core/base.py:49 reporting/models.py:118
+msgid "Light truck"
+msgstr "Leichter Lastkraftwagen"
+
+#: measuring/reporting/core/base.py:50 reporting/models.py:119
+msgid "Single unit truck"
+msgstr "Einheitlicher Lastkraftwagen"
+
+#: measuring/reporting/core/base.py:51 reporting/models.py:120
+msgid "Combination unit truck"
+msgstr "Kombinationskraftfahrzeug"
+
+#: measuring/reporting/core/base.py:52
+msgid "Vehicle Group 1"
+msgstr "Fahrzeuggruppe 1"
+
+#: measuring/reporting/core/base.py:53
+msgid "Vehicle Group 2"
+msgstr "Fahrzeuggruppe 2"
+
+#: measuring/reporting/core/base.py:54
+msgid "Vehicle Group 3"
+msgstr "Fahrzeuggruppe 3"
+
+#: measuring/reporting/core/base.py:58
+msgid "Morning"
+msgstr "Morgen"
+
+#: measuring/reporting/core/base.py:59
+msgid "Afternoon"
+msgstr "Mittag"
+
+#: measuring/reporting/core/base.py:60
+msgid "Evening"
+msgstr "Abend"
+
+#: measuring/reporting/core/drawings.py:303
+msgid "In"
+msgstr "Eingehend"
+
+#: measuring/reporting/core/drawings.py:304
+msgid "Out"
+msgstr "Ausgehend"
+
+#: measuring/reporting/core/drawings.py:305 measuring/reporting/core/xls.py:745
+#: measuring/reporting/core/xls.py:768
+msgid "Total"
+msgstr "Gesamt"
+
+#: measuring/reporting/core/drawings.py:1469
+msgid "Other – {} %"
+msgstr "Andere – {} %"
+
+#: measuring/reporting/core/pdf.py:348
+#, python-format
+msgid "Generated by %(by)s on %(on)s at %(at)s"
+msgstr "Generiert von %(by)s am %(on)s um %(at)s"
+
+#: measuring/reporting/core/pdf.py:468
+msgid "Traffic Evaluation"
+msgstr "Verkehrsauswertung"
+
+#: measuring/reporting/core/pdf.py:515
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#: measuring/reporting/core/pdf.py:735
+msgid "Intersection Diagram"
+msgstr "Kreuzungsdiagram"
+
+#: measuring/reporting/core/pdf.py:940
+msgid "Time Diagram"
+msgstr "Zeitdiagramm"
+
+#: measuring/reporting/core/pdf.py:1013
+msgid "Pie Chart"
+msgstr "Kuchendiagramm"
+
+#: measuring/reporting/core/pdf.py:1029
+msgid "Lane table"
+msgstr "Spurtabelle"
+
+#: measuring/reporting/core/pdf.py:1109
+msgid "Vehicle Count by Class"
+msgstr "Fahrzeuganzahl je Klasse"
+
+#: measuring/reporting/core/pdf.py:1112
+msgid "Total Count"
+msgstr "Gesamtanzahl"
+
+#: measuring/reporting/core/pdf.py:1112
+msgid "Percentage"
+msgstr "Prozent"
+
+#: measuring/reporting/core/pdf.py:1148
+msgid "Pedestrian Polygons"
+msgstr "Fußgängerpolygone"
+
+#: measuring/reporting/core/pdf.py:1276
+msgid "Extended daily"
+msgstr "Erweitert täglich"
+
+#: measuring/reporting/core/pdf.py:1282
+msgid "Extended table"
+msgstr "Erweiterte Tabelle"
+
+#: measuring/reporting/core/pdf.py:1288
+msgid "Lane daily"
+msgstr "Spur täglich"
+
+#: measuring/reporting/core/pdf.py:1381
+msgid "Speed figures"
+msgstr "Geschwindigkeitskennzahlen"
+
+#: measuring/reporting/core/pdf.py:1461
+msgid "Traffic volume flow line"
+msgstr "Verkehrsvolumenstromlinie"
+
+#: measuring/reporting/core/pdf.py:1499
+msgid "Speed bins"
+msgstr "Geschwindigkeitsklassen"
+
+#: measuring/reporting/core/xls.py:50
+msgid "Straight"
+msgstr "Geradeaus"
+
+#: measuring/reporting/core/xls.py:51
+msgid "Right"
+msgstr "Rechts"
+
+#: measuring/reporting/core/xls.py:52
+msgid "Left"
+msgstr "Links"
+
+#: measuring/reporting/core/xls.py:53
+msgid "Half right"
+msgstr "Halbrechts"
+
+#: measuring/reporting/core/xls.py:54
+msgid "Sharp right"
+msgstr "Scharf rechts"
+
+#: measuring/reporting/core/xls.py:55
+msgid "Half left"
+msgstr "Halblinks"
+
+#: measuring/reporting/core/xls.py:56
+msgid "Sharp left"
+msgstr "Scharf links"
+
+#: measuring/reporting/core/xls.py:57
+msgid "U-Turn"
+msgstr "U-Turn"
+
+#: measuring/reporting/core/xls.py:61
+msgid "N"
+msgstr "N"
+
+#: measuring/reporting/core/xls.py:62
+msgid "S"
+msgstr "S"
+
+#: measuring/reporting/core/xls.py:63
+msgid "W"
+msgstr "W"
+
+#: measuring/reporting/core/xls.py:64
+msgid "E"
+msgstr "O"
+
+#: measuring/reporting/core/xls.py:65
+msgid "SE"
+msgstr "SO"
+
+#: measuring/reporting/core/xls.py:66
+msgid "NE"
+msgstr "NO"
+
+#: measuring/reporting/core/xls.py:67
+msgid "SW"
+msgstr "SW"
+
+#: measuring/reporting/core/xls.py:68
+msgid "NW"
+msgstr "NW"
+
+#: measuring/reporting/core/xls.py:76
+msgid "South East"
+msgstr "Südost"
+
+#: measuring/reporting/core/xls.py:77
+msgid "North East"
+msgstr "Nordost"
+
+#: measuring/reporting/core/xls.py:78
+msgid "South West"
+msgstr "Südwest"
+
+#: measuring/reporting/core/xls.py:79
+msgid "North West"
+msgstr "Nordwest"
+
+#: measuring/reporting/core/xls.py:182
+msgid "Author"
+msgstr "Autor"
+
+#: measuring/reporting/core/xls.py:191
+msgid "eMail"
+msgstr "E-Mail"
+
+#: measuring/reporting/core/xls.py:195 organizations/models.py:97
+#: reporting/models.py:225
+msgid "Phone"
+msgstr "Telefon"
+
+#: measuring/reporting/core/xls.py:199 organizations/admin.py:31
+msgid "Address"
+msgstr "Adresse"
+
+#: measuring/reporting/core/xls.py:208
+msgid "Location"
+msgstr "Ort"
+
+#: measuring/reporting/core/xls.py:213
+msgid "Site"
+msgstr "Messstelle"
+
+#: measuring/reporting/core/xls.py:231
+msgid "Period"
+msgstr "Dauer"
+
+#: measuring/reporting/core/xls.py:235
+msgid "Time frame"
+msgstr "Zeitfenster"
+
+#: measuring/reporting/core/xls.py:239
+msgid "Time Interval"
+msgstr "Zeitintervall"
+
+#: measuring/reporting/core/xls.py:243 reporting/models.py:179
+msgid "Weekdays"
+msgstr "Wochentage"
+
+#: measuring/reporting/core/xls.py:247 reporting/models.py:186
+msgid "Vehicle classes"
+msgstr "Fahrzeugklassen"
+
+#: measuring/reporting/core/xls.py:251
+msgid "Day times"
+msgstr "Tageszeiten"
+
+#: measuring/reporting/core/xls.py:258
+msgid "Summary"
+msgstr "Zusammenfassung"
+
+#: measuring/reporting/core/xls.py:316
+msgid "Origin direction"
+msgstr "Quellrichtung"
+
+#: measuring/reporting/core/xls.py:318
+msgid "Destination direction"
+msgstr "Zielrichtung"
+
+#: measuring/reporting/core/xls.py:319
+msgid "Turn"
+msgstr "U-Turn"
+
+#: measuring/reporting/core/xls.py:321
+msgid "Volume"
+msgstr "Volumen"
+
+#: measuring/reporting/core/xls.py:380 measuring/reporting/core/xls.py:453
+msgid "Raw data"
+msgstr "Rohdaten"
+
+#: measuring/reporting/core/xls.py:409
+#, python-brace-format
+msgid "Speed ({self.speed_metric})"
+msgstr "Geschwindigkeit ({self.speed_metric})"
+
+#: measuring/reporting/core/xls.py:410
+msgid "Direction"
+msgstr "Richtung"
+
+#: measuring/reporting/core/xls.py:678
+msgid "Entrances"
+msgstr "Eingänge"
+
+#: measuring/reporting/core/xls.py:708
+msgid "Direction {}"
+msgstr "Richtung {}"
+
+#: measuring/reporting/core/xls.py:755
+msgid "Turning movements"
+msgstr "Abbiegebeziehung"
+
+#: measuring/reporting/core/xls.py:781
+msgid "Peak hour factor"
+msgstr "Spitzenstundenfaktor"
+
+#: measuring/reporting/reporter/pdf.py:231
+#: measuring/reporting/reporter/pdf.py:299
+msgid "Vehicles"
+msgstr "Fahrzeuge"
+
+#: measuring/reporting/reporter/pdf.py:252
+#, python-brace-format
+msgid "Overview Intersection Diagram - {heading_suffix}"
+msgstr "Übersichtsdiagramm der Kreuzung - {heading_suffix}"
+
+#: measuring/reporting/reporter/pdf.py:264
+#, python-brace-format
+msgid "Intersection Diagram - {heading_suffix}"
+msgstr "Kreuzungsdiagram - {heading_suffix}"
+
+#: measuring/reporting/reporter/pdf.py:309
+msgid "Pedestrians"
+msgstr "Fußgänger"
+
+#: measuring/reporting/reporter/pdf.py:479
+msgid "Vehicle"
+msgstr "Fahrzeugklasse"
+
+#: measuring/reporting/reporter/xls.py:347
+msgid "Total volume vehicle bins"
+msgstr "Gesamtvolumen Fahrzeugklassen"
+
+#: measuring/reporting/reporter/xls.py:381
+msgid "Peak hour morning"
+msgstr "Spitzenstunde morgens"
+
+#: measuring/reporting/reporter/xls.py:388
+msgid "Peak hour afternoon"
+msgstr "Spitzenstunde mittags"
+
+#: measuring/reporting/reporter/xls.py:395
+msgid "Peak hour evening"
+msgstr "Spitzenstunde abends"
+
+#: measuring/serializer_fields.py:43
+#, python-brace-format
+msgid "\"{key_value}\" is not a valid direction."
+msgstr "\"{key_value}\" ist keine gültige Richtung."
+
+#: measuring/serializer_fields.py:44
+msgid "Please provide all directions."
+msgstr "Bitte geben Sie alle Richtungen an."
+
+#: measuring/serializer_fields.py:88
+msgid "Invalid port line."
+msgstr "Ungültige Port Line."
+
+#: measuring/serializer_fields.py:93
+msgid "Invalid polygon."
+msgstr "Ungültiges Polygon."
+
+#: measuring/serializer_fields.py:100
+msgid "Invalid distance object."
+msgstr "Ungültiges Distanz Objekt."
+
+#: measuring/serializer_fields.py:107
+msgid "Invalid filter object."
+msgstr "Ungültiges Filter Objekt."
+
+#: measuring/serializer_fields.py:114
+msgid "Invalid line object."
+msgstr "Ungültige Linie."
+
+#: measuring/serializer_fields.py:121
+msgid "Invalid vehicle group."
+msgstr "Ungültige Fahrzeuggruppe."
+
+#: measuring/serializer_fields.py:135
+msgid "Teltonika gateway information invalid"
+msgstr "Teltonika-Gateway-Informationen ungültig"
+
+#: measuring/serializer_fields.py:142
+msgid "Envelope is invalid"
+msgstr "Header ist ungültig"
+
+#: measuring/serializer_fields.py:149
+msgid "Timeline is invalid"
+msgstr "Zeitachse ist ungültig"
+
+#: measuring/serializer_fields.py:154
+msgid "Track is invalid"
+msgstr "Track ist ungültig"
+
+#: measuring/serializer_fields.py:168
+msgid "invalid_choice"
+msgstr "invalid_choice"
+
+#: measuring/serializers.py:157 measuring/serializers.py:192
+msgid "Organization must not be empty"
+msgstr "Organisation darf nicht leer sein"
+
+#: measuring/serializers.py:164
+msgid "Owner already has this measuring site."
+msgstr "Eigentümer hat bereits eine Messstelle."
+
+#: measuring/serializers.py:169 measuring/serializers.py:197
+msgid "Owner must not be the same as the owner in original measuring site."
+msgstr ""
+"Der Eigentümer darf nicht mit dem Eigentümer der ursprünglichen Messstelle "
+"identisch sein."
+
+#: measuring/serializers.py:221
+msgid "Start must be less than end."
+msgstr "Start muss kleiner als Ende sein."
+
+#: measuring/serializers.py:368
+msgid "Can not change nested data set. `id` is missing from fields."
+msgstr ""
+"Verschachtelter Datensatz kann nicht geändert werden. `id` fehlt in den "
+"Feldern."
+
+#: measuring/serializers.py:521
+msgid "Invalid timelines provided."
+msgstr "Ungültige Zeitpläne angegeben."
+
+#: measuring/serializers.py:622
+msgid "Please assign a direction to each port line."
+msgstr "Bitte weisen Sie jeder Port Line eine Richtung zu."
+
+#: measuring/serializers.py:634
+msgid "Please assign a direction to each pedestrian polygon."
+msgstr "Bitte weisen Sie jedem Fußgängerpolygon eine Richtung zu."
+
+#: measuring/serializers.py:644
+msgid "Ensure this field has at least 2 elements."
+msgstr "Vergewissern Sie sich, dass das Feld nicht mehr als 2 Elemente hat."
+
+#: measuring/serializers.py:656
+msgid "Port line name appears more than once!"
+msgstr "Portlinienname erscheint mehr als einmal!"
+
+#: measuring/serializers.py:669
+msgid "Polygon name appears more than once!"
+msgstr "Polygonname erscheint mehr als einmal!"
+
+#: measuring/serializers.py:765
+msgid "Polygons cannot be changed in a live-streamed measurement."
+msgstr ""
+"Polygone können in einer live-gestreamten Messung nicht geändert werden."
+
+#: measuring/serializers.py:945
+msgid "Directions not valid. Please update directions."
+msgstr "Richtungen nicht gültig. Bitte aktualisieren Sie die Richtungen."
+
+#: measuring/serializers.py:961
+msgid "Please provide a complete Origin-Destination matrix."
+msgstr "Bitte geben Sie eine vollständige Quell-Ziel-Matrix an."
+
+#: measuring/serializers.py:970 measuring/serializers.py:1001
+msgid "Data set id is not valid."
+msgstr "Die Datensatz-ID ist ungültig."
+
+#: measuring/serializers.py:978 measuring/serializers.py:1009
+msgid "Direction does not exist on data set."
+msgstr "Die Richtung ist im Datensatz nicht vorhanden."
+
+#: measuring/serializers.py:1132
+msgid "Tracks are not unique."
+msgstr "Spuren sind nicht eindeutig."
+
+#: measuring/serializers.py:1136
+msgid "Tracks are incomplete."
+msgstr "Spuren sind nicht unvollständig."
+
+#: measuring/serializers.py:1273 organizations/serializers.py:311
+msgid "Start date can not be greater than end date."
+msgstr "Das Startdatum darf nicht größer als das Enddatum sein."
+
+#: measuring/serializers.py:1300
+msgid ""
+"Please confirm that DataCollect TrafficSystems GmbH charges for activating "
+"the flat rate."
+msgstr ""
+"Bitte bestätigen Sie, dass die DataCollect TrafficSystems GmbH für die "
+"Aktivierung der Flatrate Gebühren erhebt."
+
+#: measuring/serializers.py:1316
+msgid "Set a non-zero value"
+msgstr "Festlegen eines Werts ungleich Null"
+
+#: measuring/serializers.py:1449
+msgid "AWS IoT certificate signing request"
+msgstr "Anforderung zum Signieren von AWS-IoT-Zertifikaten"
+
+#: measuring/serializers.py:1452
+msgid "AWS IoT root certificates"
+msgstr "AWS IoT-Root-Zertifikate"
+
+#: measuring/serializers.py:1454
+msgid "AWS IoT MQTT host"
+msgstr "AWS IoT MQTT-Host"
+
+#: measuring/serializers.py:1455
+msgid "AWS IoT MQTT port"
+msgstr "AWS IoT MQTT-Port"
+
+#: measuring/serializers.py:1456
+msgid "AWS IoT MQTT topic"
+msgstr "AWS IoT MQTT-Thema"
+
+#: measuring/serializers.py:1578
+msgid "This field may not be blank."
+msgstr "Dieses Feld darf nicht leer sein."
+
+#: measuring/tasks.py:390
+msgid "Measurement deleted"
+msgstr "Messung gelöscht"
+
+#: measuring/tasks.py:467
+msgid "Measuring site"
+msgstr "Messstelle"
+
+#: measuring/tasks.py:469
+msgid "Measuring site deleted"
+msgstr "Messstelle gelöscht"
+
+#: measuring/tasks.py:496
+msgid "Measuring instrument"
+msgstr "Messgerät"
+
+#: measuring/tasks.py:498
+msgid "Measuring instrument deleted"
+msgstr "Messgerät gelöscht"
+
+#: measuring/templates/measuring/email_object_delete_confirm.html:3
+#, python-format
+msgid ""
+"\n"
+"<p>%(object_name)s `%(name)s` and all the related data has been deleted "
+"successfully.</p>\n"
+msgstr ""
+"\n"
+"<p>%(object_name)s '%(name)s' und alle zugehörigen Daten wurden erfolgreich "
+"gelöscht.</p>\n"
+
+#: measuring/templates/measuring/email_object_delete_confirm.txt:3
+#, python-format
+msgid ""
+"\n"
+"%(object_name)s `%(name)s` and all related data has been deleted "
+"successfully.\n"
+msgstr ""
+"\n"
+"%(object_name)s '%(name)s' und alle zugehörigen Daten wurden erfolgreich "
+"gelöscht.\n"
+
+#: measuring/templates/measuring/email_object_delete_fail.html:3
+#, python-format
+msgid ""
+"\n"
+"<p>%(object_name)s `%(name)s` could not be deleted. Please, contact the "
+"support.</p>\n"
+msgstr ""
+"\n"
+"<p>%(object_name)s '%(name)s' konnte nicht gelöscht werden. Bitte wenden Sie "
+"sich an den Support.</p>\n"
+
+#: measuring/templates/measuring/email_object_delete_fail.txt:3
+#, python-format
+msgid ""
+"\n"
+"%(object_name)s `%(name)s` could not be deleted. Please, contact the "
+"support.\n"
+msgstr ""
+"\n"
+"%(object_name)s '%(name)s' konnte nicht gelöscht werden. Bitte wenden Sie "
+"sich an den Support.\n"
+
+#: measuring/utils/serializer.py:19
+msgid "Start must not be greater than end."
+msgstr "Start darf nicht größer als Ende sein."
+
+#: measuring/utils/serializer.py:23
+msgid "Start/end range must not be greater than 7 days."
+msgstr "Der Start-/Endbereich darf nicht größer als 7 Tage sein."
+
+#: measuring/views/exceptions.py:9
+msgid "Upload already exists."
+msgstr "Upload existiert bereits."
+
+#: measuring/views/measurement.py:695
+msgid "Directions not valid. Please update first."
+msgstr "Richtungen sind ungültig. Bitte aktualisieren Sie diese zuerst."
+
+#: measuring/views/measurement.py:700
+msgid "Merge status is not valid. Please update first."
+msgstr "Zusammenführungsstatus ungültig. Bitte aktualisieren Sie diese zuerst."
+
+#: measuring/views/measurement.py:705
+msgid "Live-streamed measurement data cannot be recounted."
+msgstr "Live-gestreamte Messdaten können nicht re-counted werden."
+
+#: measuring/views/measurement.py:711
+msgid ""
+"recounting period for this measurement has expired, data cannot be recounted."
+msgstr ""
+"Der Neuzählungszeitraum für diese Messung ist abgelaufen, die Daten können "
+"nicht neu gezählt werden."
+
+#: measuring/views/measurement.py:776
+msgid "Please provide directions first."
+msgstr "Bitte geben Sie zuerst die Richtungen an."
+
+#: measuring/views/measurement.py:1136
+msgid "Can not change data set while update data operation is running"
+msgstr ""
+"Datensatz kann nicht geändert werden, während der Vorgang zum Aktualisieren "
+"von Daten ausgeführt wird"
+
+#: mytd2/admin/templates/admin/base_site.html:4
+msgid "mytrafficdata2 admin"
+msgstr "mytrafficdata2 Administrator"
+
+#: mytd2/admin/templates/admin/base_site.html:7
+msgid "mytrafficdata2 administration"
+msgstr "mytrafficdata2 Administration"
+
+#: organizations/admin.py:43
+msgid "Manage"
+msgstr "Verwalten"
+
+#: organizations/admin.py:54
+msgid "Quota"
+msgstr "Kontingent"
+
+#: organizations/admin.py:63
+msgid "Payment"
+msgstr "Zahlung"
+
+#: organizations/admin.py:69
+msgid "Internal"
+msgstr "Intern"
+
+#: organizations/models.py:57 organizations/models.py:271
+msgid "Customer"
+msgstr "Kunde"
+
+#: organizations/models.py:61 organizations/models.py:74
+#: organizations/models.py:295
+msgid "Distributor"
+msgstr "Distributor"
+
+#: organizations/models.py:65
+msgid "Status"
+msgstr "Status"
+
+#: organizations/models.py:82
+msgid "Master data ID"
+msgstr "Stammdaten-ID"
+
+#: organizations/models.py:87
+msgid "Reference number from external master data system (e.g. ERP system)."
+msgstr "Referenznummer aus externem Stammdatensystem (z. B. ERP-System)."
+
+#: organizations/models.py:92 reporting/models.py:209
+msgid "Department"
+msgstr "Abteilung"
+
+#: organizations/models.py:94 reporting/models.py:167
+msgid "Timezone"
+msgstr "Zeitzone"
+
+#: organizations/models.py:95
+msgid "Website"
+msgstr "Webseite"
+
+#: organizations/models.py:104
+msgid ""
+"Phone number must be entered in the format '+49227359560'. Up to 15 digits "
+"allowed."
+msgstr ""
+"Die Telefonnummer muss im Format '+49227359560' eingegeben werden. Bis zu 15 "
+"Ziffern erlaubt."
+
+#: organizations/models.py:112 reporting/models.py:234
+msgid "Logo"
+msgstr "Logo"
+
+#: organizations/models.py:121 reporting/models.py:242
+msgid "Logo width"
+msgstr "Logo Breite"
+
+#: organizations/models.py:124 reporting/models.py:245
+msgid "Logo height"
+msgstr "Logo Höhe"
+
+#: organizations/models.py:138
+msgid "Admin"
+msgstr "Administrator"
+
+#: organizations/models.py:145
+msgid "Max. active users"
+msgstr "Max. aktive Benutzer"
+
+#: organizations/models.py:152
+msgid "Max Quota"
+msgstr "Maximales Kontingent"
+
+#: organizations/models.py:156
+msgid "Current Quota"
+msgstr "Aktuell verwendet"
+
+#: organizations/models.py:163
+msgid "Marked for deletion?"
+msgstr "Zur Löschung markiert?"
+
+#: organizations/models.py:166
+msgid "A distributor must not have a parent distributor."
+msgstr "Ein Distributor darf keinen übergeordneten Distributor haben."
+
+#: organizations/models.py:167
+msgid "A customer must have a parent distributor."
+msgstr "Ein Kunde muss einen übergeordneten Distributor haben."
+
+#: organizations/models.py:170
+msgid "Period of validity start date"
+msgstr "Beginn der Gültigkeitsdauer"
+
+#: organizations/models.py:173
+msgid "Period of validity end date"
+msgstr "Enddatum der Gültigkeitsdauer"
+
+#: organizations/models.py:177
+msgid "Organization"
+msgstr "Organisation"
+
+#: organizations/models.py:178
+msgid "Organizations"
+msgstr "Organisationen"
+
+#: organizations/models.py:198
+msgid "Is active"
+msgstr "Ist Aktiviert"
+
+#: organizations/models.py:272
+msgid "Customers"
+msgstr "Kunden"
+
+#: organizations/models.py:296
+msgid "Distributors"
+msgstr "Distributoren"
+
+#: organizations/serializers.py:268
+msgid "Max quota can not be decreased."
+msgstr "Das maximale Kontingent kann nicht verringert werden."
+
+#: organizations/serializers.py:280
+msgid ""
+"Please confirm that DataCollect TrafficSystems GmbH charges for adding quota "
+"hours."
+msgstr ""
+"Bitte bestätigen Sie, dass die DataCollect TrafficSystems GmbH Gebühren für "
+"das Hinzufügen von Kontingentstunden berechnet."
+
+#: organizations/serializers.py:351
+msgid ""
+"Please confirm that DataCollect TrafficSystems GmbH charges for changing the "
+"validity period."
+msgstr ""
+"Bitte bestätigen Sie, dass die DataCollect TrafficSystems GmbH Gebühren für "
+"die Änderung der Gültigkeitsdauer erhebt."
+
+#: organizations/tasks.py:43
+msgid "Your organization was deleted."
+msgstr "Ihre Organisation wurde gelöscht."
+
+#: organizations/tasks.py:44
+#, python-brace-format
+msgid "Your organization {organization.name} was deleted."
+msgstr "Ihre Organisation {organization.name} wurde gelöscht."
+
+#: reporting/models.py:71
+msgid "Wen"
+msgstr "Mi"
+
+#: reporting/models.py:121
+msgid "Vehicle group 1"
+msgstr "Fahrzeuggruppe 1"
+
+#: reporting/models.py:122
+msgid "Vehicle group 2"
+msgstr "Fahrzeuggruppe 2"
+
+#: reporting/models.py:123
+msgid "Vehicle group 3"
+msgstr "Fahrzeuggruppe 3"
+
+#: reporting/models.py:151
+msgid "Report file"
+msgstr "Bericht Datei"
+
+#: reporting/models.py:169
+msgid "Start Date"
+msgstr "Startdatum"
+
+#: reporting/models.py:170
+msgid "End Date"
+msgstr "Enddatum"
+
+#: reporting/models.py:171
+msgid "Daily Start Time"
+msgstr "Tägliche Startzeit"
+
+#: reporting/models.py:172
+msgid "Daily End Time"
+msgstr "Tägliche Endzeit"
+
+#: reporting/models.py:174
+msgid "Time interval"
+msgstr "Zeitintervall"
+
+#: reporting/models.py:191
+msgid "Site name"
+msgstr "Meassstellenname"
+
+#: reporting/models.py:192
+msgid "Comment"
+msgstr "Kommentar"
+
+#: reporting/models.py:194
+msgid "Site direction names"
+msgstr "Messstelle Richtungsnamen"
+
+#: reporting/models.py:206
+msgid "Institution"
+msgstr "Institution"
+
+#: reporting/models.py:212
+msgid "Street"
+msgstr "Straße"
+
+#: reporting/models.py:228
+msgid "Use this format: +49-2273-5956-0"
+msgstr "Verwenden Sie dieses Format: +49-2273-5956-0"
+
+#: reporting/models.py:231
+msgid "E-Mail"
+msgstr "E-Mail"
+
+#: reporting/models.py:249
+msgid "Report"
+msgstr "Bericht"
+
+#: reporting/models.py:250
+msgid "Reports"
+msgstr "Berichte"
+
+#: reporting/models.py:386
+msgid "PDF Report"
+msgstr "PDF Bericht"
+
+#: reporting/models.py:387
+msgid "PDF Reports"
+msgstr "PDF Berichte"
+
+#: reporting/models.py:404
+msgid "XLS Report"
+msgstr "XLS Bericht"
+
+#: reporting/models.py:405
+msgid "XLS Reports"
+msgstr "XLS Berichte"
+
+#: system/models.py:38
+msgid "Dependencies"
+msgstr "Abhängigkeiten"
+
+#: system/models.py:43
+msgid "ARGOS Release"
+msgstr "ARGOS Release"
+
+#: system/models.py:44
+msgid "ARGOS Releases"
+msgstr "Argos Releases"
+
+#: system/models.py:70 system/models.py:188 system/models.py:221
+msgid "Updated at"
+msgstr "Aktualisiert am"
+
+#: system/models.py:71 system/models.py:189
+msgid "Applied"
+msgstr "Angewandt"
+
+#: system/models.py:73
+msgid "Old system user password"
+msgstr "Altes Systembenutzerkennwort"
+
+#: system/models.py:76
+msgid "Pending new system user password"
+msgstr "Ausstehendes neues Systembenutzerkennwort"
+
+#: system/models.py:79 system/models.py:191 system/models.py:223
+msgid "File"
+msgstr "Datei"
+
+#: system/models.py:86
+msgid "Measuring instrument patch"
+msgstr "Messgeräte-Patch"
+
+#: system/models.py:87
+msgid "Measuring instrument patches"
+msgstr "Messgeräte-Patches"
+
+#: system/models.py:198
+msgid "Measuring instrument update"
+msgstr "Update des Messgeräts"
+
+#: system/models.py:199
+msgid "Measuring instrument updates"
+msgstr "Updates für Messgeräte"
+
+#: system/models.py:215
+msgid "Version match expression"
+msgstr "Versionsübereinstimmungsausdruck"
+
+#: system/models.py:219
+msgid "Description"
+msgstr "Beschreibung"
+
+#: system/models.py:284
+msgid "Patch level"
+msgstr "Patch-Ebene"
+
+#: system/models.py:286
+msgid "Include http certificate and key"
+msgstr "HTTP-Zertifikat und Schlüssel hinzufügen"
+
+#: system/models.py:293
+msgid "Patch"
+msgstr "Patch"
+
+#: system/models.py:294
+msgid "Patches"
+msgstr "Patches"
+
+#: system/models.py:333
+msgid "Update"
+msgstr "Update"
+
+#: system/models.py:334
+msgid "Updates"
+msgstr "Updates"
+
+#: system/views.py:262
+msgid "Duration in s"
+msgstr "Dauer in s"
+
+#: system/views.py:263
+msgid "Test messages"
+msgstr "Testnachrichten"
+
+#: utils/django/validators.py:37
+msgid "Enter a valid frequency."
+msgstr "Bitte geben Sie eine gültige Frequenz an."
+
+#: utils/django/validators.py:79
+msgid "Enter an RSA key in a valid encoded standard form."
+msgstr ""
+"Geben Sie einen RSA-Schlüssel in gültiger verschlüsselter Standardform ein."
+
+#: utils/django/validators.py:106
+msgid "RSA key is a public key and not a private key."
+msgstr ""
+"Der RSA-Schlüssel ist ein öffentlicher Schlüssel und kein privater Schlüssel."
+
+#: utils/django/validators.py:138
+msgid "RSA key is a private key and not a public key."
+msgstr ""
+"Der RSA-Schlüssel ist ein privater Schlüssel und kein öffentlicher Schlüssel."
+
+#: utils/django/validators.py:166
+msgid "Enter a valid 509 certificate signing request in PEM format."
+msgstr ""
+"Geben Sie eine gültige 509-Zertifikatsignieranforderung im PEM-Format ein."
+
+#: utils/django/validators.py:193
+msgid "Values are not unique."
+msgstr "Werte sind nicht eindeutig."
+
+#: utils/django/validators.py:217
+msgid ""
+"Match expression parameter should be in format <op><ver>. Where <op> is one "
+"of ['<', '>', '==', '<=', '>=', '!=']."
+msgstr ""
+"Der Version-Ausdruck sollte das Format <op><ver> haben. <op> ist einer von "
+"folgenden Werten: ['<', '>', '==', '<=', '>=', '!=']."
+
+#: utils/drf/exceptions.py:14
+msgid "Conflicted state."
+msgstr "Konfliktzustand."
+
+#: utils/drf/fields.py:30
+msgid "The submitted key does not point to a valid file."
+msgstr "Der übermittelte Schlüssel zeigt nicht auf eine gültige Datei."
+
+#: utils/drf/fields.py:42
+msgid "The file does not exist."
+msgstr "Die Datei existiert nicht."
+
+#: utils/drf/serializers.py:77
+#, python-brace-format
+msgid "Incorrect type. Expected a dictionary, but got {input_type}"
+msgstr "Falscher Typ. Ein Dictionary erwartet, aber {input_type} erhalten"
+
+#: utils/drf/serializers.py:80
+#, python-brace-format
+msgid ""
+"Incorrect format. Expected keys `longitude` and `latitude`, but got keys "
+"{keys}"
+msgstr ""
+"Falsches Format. Schlüssel `longitude` und `latitude` erwartet, aber "
+"Schlüssel {keys} erhalten"
+
+#: utils/drf/serializers.py:83
+msgid "Incorrect format. Expected `longitude` and `latitude` to be numbers."
+msgstr ""
+"Falsches Format. Es wurde erwartet, dass „longitude“ und „latitude“ Zahlen "
+"sind."
+
+#: utils/geo.py:36
+msgid "Afghanistan"
+msgstr "Afghanistan"
+
+#: utils/geo.py:40
+msgid "Åland Islands"
+msgstr "Åland Inseln"
+
+#: utils/geo.py:44
+msgid "Albania"
+msgstr "Albanien"
+
+#: utils/geo.py:48
+msgid "Algeria"
+msgstr "Algerien"
+
+#: utils/geo.py:52
+msgid "American Samoa"
+msgstr "Amerikanisch-Samoa"
+
+#: utils/geo.py:56
+msgid "Andorra"
+msgstr "Andorra"
+
+#: utils/geo.py:60
+msgid "Angola"
+msgstr "Angola"
+
+#: utils/geo.py:64
+msgid "Anguilla"
+msgstr "Anguilla"
+
+#: utils/geo.py:68
+msgid "Antarctica"
+msgstr "Antarktis"
+
+#: utils/geo.py:72
+msgid "Antigua and Barbuda"
+msgstr "Antigua und Barbuda"
+
+#: utils/geo.py:76
+msgid "Argentina"
+msgstr "Argentinien"
+
+#: utils/geo.py:80
+msgid "Armenia"
+msgstr "Armenien"
+
+#: utils/geo.py:84
+msgid "Aruba"
+msgstr "Aruba"
+
+#: utils/geo.py:88
+msgid "Australia"
+msgstr "Australien"
+
+#: utils/geo.py:92
+msgid "Austria"
+msgstr "Österreich"
+
+#: utils/geo.py:96
+msgid "Azerbaijan"
+msgstr "Aserbaidschan"
+
+#: utils/geo.py:100
+msgid "Bahamas"
+msgstr "Bahamas"
+
+#: utils/geo.py:104
+msgid "Bahrain"
+msgstr "Bahrain"
+
+#: utils/geo.py:108
+msgid "Bangladesh"
+msgstr "Bangladesch"
+
+#: utils/geo.py:112
+msgid "Barbados"
+msgstr "Barbados"
+
+#: utils/geo.py:116
+msgid "Belarus"
+msgstr "Weißrussland"
+
+#: utils/geo.py:120
+msgid "Belgium"
+msgstr "Belgien"
+
+#: utils/geo.py:124
+msgid "Belize"
+msgstr "Belize"
+
+#: utils/geo.py:128
+msgid "Benin"
+msgstr "Benin"
+
+#: utils/geo.py:132
+msgid "Bermuda"
+msgstr "Bermuda"
+
+#: utils/geo.py:136
+msgid "Bhutan"
+msgstr "Bhutan"
+
+#: utils/geo.py:140
+msgid "Bolivia (Plurinational State of)"
+msgstr "Bolivien (plurinationeller Zustand)"
+
+#: utils/geo.py:144
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr "Bonaire, St Eustatius und Saba"
+
+#: utils/geo.py:148
+msgid "Bosnia and Herzegovina"
+msgstr "Bosnien und Herzegowina"
+
+#: utils/geo.py:152
+msgid "Botswana"
+msgstr "Botswana"
+
+#: utils/geo.py:156
+msgid "Bouvet Island"
+msgstr "Bouvet Island"
+
+#: utils/geo.py:160
+msgid "Brazil"
+msgstr "Brasilien"
+
+#: utils/geo.py:164
+msgid "British Indian Ocean Territory"
+msgstr "Britisches Territorium im Indischen Ozean"
+
+#: utils/geo.py:168
+msgid "Brunei Darussalam"
+msgstr "Brunei Darussalam"
+
+#: utils/geo.py:172
+msgid "Bulgaria"
+msgstr "Bulgarien"
+
+#: utils/geo.py:176
+msgid "Burkina Faso"
+msgstr "Burkina Faso"
+
+#: utils/geo.py:180
+msgid "Burundi"
+msgstr "Burundi"
+
+#: utils/geo.py:184
+msgid "Cabo Verde"
+msgstr "Kap Verde"
+
+#: utils/geo.py:188
+msgid "Cambodia"
+msgstr "Kambodscha"
+
+#: utils/geo.py:192
+msgid "Cameroon"
+msgstr "Kamerun"
+
+#: utils/geo.py:196
+msgid "Canada"
+msgstr "Kanada"
+
+#: utils/geo.py:200
+msgid "Cayman Islands"
+msgstr "Kaimaninseln"
+
+#: utils/geo.py:204
+msgid "Central African Republic"
+msgstr "Zentralafrikanische Republik"
+
+#: utils/geo.py:208
+msgid "Chad"
+msgstr "Tschad"
+
+#: utils/geo.py:212
+msgid "Chile"
+msgstr "Chile"
+
+#: utils/geo.py:216
+msgid "China"
+msgstr "China"
+
+#: utils/geo.py:220
+msgid "Christmas Island"
+msgstr "Weihnachtsinsel"
+
+#: utils/geo.py:224
+msgid "Cocos (Keeling) Islands"
+msgstr "Kokosinseln"
+
+#: utils/geo.py:228
+msgid "Colombia"
+msgstr "Kolumbien"
+
+#: utils/geo.py:232
+msgid "Comoros"
+msgstr "Komoren"
+
+#: utils/geo.py:236
+msgid "Congo (the Democratic Republic of the)"
+msgstr "Kongo (die Demokratische Republik der)"
+
+#: utils/geo.py:240
+msgid "Congo"
+msgstr "Kongo"
+
+#: utils/geo.py:244
+msgid "Cook Islands"
+msgstr "Cookinseln"
+
+#: utils/geo.py:248
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: utils/geo.py:252
+msgid "Côte d'Ivoire"
+msgstr "Côte d'Ivoire"
+
+#: utils/geo.py:256
+msgid "Croatia"
+msgstr "Kroatien"
+
+#: utils/geo.py:260
+msgid "Cuba"
+msgstr "Cuba"
+
+#: utils/geo.py:264
+msgid "Curaçao"
+msgstr "Curaçao"
+
+#: utils/geo.py:268
+msgid "Cyprus"
+msgstr "Zypern"
+
+#: utils/geo.py:272
+msgid "Czechia"
+msgstr "Tschechien"
+
+#: utils/geo.py:276
+msgid "Denmark"
+msgstr "Dänemark"
+
+#: utils/geo.py:280
+msgid "Djibouti"
+msgstr "Dschibuti"
+
+#: utils/geo.py:284
+msgid "Dominica"
+msgstr "Dominica"
+
+#: utils/geo.py:288
+msgid "Dominican Republic"
+msgstr "Dominikanische Republik"
+
+#: utils/geo.py:292
+msgid "Ecuador"
+msgstr "Ecuador"
+
+#: utils/geo.py:296
+msgid "Egypt"
+msgstr "Ägypten"
+
+#: utils/geo.py:300
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: utils/geo.py:304
+msgid "Equatorial Guinea"
+msgstr "Äquatorialguinea"
+
+#: utils/geo.py:308
+msgid "Eritrea"
+msgstr "Eritrea"
+
+#: utils/geo.py:312
+msgid "Estonia"
+msgstr "Estland"
+
+#: utils/geo.py:316
+msgid "Ethiopia"
+msgstr "Äthiopien"
+
+#: utils/geo.py:320
+msgid "Falkland Islands  [Malvinas]"
+msgstr "Falklandinseln [Malvinas]"
+
+#: utils/geo.py:324
+msgid "Faroe Islands"
+msgstr "Färöer Inseln"
+
+#: utils/geo.py:328
+msgid "Fiji"
+msgstr "Fidschi"
+
+#: utils/geo.py:332
+msgid "Finland"
+msgstr "Finnland"
+
+#: utils/geo.py:336
+msgid "France"
+msgstr "Frankreich"
+
+#: utils/geo.py:340
+msgid "French Guiana"
+msgstr "Französisch-Guayana"
+
+#: utils/geo.py:344
+msgid "French Polynesia"
+msgstr "Französisch-Polynesien"
+
+#: utils/geo.py:348
+msgid "French Southern Territories"
+msgstr "Französische Süd- und Antarktisgebiete"
+
+#: utils/geo.py:352
+msgid "Gabon"
+msgstr "Gabun"
+
+#: utils/geo.py:356
+msgid "Gambia"
+msgstr "Gambia"
+
+#: utils/geo.py:360
+msgid "Georgia"
+msgstr "Georgien"
+
+#: utils/geo.py:364
+msgid "Germany"
+msgstr "Deutschland"
+
+#: utils/geo.py:368
+msgid "Ghana"
+msgstr "Ghana"
+
+#: utils/geo.py:372
+msgid "Gibraltar"
+msgstr "Gibraltar"
+
+#: utils/geo.py:376
+msgid "Greece"
+msgstr "Griechenland"
+
+#: utils/geo.py:380
+msgid "Greenland"
+msgstr "Grönland"
+
+#: utils/geo.py:384
+msgid "Grenada"
+msgstr "Grenada"
+
+#: utils/geo.py:388
+msgid "Guadeloupe"
+msgstr "Guadeloupe"
+
+#: utils/geo.py:392
+msgid "Guam"
+msgstr "Guam"
+
+#: utils/geo.py:396
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: utils/geo.py:400
+msgid "Guernsey"
+msgstr "Guernsey"
+
+#: utils/geo.py:404
+msgid "Guinea"
+msgstr "Guinea"
+
+#: utils/geo.py:408
+msgid "Guinea-Bissau"
+msgstr "Guinea-Bissau"
+
+#: utils/geo.py:412
+msgid "Guyana"
+msgstr "Guyana"
+
+#: utils/geo.py:416
+msgid "Haiti"
+msgstr "Haiti"
+
+#: utils/geo.py:420
+msgid "Heard Island and McDonald Islands"
+msgstr "Heard und McDonald Inseln"
+
+#: utils/geo.py:424
+msgid "Holy See"
+msgstr "Liechtenstein"
+
+#: utils/geo.py:428
+msgid "Honduras"
+msgstr "Honduras"
+
+#: utils/geo.py:432
+msgid "Hong Kong"
+msgstr "Hong Kong"
+
+#: utils/geo.py:436
+msgid "Hungary"
+msgstr "Ungarn"
+
+#: utils/geo.py:440
+msgid "Iceland"
+msgstr "Island"
+
+#: utils/geo.py:444
+msgid "India"
+msgstr "Indien"
+
+#: utils/geo.py:448
+msgid "Indonesia"
+msgstr "Indonesien"
+
+#: utils/geo.py:452
+msgid "Iran (Islamic Republic of)"
+msgstr "Iran (Islamische Republik)"
+
+#: utils/geo.py:456
+msgid "Iraq"
+msgstr "Irak"
+
+#: utils/geo.py:460
+msgid "Ireland"
+msgstr "Irland"
+
+#: utils/geo.py:464
+msgid "Isle of Man"
+msgstr "Isle of Man"
+
+#: utils/geo.py:468
+msgid "Israel"
+msgstr "Israel"
+
+#: utils/geo.py:472
+msgid "Italy"
+msgstr "Italien"
+
+#: utils/geo.py:476
+msgid "Jamaica"
+msgstr "Jamaika"
+
+#: utils/geo.py:480
+msgid "Japan"
+msgstr "Japan"
+
+#: utils/geo.py:484
+msgid "Jersey"
+msgstr "Jersey"
+
+#: utils/geo.py:488
+msgid "Jordan"
+msgstr "Jordanien"
+
+#: utils/geo.py:492
+msgid "Kazakhstan"
+msgstr "Kasachstan"
+
+#: utils/geo.py:496
+msgid "Kenya"
+msgstr "Kenia"
+
+#: utils/geo.py:500
+msgid "Kiribati"
+msgstr "Kiribati"
+
+#: utils/geo.py:504
+msgid "Korea (the Democratic People's Republic of)"
+msgstr "Korea (die Demokratische Volksrepublik)"
+
+#: utils/geo.py:508
+msgid "Korea (the Republic of)"
+msgstr "Korea (die Republik)"
+
+#: utils/geo.py:512
+msgid "Kuwait"
+msgstr "Kuwait"
+
+#: utils/geo.py:516
+msgid "Kyrgyzstan"
+msgstr "Kirgisistan"
+
+#: utils/geo.py:520
+msgid "Lao People's Democratic Republic"
+msgstr "Demokratische Volksrepublik Laos"
+
+#: utils/geo.py:524
+msgid "Latvia"
+msgstr "Lettland"
+
+#: utils/geo.py:528
+msgid "Lebanon"
+msgstr "Libanon"
+
+#: utils/geo.py:532
+msgid "Lesotho"
+msgstr "Lesotho"
+
+#: utils/geo.py:536
+msgid "Liberia"
+msgstr "Liberia"
+
+#: utils/geo.py:540
+msgid "Libya"
+msgstr "Libyen"
+
+#: utils/geo.py:544
+msgid "Liechtenstein"
+msgstr "Liechtenstein"
+
+#: utils/geo.py:548
+msgid "Lithuania"
+msgstr "Litauen"
+
+#: utils/geo.py:552
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+#: utils/geo.py:556
+msgid "Macao"
+msgstr "Macau"
+
+#: utils/geo.py:560
+msgid "Macedonia (the former Yugoslav Republic of)"
+msgstr "Mazedonien (ehemalige jugoslawische Republik)"
+
+#: utils/geo.py:564
+msgid "Madagascar"
+msgstr "Madagaskar"
+
+#: utils/geo.py:568
+msgid "Malawi"
+msgstr "Malawi"
+
+#: utils/geo.py:572
+msgid "Malaysia"
+msgstr "Malaysia"
+
+#: utils/geo.py:576
+msgid "Maldives"
+msgstr "Malediven"
+
+#: utils/geo.py:580
+msgid "Mali"
+msgstr "Mali"
+
+#: utils/geo.py:584
+msgid "Malta"
+msgstr "Malta"
+
+#: utils/geo.py:588
+msgid "Marshall Islands"
+msgstr "Marshallinseln"
+
+#: utils/geo.py:592
+msgid "Martinique"
+msgstr "Martinique"
+
+#: utils/geo.py:596
+msgid "Mauritania"
+msgstr "Mauretanien"
+
+#: utils/geo.py:600
+msgid "Mauritius"
+msgstr "Mauritius"
+
+#: utils/geo.py:604
+msgid "Mayotte"
+msgstr "Mayotte"
+
+#: utils/geo.py:608
+msgid "Mexico"
+msgstr "Mexiko"
+
+#: utils/geo.py:612
+msgid "Micronesia (Federated States of)"
+msgstr "Mikronesien (föderierte Staaten)"
+
+#: utils/geo.py:616
+msgid "Moldova (the Republic of)"
+msgstr "Moldawien (Republik)"
+
+#: utils/geo.py:620
+msgid "Monaco"
+msgstr "Monaco"
+
+#: utils/geo.py:624
+msgid "Mongolia"
+msgstr "Mongolei"
+
+#: utils/geo.py:628
+msgid "Montenegro"
+msgstr "Montenegro"
+
+#: utils/geo.py:632
+msgid "Montserrat"
+msgstr "Montserrat"
+
+#: utils/geo.py:636
+msgid "Morocco"
+msgstr "Marokko"
+
+#: utils/geo.py:640
+msgid "Mozambique"
+msgstr "Mosambik"
+
+#: utils/geo.py:644
+msgid "Myanmar"
+msgstr "Myanmar"
+
+#: utils/geo.py:648
+msgid "Namibia"
+msgstr "Namibia"
+
+#: utils/geo.py:652
+msgid "Nauru"
+msgstr "Nauru"
+
+#: utils/geo.py:656
+msgid "Nepal"
+msgstr "Nepal"
+
+#: utils/geo.py:660
+msgid "Netherlands"
+msgstr "Niederlande"
+
+#: utils/geo.py:664
+msgid "New Caledonia"
+msgstr "Neukaledonien"
+
+#: utils/geo.py:668
+msgid "New Zealand"
+msgstr "Neuseeland"
+
+#: utils/geo.py:672
+msgid "Nicaragua"
+msgstr "Nicaragua"
+
+#: utils/geo.py:676
+msgid "Niger"
+msgstr "Niger"
+
+#: utils/geo.py:680
+msgid "Nigeria"
+msgstr "Nigeria"
+
+#: utils/geo.py:684
+msgid "Niue"
+msgstr "Niue"
+
+#: utils/geo.py:688
+msgid "Norfolk Island"
+msgstr "Norfolkinsel"
+
+#: utils/geo.py:692
+msgid "Northern Mariana Islands"
+msgstr "Nördliche Marianen"
+
+#: utils/geo.py:696
+msgid "Norway"
+msgstr "Norwegen"
+
+#: utils/geo.py:700
+msgid "Oman"
+msgstr "Oman"
+
+#: utils/geo.py:704
+msgid "Pakistan"
+msgstr "Pakistan"
+
+#: utils/geo.py:708
+msgid "Palau"
+msgstr "Palau"
+
+#: utils/geo.py:712
+msgid "Palestine, State of"
+msgstr "Palästina, Staat"
+
+#: utils/geo.py:716
+msgid "Panama"
+msgstr "Panama"
+
+#: utils/geo.py:720
+msgid "Papua New Guinea"
+msgstr "Papua-Neuguinea"
+
+#: utils/geo.py:724
+msgid "Paraguay"
+msgstr "Paraguay"
+
+#: utils/geo.py:728
+msgid "Peru"
+msgstr "Peru"
+
+#: utils/geo.py:732
+msgid "Philippines"
+msgstr "Philippinen"
+
+#: utils/geo.py:736
+msgid "Pitcairn"
+msgstr "Pitcairn"
+
+#: utils/geo.py:740
+msgid "Poland"
+msgstr "Polen"
+
+#: utils/geo.py:744
+msgid "Portugal"
+msgstr "Portugal"
+
+#: utils/geo.py:748
+msgid "Puerto Rico"
+msgstr "Puerto Rico"
+
+#: utils/geo.py:752
+msgid "Qatar"
+msgstr "Katar"
+
+#: utils/geo.py:756
+msgid "Réunion"
+msgstr "Réunion"
+
+#: utils/geo.py:760
+msgid "Romania"
+msgstr "Rumänien"
+
+#: utils/geo.py:764
+msgid "Russian Federation"
+msgstr "Russische Föderation"
+
+#: utils/geo.py:768
+msgid "Rwanda"
+msgstr "Ruanda"
+
+#: utils/geo.py:772
+msgid "Saint Barthélemy"
+msgstr "St. Barthélemy"
+
+#: utils/geo.py:776
+msgid "Saint Helena, Ascension and Tristan da Cunha"
+msgstr "﻿St. Helena, Ascension und Tristan Da Cunha"
+
+#: utils/geo.py:780
+msgid "Saint Kitts and Nevis"
+msgstr "St. Kitts und Nevis"
+
+#: utils/geo.py:784
+msgid "Saint Lucia"
+msgstr "St. Lucia"
+
+#: utils/geo.py:788
+msgid "Saint Martin (French part)"
+msgstr "Saint-Martin"
+
+#: utils/geo.py:792
+msgid "Saint Pierre and Miquelon"
+msgstr "Saint-Pierre und Miquelon"
+
+#: utils/geo.py:796
+msgid "Saint Vincent and the Grenadines"
+msgstr "St. Vincent und die Grenadinen"
+
+#: utils/geo.py:800
+msgid "Samoa"
+msgstr "Samoa"
+
+#: utils/geo.py:804
+msgid "San Marino"
+msgstr "San Marino"
+
+#: utils/geo.py:808
+msgid "Sao Tome and Principe"
+msgstr "Sao Tome und Principe"
+
+#: utils/geo.py:812
+msgid "Saudi Arabia"
+msgstr "Saudi-Arabien"
+
+#: utils/geo.py:816
+msgid "Senegal"
+msgstr "Senegal"
+
+#: utils/geo.py:820
+msgid "Serbia"
+msgstr "Serbien"
+
+#: utils/geo.py:824
+msgid "Seychelles"
+msgstr "Seychellen"
+
+#: utils/geo.py:828
+msgid "Sierra Leone"
+msgstr "Sierra Leone"
+
+#: utils/geo.py:832
+msgid "Singapore"
+msgstr "Singapur"
+
+#: utils/geo.py:836
+msgid "Sint Maarten (Dutch part)"
+msgstr "﻿Sint Maarten (niederländische Teil)"
+
+#: utils/geo.py:840
+msgid "Slovakia"
+msgstr "Slowakei"
+
+#: utils/geo.py:844
+msgid "Slovenia"
+msgstr "Slowenien"
+
+#: utils/geo.py:848
+msgid "Solomon Islands"
+msgstr "Salomonen"
+
+#: utils/geo.py:852
+msgid "Somalia"
+msgstr "Somalia"
+
+#: utils/geo.py:856
+msgid "South Africa"
+msgstr "Südafrika"
+
+#: utils/geo.py:860
+msgid "South Georgia and the South Sandwich Islands"
+msgstr "Südgeorgien und die Südlichen Sandwichinseln"
+
+#: utils/geo.py:864
+msgid "South Sudan"
+msgstr "Südsudan"
+
+#: utils/geo.py:868
+msgid "Spain"
+msgstr "Spanien"
+
+#: utils/geo.py:872
+msgid "Sri Lanka"
+msgstr "Sri Lanka"
+
+#: utils/geo.py:876
+msgid "Sudan"
+msgstr "Sudan"
+
+#: utils/geo.py:880
+msgid "Suriname"
+msgstr "Suriname"
+
+#: utils/geo.py:884
+msgid "Svalbard and Jan Mayen"
+msgstr "Svalbard und Jan Mayen"
+
+#: utils/geo.py:888
+msgid "Swaziland"
+msgstr "Swasiland"
+
+#: utils/geo.py:892
+msgid "Sweden"
+msgstr "Schweden"
+
+#: utils/geo.py:896
+msgid "Switzerland"
+msgstr "Schweiz"
+
+#: utils/geo.py:900
+msgid "Syrian Arab Republic"
+msgstr "Syrische Arabische Republik"
+
+#: utils/geo.py:904
+msgid "Taiwan (Province of China)"
+msgstr "Taiwan (Provinz von China)"
+
+#: utils/geo.py:908
+msgid "Tajikistan"
+msgstr "Tadschikistan"
+
+#: utils/geo.py:912
+msgid "Tanzania, United Republic of"
+msgstr "Tansania"
+
+#: utils/geo.py:916
+msgid "Thailand"
+msgstr "Thailand"
+
+#: utils/geo.py:920
+msgid "Timor-Leste"
+msgstr "Timor-Leste"
+
+#: utils/geo.py:924
+msgid "Togo"
+msgstr "Togo"
+
+#: utils/geo.py:928
+msgid "Tokelau"
+msgstr "Tokelau"
+
+#: utils/geo.py:932
+msgid "Tonga"
+msgstr "Tonga"
+
+#: utils/geo.py:936
+msgid "Trinidad and Tobago"
+msgstr "Trinidad und Tobago"
+
+#: utils/geo.py:940
+msgid "Tunisia"
+msgstr "Tunesien"
+
+#: utils/geo.py:944
+msgid "Turkey"
+msgstr "Türkei"
+
+#: utils/geo.py:948
+msgid "Turkmenistan"
+msgstr "Turkmenistan"
+
+#: utils/geo.py:952
+msgid "Turks and Caicos Islands"
+msgstr "Turks- und Caicosinseln"
+
+#: utils/geo.py:956
+msgid "Tuvalu"
+msgstr "Tuvalu"
+
+#: utils/geo.py:960
+msgid "Uganda"
+msgstr "Uganda"
+
+#: utils/geo.py:964
+msgid "Ukraine"
+msgstr "Ukraine"
+
+#: utils/geo.py:968
+msgid "United Arab Emirates"
+msgstr "Vereinigte Arabische Emirate"
+
+#: utils/geo.py:972
+msgid "United Kingdom of Great Britain and Northern Ireland"
+msgstr "Vereinigtes Königreich von Großbritannien und Nordirland"
+
+#: utils/geo.py:976
+msgid "United States Minor Outlying Islands"
+msgstr "Vereinigte Staaten Kleinere Ausgelagerte Inseln"
+
+#: utils/geo.py:980
+msgid "United States of America"
+msgstr "Vereinigten Staaten von Amerika"
+
+#: utils/geo.py:984
+msgid "Uruguay"
+msgstr "Uruguay"
+
+#: utils/geo.py:988
+msgid "Uzbekistan"
+msgstr "Usbekistan"
+
+#: utils/geo.py:992
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: utils/geo.py:996
+msgid "Venezuela (Bolivarian Republic of)"
+msgstr "Venezuela (Bolivarische Republik)"
+
+#: utils/geo.py:1000
+msgid "Viet Nam"
+msgstr "Vietnam"
+
+#: utils/geo.py:1004
+msgid "Virgin Islands (British)"
+msgstr "Jungferninseln (Britisch)"
+
+#: utils/geo.py:1008
+msgid "Virgin Islands (U.S.)"
+msgstr "Jungferninseln (US)"
+
+#: utils/geo.py:1012
+msgid "Wallis and Futuna"
+msgstr "Wallis und Futuna"
+
+#: utils/geo.py:1016
+msgid "Western Sahara"
+msgstr "Westsahara"
+
+#: utils/geo.py:1020
+msgid "Yemen"
+msgstr "Jemen"
+
+#: utils/geo.py:1024
+msgid "Zambia"
+msgstr "Sambia"
+
+#: utils/geo.py:1028
+msgid "Zimbabwe"
+msgstr "Simbabwe"
+
+#: utils/oidc/models.py:11
+msgid "Provider Id"
+msgstr "Provider Id"
+
+#: utils/oidc/models.py:12
+msgid "Client Id"
+msgstr "Client-ID"
+
+#: utils/oidc/models.py:13
+msgid "Provider secret"
+msgstr "Provider secret"
+
+#: utils/oidc/models.py:15
+msgid "Discovery url"
+msgstr "Discovery url"
+
+#: utils/oidc/models.py:18
+msgid "Token endpoint"
+msgstr "Token endpoint"
+
+#: utils/oidc/models.py:22 utils/oidc/models.py:30 utils/oidc/models.py:38
+msgid "Automatically discovered if not provided and discovery url is defined."
+msgstr ""
+"Automatisch ermittelt, wenn nicht angegeben und eine Discovery-URL definiert "
+"ist."
+
+#: utils/oidc/models.py:26
+msgid "Userinfo endpoint"
+msgstr "Benutzerinfo-Endpunkt"
+
+#: utils/oidc/models.py:34
+msgid "Authorization endpoint"
+msgstr "Autorisierungs-Endpunkt"
+
+#: utils/oidc/models.py:54
+msgid ""
+"Token endpoint, Userinfo endpoint and Authorization endpoint must be set if "
+"Discovery URL is not provided."
+msgstr ""
+"Der Token-Endpunkt, der Userinfo-Endpunkt und der Autorisierungsendpunkt "
+"müssen festgelegt werden, wenn keine Discovery-URL angegeben ist."
+
+#, fuzzy
+#~| msgid "Start/end range must not be greater than 7 days."
+#~ msgid "Start/end range must not be greater than 6 hours."
+#~ msgstr "Der Start-/Endbereich darf nicht größer als 7 Tage sein."
+
+#~ msgid "Modified configuration file"
+#~ msgstr "Modifizierte Konfigurationsdatei"
+
+#~ msgid "Output log file"
+#~ msgstr "Protokolldatei"
+
+#~ msgid "Error log file"
+#~ msgstr "Fehlerprotokolldatei"
+
+#~ msgid "Tegrastats log file"
+#~ msgstr "Tegrastats Protokolldatei"
+
+#~ msgid ""
+#~ "\n"
+#~ "<p>The measuring site `%(measuring_site)s` and all the related "
+#~ "measurements and data have been deleted successfully.</p>\n"
+#~ msgstr ""
+#~ "\n"
+#~ "<p>Die Messstelle `%(measuring_site)s` und alle zugehörigen Messungen und "
+#~ "Daten wurden erfolgreich gelöscht.</p>\n"
+
+#~ msgid ""
+#~ "\n"
+#~ "The measuring site `%(measuring_site)s` and all the related measurements "
+#~ "and data have been deleted successfully.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "Die Messstelle `%(measuring_site)s` und alle zugehörigen Messungen und "
+#~ "Daten wurden erfolgreich gelöscht.\n"
+
+#~ msgid "MOT file"
+#~ msgstr "MOT Datei"
+
+#~ msgid "Signature has expired."
+#~ msgstr "Signatur abgelaufen."
+
+#~ msgid "Error decoding signature."
+#~ msgstr "Fehler beim dekodieren der Signatur."
+
+#~ msgid "JTI"
+#~ msgstr "JTI"
+
+#~ msgid "Revoked?"
+#~ msgstr "Aufgehoben?"
+
+#~ msgid "Iat"
+#~ msgstr "Lat"
+
+#~ msgid "Sub"
+#~ msgstr "Sub"
+
+#~ msgid "Exp"
+#~ msgstr "Exp"
+
+#~ msgid "superuser status"
+#~ msgstr "Superuser Status"
+
+#~ msgid "Distributor?"
+#~ msgstr "Distributor?"
+
+#~ msgid "Organization Admin?"
+#~ msgstr "Administrator der Organisation?"
+
+#~ msgid "codename"
+#~ msgstr "Code Name"
+
+#~ msgid "Permissions"
+#~ msgstr "Berchtigungen"
+
+#~ msgid "JWT"
+#~ msgstr "JWT"
+
+#~ msgid "JWTs"
+#~ msgstr "JWTs"
+
+#~ msgid "Refresh token"
+#~ msgstr "Refresh Token"
+
+#~ msgid "Invalid token."
+#~ msgstr "Ungültiger Token."
+
+#~ msgid "User inactive or deleted."
+#~ msgstr "Benutzer inaktiv oder gelöscht."
+
+#~ msgid "Track counting failed."
+#~ msgstr "Zählung fehlgeschlagen."
+
+#~ msgid "Your account has is ready to use!"
+#~ msgstr "Ihr Konto ist einsatzbereit!"

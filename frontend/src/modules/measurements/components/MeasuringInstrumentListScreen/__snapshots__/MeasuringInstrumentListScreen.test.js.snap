@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="ui basic segment"
+>
+  <div
+    className="ui header"
+  >
+    Measuring instruments
+  </div>
+  <div
+    className="sc-aYaIB kriAJR"
+  >
+    <div
+      className="ui active inline loader"
+    />
+  </div>
+</div>
+`;

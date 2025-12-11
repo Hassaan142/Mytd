@@ -1,0 +1,167 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<DocumentFragment>
+  <table
+    class="ui fixed selectable sortable table"
+  >
+    <thead
+      class=""
+    >
+      <tr
+        class=""
+      >
+        <th
+          class="one wide"
+        >
+          Task ID
+        </th>
+        <th
+          class="two wide"
+        >
+          Task Name
+        </th>
+        <th
+          class="one wide descending sorted"
+        >
+          Created at
+        </th>
+        <th
+          class="one wide"
+        >
+          Owner
+        </th>
+        <th
+          class="one wide"
+        >
+          State
+        </th>
+        <th
+          class="three wide"
+        >
+          Progress
+        </th>
+        <th
+          class="one wide"
+        >
+          Actions
+        </th>
+      </tr>
+    </thead>
+    <tbody
+      class=""
+    >
+      <tr
+        class=""
+        style="cursor: pointer;"
+      >
+        <td
+          class=""
+        >
+          1896944b-d...
+        </td>
+        <td
+          class=""
+        >
+          Import example.argos
+        </td>
+        <td
+          class=""
+        >
+          23 September 2022 at 15:31:38
+        </td>
+        <td
+          class=""
+        />
+        <td
+          class=""
+        >
+          Succeeded
+        </td>
+        <td
+          class=""
+        >
+          <div
+            class="ui green small progress"
+            data-percent="100"
+          >
+            <div
+              class="bar"
+              style="width: 100%;"
+            >
+              <div
+                class="progress"
+              >
+                100%
+              </div>
+            </div>
+          </div>
+        </td>
+        <td
+          class="center aligned"
+        >
+          <i
+            aria-hidden="true"
+            class="grey close disabled icon"
+          />
+        </td>
+      </tr>
+      <tr
+        class=""
+        style="cursor: pointer;"
+      >
+        <td
+          class=""
+        >
+          dc9ae9d0-b...
+        </td>
+        <td
+          class=""
+        >
+          Import example.argos
+        </td>
+        <td
+          class=""
+        >
+          23 September 2022 at 15:10:26
+        </td>
+        <td
+          class=""
+        />
+        <td
+          class=""
+        >
+          Failed
+        </td>
+        <td
+          class=""
+        >
+          <div
+            class="ui red small progress"
+            data-percent="0"
+          >
+            <div
+              class="bar"
+              style="width: 0%;"
+            >
+              <div
+                class="progress"
+              >
+                0%
+              </div>
+            </div>
+          </div>
+        </td>
+        <td
+          class="center aligned"
+        >
+          <i
+            aria-hidden="true"
+            class="grey close disabled icon"
+          />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</DocumentFragment>
+`;

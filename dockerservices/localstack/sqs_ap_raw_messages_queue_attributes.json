@@ -1,0 +1,8 @@
+{
+  "MessageRetentionPeriod": "345600",
+  "VisibilityTimeout": "5700",
+  "FifoQueue": "true",
+  "ContentBasedDeduplication": "false",
+  "DeduplicationScope": "messageGroup",
+  "FifoThroughputLimit": "perMessageGroupId"
+}

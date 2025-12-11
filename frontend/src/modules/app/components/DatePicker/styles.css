@@ -1,0 +1,17 @@
+.dailog {
+    position: absolute;
+    z-index: 1000;
+    background: white;
+    border: 1px solid rgb(150, 200, 218);
+    border-radius: 2px;
+}
+
+.date_input {
+    max-width: '180px';
+    border: 1px solid rgba(34, 36, 38, .15);
+    font-family: Lato, "Helvetica Neue", Arial, Helvetica;
+    padding: 11px;
+    color: rgba(0, 0, 0, .87);
+    border-radius: 4px;
+    outline-width: 0;
+}

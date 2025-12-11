@@ -1,0 +1,15 @@
+http:
+  routers:
+    traefik:
+      rule: "Host(`traefik.mytrafficdata2.dcdev`)"
+      service: "api@internal"
+      tls:
+        domains:
+          - main: "mytrafficdata2.dcdev"
+            sans:
+              - "*.mytrafficdata2.dcdev"
+
+tls:
+  certificates:
+    - certFile: "/etc/certs/local-cert.pem"
+      keyFile: "/etc/certs/local-key.pem"

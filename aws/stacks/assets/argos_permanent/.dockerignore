@@ -1,0 +1,21 @@
+# Test data folders
+.idea
+.git
+archive
+
+# Dev stuff
+dev-doc
+
+# CDK stacks and config
+./venv/
+./_argos_permanent/
+./tests/
+./scripts/
+./cdk.out/
+./aws_stacks/
+./.env
+./.env.local
+./scripts
+aws-argos-permanent.iml
+custom.Dockerfile
+requirements-*.txt

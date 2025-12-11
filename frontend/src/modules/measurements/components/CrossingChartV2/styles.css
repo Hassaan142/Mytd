@@ -1,0 +1,51 @@
+.path {
+    cursor: pointer;
+    transition: stroke-opacity 600ms linear, fill-opacity 600ms linear;
+}
+
+.normal {
+    fill-opacity: .7;
+    stroke-opacity: .7;
+}
+
+.active {
+    fill-opacity: .9;
+    stroke-opacity: .9;
+}
+
+.inactive {
+    fill-opacity: .3;
+    stroke-opacity: .3;
+}
+
+
+
+.animating {
+    stroke: white;
+    fill-opacity: 0.9;
+    stroke-opacity: 0.9;
+    stroke-dasharray: 10;
+    animation-name: dash;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    transition: stroke .3s ease-out;
+}
+
+
+@keyframes dash {
+    to {
+        stroke-dashoffset: -100;
+    }
+}
+
+.arrowhead {
+    fill: black;
+    fill-opacity: .2;
+    transition: fill-opacity .2s linear;
+}
+
+.arrowheadActive {
+    fill-opacity: 1;
+    transition: fill-opacity .3s linear;
+}

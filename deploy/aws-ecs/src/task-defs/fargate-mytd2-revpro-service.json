@@ -1,0 +1,93 @@
+{
+    "family": "fargate-mytd2-revpro",
+    "networkMode": "awsvpc",
+    "taskRoleArn": "${ecs_task_execution_role_arn}",
+    "executionRoleArn": "${ecs_task_execution_role_arn}",
+    "containerDefinitions": [
+        {
+            "name": "${service_id}-app",
+            "image": "nginx:1.23.1-alpine",
+            "portMappings": [
+                {
+                    "containerPort": 80,
+                    "hostPort": 80,
+                    "protocol": "tcp"
+                }
+            ],
+            "essential": true,
+            "environment": [
+                {
+                    "name": "NGINX_API_HOST",
+                    "value": "api.mytd2:8000"
+                },
+                {
+                    "name": "NGINX_SERVER_NAME",
+                    "value": "revpro.mytrafficdata2.com"
+                },
+                {
+                    "name": "NGINX_GRAFANA_HOST",
+                    "value": "localhost:3000"
+                },
+                {
+                    "name": "RESOLVER_IP",
+                    "value": "10.0.0.2"
+                }
+            ],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-revpro",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-revpro"
+                }
+            },
+            "dependsOn": [{
+                "containerName": "grafana-app",
+                "condition": "START"
+            }]
+        },
+        {
+            "name": "grafana-app",
+            "image": "grafana/grafana:8.4.4",
+            "portMappings": [
+                {
+                    "containerPort": 3000,
+                    "hostPort": 3000,
+                    "protocol": "tcp"
+                }
+            ],
+            "essential": true,
+            "secrets": [
+                {
+                    "name": "GF_SECURITY_ADMIN_USER",
+                    "valueFrom": "${__SECRET_GF_SECURITY_ADMIN_USER}"
+                },
+                {
+                    "name": "GF_SECURITY_ADMIN_PASSWORD",
+                    "valueFrom": "${__SECRET_GF_SECURITY_ADMIN_PASSWORD}"
+                },
+                {
+                    "name": "GF_DATASOURCE_MYTD2_INFLUXDB_URL",
+                    "valueFrom": "${__SECRET_GF_DATASOURCE_INFLUXDB_URL}"
+                },
+                {
+                    "name": "GF_DATASOURCE_MYTD2_INFLUXDB_TOKEN",
+                    "valueFrom": "${__SECRET_GF_DATASOURCE_INFLUXDB_TOKEN}"
+                }
+            ],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-grafana",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-grafana"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "256",
+    "memory": "512"
+}

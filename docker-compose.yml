@@ -1,0 +1,339 @@
+version: '2.4'
+
+volumes:
+  db_data:
+  db_data_timescale:
+  influxdb_data:
+  grafana_data:
+  elasticmq_queues_storage:
+  keycloak_data:
+
+networks:
+  mytrafficdata2:
+
+services:
+  frontend:
+    image: node:lts
+    volumes:
+      - ./frontend:/app
+    tty: true
+    command: bash -c "yarn && yarn start"
+    working_dir: /app
+    depends_on:
+      - traefik
+      - api
+      - tus
+      - revpro
+    networks:
+       - mytrafficdata2
+    environment:
+      RELEASE_NAME: local-dev
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.frontend.tls=true
+      - traefik.http.routers.frontend.rule=Host(`${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.frontend.loadbalancer.server.port=443
+
+  api:
+    image: mytrafficdata2/app
+    restart: on-failure
+    command: [ "python3", "manage.py", "wait-for-db", "--cmd", "python3", "manage.py", "runserver", "0.0.0.0:8000" ]
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    depends_on:
+      - db
+      - timescale
+      - cache
+      - traefik
+      - celery
+      - localstack
+    networks:
+       - mytrafficdata2
+    environment:
+      SERVICE_ID: api
+      DOMAIN: ${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.api.tls=true
+      - traefik.http.routers.api.rule=Host(`api.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.api.loadbalancer.server.port=8000
+
+  tus:
+    image: tusproject/tusd:v1.9.1
+    command: [
+      "-verbose",
+      "-upload-dir=./data",
+      "-hooks-http=http://api:8000/tus/",
+      "-hooks-http-forward-headers=Authorization",
+      "-hooks-enabled-events=pre-create,post-finish",
+      "-behind-proxy",
+      "-show-greeting=true"
+    ]
+    volumes:
+      - ./data/media/tusd:/srv/tusd-data/data/  # shared local volume between this container and the BE containers
+    depends_on:
+      - api
+      - traefik
+    user: "0:0"  # workaround, as container api runs as root, and we need rw-permissions on the shared filesystem
+    ports:
+      - "1080:1080"  # port can be specified in the command with the -port=xxxx flag, 1080 is the default port
+    networks:
+       - mytrafficdata2
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.tus.tls=true
+      - traefik.http.routers.tus.rule=Host(`tus.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.tus.loadbalancer.server.port=1080
+
+  revpro:
+    image: nginx:1.23.1-alpine
+    environment:
+      NGINX_SERVER_NAME: revpro.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}
+      NGINX_GRAFANA_HOST: grafana:3000
+      NGINX_API_HOST: api:8000
+      RESOLVER_IP: 127.0.0.11
+    depends_on:
+      - traefik
+      - api
+      - grafana
+    volumes:
+      - ./dockerservices/revpro/conf/templates:/etc/nginx/templates
+    networks:
+       - mytrafficdata2
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.revpro.tls=true
+      - traefik.http.routers.revpro.rule=Host(`revpro.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+
+  db:
+    image: postgis/postgis:16-3.4-alpine
+    volumes:
+      - ./data:/data
+      - db_data:/var/lib/postgresql/data
+    networks:
+       - mytrafficdata2
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+
+  timescale:
+    image: timescaledev/timescaledb-ha:pg16.2-ts2.14.2-all
+    volumes:
+      - ./data:/data
+      - db_data_timescale:/home/postgres/pgdata/data
+    networks:
+       - mytrafficdata2
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+
+  cache:
+    image: memcached:1.5.10-alpine
+    networks:
+       - mytrafficdata2
+
+  celery:
+    image: mytrafficdata2/app
+    command: celery -A mytd2 worker -l info -Q mytd2-default
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    depends_on:
+      - db
+      - queue
+    networks:
+       - mytrafficdata2
+    environment:
+      SERVICE_ID: celery
+      CELERY_SQS_VISIBILITY_TIMEOUT: 18000
+      CELERY_TASK_SOFT_TIME_LIMIT: 18000
+      CELERY_TASK_TIME_LIMIT: 20000
+
+  traefik:
+    image: traefik:v2.7
+#    extra_hosts:
+#      - "host.docker.internal:host-gateway"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.traefik=true"
+    ports:
+      - "${ENTRYPOINT_PORT:-443}:443"
+      - "${TRAEFIK_WEB_UI_PORT:-8080}:8080"
+    volumes:
+      - ./dockerservices/traefik/traefik.yml:/etc/traefik/traefik.yml:ro
+      - ./dockerservices/traefik/config.yml:/etc/traefik/config.yml:ro
+      - ./dockerservices/traefik/certs:/etc/certs:ro
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+       mytrafficdata2:
+         aliases:
+           - "revpro.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}"
+           - "api.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}"
+           - "tus.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}"
+           - "admin.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}"
+
+  localstack:
+    image: localstack/localstack:3.2.0
+    environment:
+      - DOCKER_SOCK=/var/run/docker.sock
+      - PERSISTENCE=1
+    env_file:
+      - dockerservices/localstack/.env.localstack
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./data/localstack:/var/lib/localstack
+      - ./dockerservices/localstack/buckets.sh:/etc/localstack/init/ready.d/buckets.sh
+      - ./dockerservices/localstack/tables.sh:/etc/localstack/init/ready.d/tables.sh
+      - ./dockerservices/localstack/kinesis_streams.sh:/etc/localstack/init/ready.d/kinesis_streams.sh
+      - ./dockerservices/localstack/sqs_queues.sh:/etc/localstack/init/ready.d/sqs_queues.sh
+      # - ./dockerservices/localstack/batch_import_and_counting.sh:/etc/localstack/init/ready.d/batch_import_and_counting.sh # PRO required
+      - ./dockerservices/localstack/sqs_ap_raw_messages_queue_attributes.json:/tmp/sqs_ap_raw_messages_queue_attributes.json
+    networks:
+       - mytrafficdata2
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.localstack.tls=true
+      - traefik.http.routers.localstack.rule=Host(`localstack.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.localstack.loadbalancer.server.port=4566
+
+  influxdb:
+    image: influxdb:2.1.1-alpine
+    env_file:
+      - './dockerservices/influxdb/influxdb.env'
+    volumes:
+      - influxdb_data:/var/lib/influxdb2
+      - ./dockerservices/influxdb/config.yml:/etc/influxdb/config.yml
+    depends_on:
+      - traefik
+    networks:
+       - mytrafficdata2
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.influx.tls=true
+      - traefik.http.routers.influx.rule=Host(`influx.mytrafficdata2.dcdev`)
+
+  grafana:
+    image: grafana/grafana:8.4.4
+    env_file:
+      - './dockerservices/grafana/grafana.env'
+    depends_on:
+      - traefik
+      - influxdb
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./dockerservices/grafana/conf:/etc/grafana/
+    networks:
+       - mytrafficdata2
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.grafana.tls=true
+      - traefik.http.routers.grafana.rule=Host(`grafana.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+
+  queue:
+    user: "0"  # Necessary to be able to write queues.conf in volume mount
+    image: softwaremill/elasticmq-native
+    volumes:
+      - ./dockerservices/elasticmq/conf/elasticmq.conf:/opt/elasticmq.conf
+      - elasticmq_queues_storage:/opt/docker/queues/:rw
+    networks:
+       - mytrafficdata2
+    ports:
+      - "9324:9324"
+
+  celery-beat:
+    image: mytrafficdata2/app
+    command: celery -A mytd2 beat -l info --pidfile=
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    depends_on:
+      - db
+      - queue
+      - celery
+    networks:
+       - mytrafficdata2
+    environment:
+      SERVICE_ID: celery-beat
+
+  admin:
+    image: mytrafficdata2/app
+    command: [ "python3", "manage.py", "wait-for-db", "--cmd", "python3", "manage.py", "runserver", "0.0.0.0:8000" ]
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    depends_on:
+      - db
+      - cache
+      - traefik
+    networks:
+       - mytrafficdata2
+    environment:
+      SERVICE_ID: admin
+      DOMAIN: ${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.admin.tls=true
+      - traefik.http.routers.admin.rule=Host(`admin.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.admin.loadbalancer.server.port=8000
+
+  argos-kinesis-consumer:
+    image: mytrafficdata2/app
+    command: [
+      "python",
+      "manage.py",
+      "run_argos_kinesis_consumer",
+      "--log",
+      "/var/www/data/logs/argos-permanent-consumer.log"
+    ]
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    networks:
+       - mytrafficdata2
+    env_file:
+      - dockerservices/localstack/.env.localstack
+    depends_on:
+      - db
+    environment:
+      SERVICE_ID: argos-kinesis-output-consumer
+
+  notebook:
+    image: mytrafficdata2/app
+    command: [ "python3", "manage.py", "shell_plus", "--notebook" ]
+    volumes:
+      - ./backend/src:/code
+      - ./data:/var/www/data/
+    depends_on:
+      - db
+      - traefik
+    networks:
+       - mytrafficdata2
+    environment:
+      SERVICE_ID: notebook
+      DJANGO_ALLOW_ASYNC_UNSAFE: 1
+      ALLOW_ROOT: 1
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.notebook.tls=true
+      - traefik.http.routers.notebook.rule=Host(`notebook.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.notebook.loadbalancer.server.port=8888
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:25.0.1
+    environment:
+        KEYCLOAK_ADMIN: admin
+        KEYCLOAK_ADMIN_PASSWORD: password
+        KC_PROXY: edge
+        KC_HOSTNAME: https://keycloak.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}:443
+        KC_HOSTNAME_STRICT: "true"
+    command: ['start-dev']
+    depends_on:
+      - traefik
+    networks:
+       - mytrafficdata2
+    volumes:
+      - keycloak_data:/opt/keycloak/data/
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.keycloak.tls=true
+      - traefik.http.routers.keycloak.rule=Host(`keycloak.${ENTRYPOINT_HOST:-mytrafficdata2.dcdev}`)
+      - traefik.http.services.keycloak.loadbalancer.server.port=8080

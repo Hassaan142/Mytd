@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FormBackButton renders correctly 1`] = `
+<DocumentFragment>
+  <button
+    class="ui basic icon left labeled button"
+    type="button"
+  >
+    <i
+      aria-hidden="true"
+      class="close icon"
+    />
+    Back
+  </button>
+</DocumentFragment>
+`;

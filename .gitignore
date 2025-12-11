@@ -1,0 +1,14 @@
+# Add any directories, files, or patterns you don't want to be tracked by version control
+/.env
+docker-compose.override*.yml
+.git-credentials
+.ipynb_checkpoints
+hs_err_pid*.log
+dev-doc
+.venv*
+
+.idea/
+.run/
+*.iml
+.env*.local
+Makefile.aliases

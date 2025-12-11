@@ -1,0 +1,22 @@
+upstream api {
+  server unix:///var/run/mytd2/api.sock;
+}
+
+server {
+  listen 8000;
+  listen [::]:8000;
+  server_name localhost;
+
+  charset utf-8;
+  client_max_body_size 75M;
+
+  location /health {
+    add_header Content-Type text/plain;
+    return 200 'OK';
+  }
+
+  location / {
+    include             /etc/nginx/uwsgi_params;
+    uwsgi_pass          api;
+  }
+}

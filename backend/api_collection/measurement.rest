@@ -1,0 +1,44 @@
+# @name: Get samples only from measurement (date-filtered)
+GET {{base_url}}/measuring/measurements/argos/5/data/samples/?start=2024-04-10T23%3A36%3A11.675Z&end=2024-04-11T01%3A04%3A24.648Z&vehicleClasses=BICYCLE&vehicleClasses=BUS&vehicleClasses=CAR&vehicleClasses=CAR_W_TRAILER&vehicleClasses=MOTORBIKE&vehicleClasses=SEMI_TRAILER_TRUCK&vehicleClasses=TRANSPORTER_W_WINDOW&vehicleClasses=TRANSPORTER_WO_WINDOW&vehicleClasses=TRUCK&vehicleClasses=TRUCK_W_TRAILER&vehicleClasses=PEDESTRIAN
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import {testStatus} from "./test_functions";
+
+  testStatus("Data listed", 200);
+%}
+
+###
+
+# @name: Get samples only from measurement
+GET {{base_url}}/measuring/measurements/argos/5/data/samples/?vehicleClasses=BICYCLE&vehicleClasses=BUS&vehicleClasses=CAR&vehicleClasses=CAR_W_TRAILER&vehicleClasses=MOTORBIKE&vehicleClasses=SEMI_TRAILER_TRUCK&vehicleClasses=TRANSPORTER_W_WINDOW&vehicleClasses=TRANSPORTER_WO_WINDOW&vehicleClasses=TRUCK&vehicleClasses=TRUCK_W_TRAILER&vehicleClasses=PEDESTRIAN
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import {testStatus} from "./test_functions";
+
+  testStatus("Data listed", 200);
+%}
+
+###
+
+# @name: Get detailed data from measurement
+GET {{base_url}}/measuring/measurements/argos/5/data/detailed/?vehicleClasses=BICYCLE&vehicleClasses=BUS&vehicleClasses=CAR&vehicleClasses=CAR_W_TRAILER&vehicleClasses=MOTORBIKE&vehicleClasses=SEMI_TRAILER_TRUCK&vehicleClasses=TRANSPORTER_W_WINDOW&vehicleClasses=TRANSPORTER_WO_WINDOW&vehicleClasses=TRUCK&vehicleClasses=TRUCK_W_TRAILER&vehicleClasses=PEDESTRIAN
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import {testStatus} from "./test_functions";
+
+  testStatus("Data listed", 200);
+%}
+
+
+###
+
+# @name: Download argos measurement file
+GET {{base_url}}/measuring/measurements/argos/19/download/
+Accept: application/json
+Authorization: Bearer {{auth_token}}

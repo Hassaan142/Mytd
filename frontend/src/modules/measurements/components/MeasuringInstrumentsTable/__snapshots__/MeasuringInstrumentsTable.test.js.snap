@@ -1,0 +1,66 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<table
+  className="ui selectable sortable table"
+>
+  <thead
+    className=""
+  >
+    <tr
+      className=""
+    >
+      <th
+        className="ascending sorted"
+        onClick={[Function]}
+      >
+        Serial #
+      </th>
+      <th
+        className=""
+        onClick={[Function]}
+      >
+        Version
+      </th>
+      <th
+        className=""
+        onClick={[Function]}
+      >
+        Instrument type
+      </th>
+      <th
+        className=""
+        onClick={[Function]}
+      >
+        Owner
+      </th>
+    </tr>
+  </thead>
+  <tbody
+    className=""
+  >
+    <tr
+      className=""
+      onClick={[Function]}
+      style={
+        Object {
+          "cursor": "pointer",
+        }
+      }
+    >
+      <td
+        className=""
+      />
+      <td
+        className=""
+      />
+      <td
+        className=""
+      />
+      <td
+        className=""
+      />
+    </tr>
+  </tbody>
+</table>
+`;

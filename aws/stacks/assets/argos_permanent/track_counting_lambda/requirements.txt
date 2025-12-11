@@ -1,0 +1,7 @@
+annotated-types==0.6.0
+boto3
+pydantic==2.4.2
+pydantic_core==2.10.1
+sentry-sdk==1.32.0
+track-counting @ git+https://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@github.com/DataCollectGmbH/track-counting.git@b96c2fb74a80e8f3ae07ba6f06757fcb1121a693
+typing_extensions==4.8.0

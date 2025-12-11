@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<button
+  className="ui basic icon negative left labeled button"
+  onClick={[Function]}
+  type="button"
+>
+  <i
+    aria-hidden="true"
+    className="delete icon"
+    onClick={[Function]}
+  />
+  Delete
+</button>
+`;
+
+exports[`renders correctly with double confirmation dialog 1`] = `
+<button
+  className="ui basic icon negative left labeled button"
+  onClick={[Function]}
+  type="button"
+>
+  <i
+    aria-hidden="true"
+    className="delete icon"
+    onClick={[Function]}
+  />
+  Delete
+</button>
+`;
+
+exports[`renders correctly without confirmation dialog 1`] = `
+<button
+  className="ui basic icon negative left labeled button"
+  onClick={[Function]}
+  type="button"
+>
+  <i
+    aria-hidden="true"
+    className="delete icon"
+    onClick={[Function]}
+  />
+  Delete
+</button>
+`;

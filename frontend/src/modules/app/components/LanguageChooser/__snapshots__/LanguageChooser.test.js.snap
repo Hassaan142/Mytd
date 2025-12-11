@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  aria-expanded={false}
+  className="ui item dropdown"
+  onBlur={[Function]}
+  onChange={[Function]}
+  onClick={[Function]}
+  onFocus={[Function]}
+  onKeyDown={[Function]}
+  onMouseDown={[Function]}
+  role="listbox"
+  tabIndex={0}
+>
+  <div
+    aria-atomic={true}
+    aria-live="polite"
+    className="divider text"
+    role="alert"
+  >
+    English
+  </div>
+  <i
+    aria-hidden="true"
+    className="dropdown icon"
+    onClick={[Function]}
+  />
+  <div
+    className="menu transition"
+  >
+    <div
+      className="item"
+      onClick={[Function]}
+      role="option"
+    >
+      <i
+        className="de flag"
+      />
+       
+      German
+    </div>
+    <div
+      className="item"
+      onClick={[Function]}
+      role="option"
+    >
+      <i
+        className="gb flag"
+      />
+       
+      English
+    </div>
+    <div
+      className="item"
+      onClick={[Function]}
+      role="option"
+    >
+      <i
+        className="es flag"
+      />
+       
+      Spanish
+    </div>
+    <div
+      className="item"
+      onClick={[Function]}
+      role="option"
+    >
+      <i
+        className="fr flag"
+      />
+       
+      France
+    </div>
+    <div
+      className="item"
+      onClick={[Function]}
+      role="option"
+    >
+      <i
+        className="pl flag"
+      />
+       
+      Polish
+    </div>
+  </div>
+</div>
+`;

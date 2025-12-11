@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<Dropzone
+  autoFocus={false}
+  disabled={false}
+  disabledClassName="dropzone-disabled"
+  getFilesFromEvent={[Function]}
+  maxFiles={0}
+  maxSize={Infinity}
+  minSize={0}
+  multiple={true}
+  noClick={false}
+  noDrag={false}
+  noDragEventsBubbling={false}
+  noKeyboard={false}
+  preventDropOnDocument={true}
+  useFsAccessApi={true}
+  validator={null}
+/>
+`;

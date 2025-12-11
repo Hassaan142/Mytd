@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "Resources": [
+    {
+      "TargetService": {
+        "Type": "AWS::ECS::Service",
+        "Properties": {
+          "TaskDefinition": "${task_def_arn}",
+          "LoadBalancerInfo": {
+            "ContainerName": "${container_name}",
+            "ContainerPort": ${container_port}
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{% load i18n %}
+
+{% blocktrans %}
+<p>You're receiving this email because someone invited you to {{ site_name }}.</p>{% endblocktrans %}
+
+<p>{% trans "Please go to the following page to complete the registration process:" %}</p>
+<p><a href="{{ invitation_link }}">{{ invitation_link }}</a></p>
+
+<p>{% trans "Thanks for using our site!" %}</p>
+
+<p>{% blocktrans %}The {{ site_name }} team{% endblocktrans %}</p>
+

@@ -1,0 +1,6 @@
+.ui.table thead tr:first-child > th {
+    position: sticky;
+    top: 0;
+    background: white !important;
+    z-index: 2;
+}

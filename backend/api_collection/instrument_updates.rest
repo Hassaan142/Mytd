@@ -1,0 +1,168 @@
+# Need to manually set instrument version!
+# @name: Create measuring instrument
+POST {{base_url}}/measuring/measuring-instruments/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "serial": "{{default_test_device_serial}}",
+  "instrumentType": "argos"
+}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Instrument created", 201);
+%}
+
+###
+
+# @name: Provision new measuring instrument
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "jetsonSerial": "4.4",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operationMode": "mobile"
+}
+
+###
+
+# @name: Create new Update
+PUT {{base_url}}/system/updates/100.4.2/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "instrumentType": "argos",
+  "versionExpr": ">0.0.0",
+  "description": "Test update"
+}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Update created", 201);
+  client.global.set("system_update_version", response.body.version)
+%}
+
+###
+
+# @name: Retrieve new Update
+GET {{base_url}}/system/updates/{{system_update_version}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Update found", 200);
+%}
+
+###
+
+# @name: Update new Update and add file to it
+PUT {{base_url}}/system/updates/{{system_update_version}}/
+Content-Type: multipart/form-data; boundary=boundary
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+--boundary
+Content-Type: application/zip
+Content-Disposition: form-data; name="file"; filename="argos_update.zip"
+
+< ./data/argos_update.zip
+
+--boundary
+Content-Disposition: form-data; name="version"
+
+100.4.2
+
+--boundary
+Content-Disposition: form-data; name="instrument_type"
+
+argos
+
+--boundary
+Content-Disposition: form-data; name="version_expr"
+
+>0.0.0
+
+--boundary
+Content-Disposition: form-data; name="description"
+
+Test update
+
+--boundary
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Customer updated partially", 200);
+%}
+
+###
+
+# @name: Allocate to instruments
+POST {{base_url}}/system/updates/{{system_update_version}}/allocate-for-instruments/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "measuring_instrument_ids": ["{{default_test_device_serial}}"]
+}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Update object allocated to instrument", 204);
+%}
+
+###
+
+# @name: Retrieve new Update
+GET {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/updates/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+  const updateToTest = response.body.filter(update => {
+    return update.update.id.toString() === client.global.get("system_update_id")
+  });
+  client.test(
+    "Allocated update found.",
+    () => client.assert(!!updateToTest.length)
+  );
+%}
+
+###
+
+# @name: Delete update object
+DELETE {{base_url}}/system/updates/{{system_update_version}}/
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Update object deleted", 204);
+  client.global.clear("system_update_id")
+%}
+
+###
+
+# @name: Delete measuring instrument
+DELETE {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/
+Authorization: Bearer {{auth_token}}
+
+> {%
+  import { testStatus } from "./test_functions";
+
+  testStatus("Instrument deleted", 204);
+%}
+
+###

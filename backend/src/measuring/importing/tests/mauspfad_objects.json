@@ -1,0 +1,194 @@
+[
+   {
+      "timestamp":"2020-05-13 19:40:40.500000+00:00",
+      "vehicle_class":"CAR",
+      "speed":21,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:41:13.600000+00:00",
+      "vehicle_class":"BUS",
+      "speed":19,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:41:50.700000+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:42:10.400000+00:00",
+      "vehicle_class":"CAR",
+      "speed":5,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NW"
+   },
+   {
+      "timestamp":"2020-05-13 19:42:43.900000+00:00",
+      "vehicle_class":"CAR",
+      "speed":16,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:42:48+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:43:27+00:00",
+      "vehicle_class":"CAR",
+      "speed":2,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:43:54.300000+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:44:32.300000+00:00",
+      "vehicle_class":"CAR",
+      "speed":2,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:50:33.400000+00:00",
+      "vehicle_class":"CAR",
+      "speed":4,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:51:14.500000+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:52:32.600000+00:00",
+      "vehicle_class":"CAR",
+      "speed":7,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:53:03.100000+00:00",
+      "vehicle_class":"CAR",
+      "speed":7,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:53:34.700000+00:00",
+      "vehicle_class":"CAR",
+      "speed":1,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:54:33.300000+00:00",
+      "vehicle_class":"CAR",
+      "speed":0,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"NE"
+   },
+   {
+      "timestamp":"2020-05-13 19:56:59.900000+00:00",
+      "vehicle_class":"CAR",
+      "speed":14,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 19:59:03.500000+00:00",
+      "vehicle_class":"CAR",
+      "speed":0,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NW"
+   },
+   {
+      "timestamp":"2020-05-13 20:00:10.900000+00:00",
+      "vehicle_class":"TRUCK",
+      "speed":0,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 20:03:52.100000+00:00",
+      "vehicle_class":"CAR",
+      "speed":4,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"NW"
+   },
+   {
+      "timestamp":"2020-05-13 20:07:40.200000+00:00",
+      "vehicle_class":"CAR",
+      "speed":36,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 20:07:41.500000+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 20:08:26.100000+00:00",
+      "vehicle_class":"CAR",
+      "speed":4,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   },
+   {
+      "timestamp":"2020-05-13 20:08:45.700000+00:00",
+      "vehicle_class":"CAR",
+      "speed":3,
+      "qualifier":0.0,
+      "origin":"N",
+      "destination":"NW"
+   },
+   {
+      "timestamp":"2020-05-13 20:09:09.100000+00:00",
+      "vehicle_class":"CAR",
+      "speed":12,
+      "qualifier":0.0,
+      "origin":"SE",
+      "destination":"N"
+   }
+]

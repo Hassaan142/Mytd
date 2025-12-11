@@ -1,0 +1,8 @@
+# This requirements file contains boto_stubs typing packages. Useful for dev productivity but not necessary.
+# Documentation: https://youtype.github.io/boto3_stubs_docs
+
+boto3-stubs-lite[s3]
+boto3-stubs-lite[ec2]
+boto3-stubs-lite[route53]
+boto3-stubs-lite[cloudwatch]
+boto3-stubs-lite[logs]

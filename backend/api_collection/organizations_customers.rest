@@ -1,0 +1,125 @@
+# @name: List customers
+GET {{base_url}}/organizations/customers/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customers listed", 200);
+%}
+
+###
+
+# @name: Create customer
+POST {{base_url}}/organizations/customers/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "API Test Customer",
+  "timezone": "Europe/Berlin",
+  "periodOfValidityStart": "1990-01-01 12:00:00",
+  "periodOfValidityEnd": "2050-01-01 12:00:00"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer created", 201);
+    client.global.set("test_customer_id", response.body.id)
+%}
+
+###
+
+# @name: Get customer by id
+GET {{base_url}}/organizations/customers/{{test_customer_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer retrieved", 200);
+%}
+
+###
+
+# @name: Update customer
+PUT {{base_url}}/organizations/customers/{{test_customer_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "API Test Customer Name Updated",
+  "timezone": "Europe/Berlin",
+  "periodOfValidityStart": "1990-01-01 12:00:00",
+  "periodOfValidityEnd": "2045-01-01 12:00:00"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated", 200);
+%}
+
+###
+
+# @name: Partial update customer
+PATCH {{base_url}}/organizations/customers/{{test_customer_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "timezone": "Europe/Dublin"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated partially", 200);
+%}
+
+###
+
+# @name: Upload logo to customer organization
+PUT {{base_url}}/organizations/customers/{{test_customer_id}}/upload-logo/
+Content-Type: image/png; boundary=boundary
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+< ./data/test_logo.png
+
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated partially", 204);
+%}
+
+###
+
+# @name: Remove logo from customer organization
+DELETE {{base_url}}/organizations/customers/{{test_customer_id}}/remove-logo/
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated partially", 204);
+%}
+
+###
+
+# @name: Remove customer organization
+DELETE {{base_url}}/organizations/customers/{{test_customer_id}}
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated partially", 204);
+    client.global.clear("test_customer_id")
+%}
+
+###

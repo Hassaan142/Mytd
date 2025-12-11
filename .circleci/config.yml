@@ -1,0 +1,302 @@
+version: 2.1
+
+parameters:
+  workflow:
+    type: enum
+    default: test
+    description: The workflow to trigger.
+    enum: [
+      test,
+      deploy-to-development,
+      deploy-to-development-stacks-only,
+      deploy-to-test,
+      deploy-to-test-stacks-only,
+      deploy-to-production,
+      deploy-to-production-frontend-only,
+      deploy-to-production-backend-only,
+      test-lambda-function-only
+    ]
+
+executors:
+  docker-executor:
+    docker:
+      - image: cimg/python:3.11.9
+    working_directory: ~/repo
+
+  node-executor:
+    docker:
+      - image: cimg/node:20.15.1
+    working_directory: ~/repo
+
+jobs:
+  build_backend:
+    executor: docker-executor
+    steps:
+      - checkout
+      - setup_remote_docker:
+          docker_layer_caching: true
+      - run:
+          name: "Build Backend"
+          command: |
+            make docker-build-backend
+            docker save --output tmp-image.docker mytrafficdata2/app
+      - persist_to_workspace:
+          root: .
+          paths:
+            - tmp-image.docker
+
+  test_backend:
+    executor: docker-executor
+    steps:
+      - checkout
+      - setup_remote_docker:
+          docker_layer_caching: true
+      - attach_workspace:
+          at: .
+      - run:
+          name: "Test Backend"
+          command: |
+            docker load --input ./tmp-image.docker
+            make docker-run-test-backend
+            docker-compose -f docker-compose.test.yml down
+
+  build_and_test_backend:
+    executor: docker-executor
+    steps:
+      - checkout
+      - setup_remote_docker:
+          docker_layer_caching: true
+      - run:
+          name: "Build and Test Backend"
+          command: |
+            make docker-build-backend
+            PARALLEL_TESTS=true make docker-run-test-backend
+
+  test_argos_permanent_lambda:
+    executor: docker-executor
+    steps:
+      - checkout
+      - run:
+          name: "Test Argos Permanent Lambda"
+          command: |
+            apt-get update && apt-get install -y make git curl
+            make run-test-argos-permanent-lambda
+
+  push_backend:
+    executor: docker-executor
+    steps:
+      - checkout
+      - setup_remote_docker:
+          docker_layer_caching: true
+      - attach_workspace:
+          at: .
+      - run:
+          name: "Push Backend"
+          command: |
+            docker load --input ./tmp-image.docker
+            COMMIT_HASH=$(echo ${CIRCLE_SHA1} | head -c7)
+            BRANCH_NAME_SANITIZED=$(echo ${CIRCLE_BRANCH} | tr / -)
+            aws ecr get-login-password --region $AWS_DEFAULT_REGION | docker login --username AWS --password-stdin $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com
+            docker tag mytrafficdata2/app $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/mytrafficdata2/app:${COMMIT_HASH}
+            docker push $AWS_ACCOUNT_ID.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com/mytrafficdata2/app:${COMMIT_HASH}
+
+  deploy_backend_ecs:
+    executor: docker-executor
+    steps:
+      - checkout
+      - setup_remote_docker:
+          docker_layer_caching: true
+      - run:
+          name: "Deploy Backend to ECS"
+          command: |
+            export ENVIRONMENT=$ENVIRONMENT
+            export AWS_ACCOUNT_ID=$(aws sts get-caller-identity | jq -r '.Account')
+            make deploy-backend-to-ecs
+
+  build_frontend:
+    executor: node-executor
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - yarn-{{ checksum "frontend/yarn.lock" }}
+      - run:
+          name: "Build & Test Frontend"
+          command: |
+            cd frontend
+            yarn
+            yarn test
+            yarn typecheck
+            yarn lint
+            REACT_APP_SENTRY_ENVIRONMENT=$ENVIRONMENT yarn build
+      - save_cache:
+          paths:
+            - ./frontend/node_modules
+          key: yarn-{{ checksum "frontend/yarn.lock" }}
+      - persist_to_workspace:
+          root: .
+          paths:
+            - frontend/build
+            - frontend/src/generatedReleaseInfo.json
+
+  test_frontend:
+    executor: node-executor
+    steps:
+      - checkout
+      - run:
+          name: "Test Frontend"
+          command: make run-test-frontend-local
+
+  deploy_frontend_s3:
+    docker:
+      - image: amazon/aws-cli
+    steps:
+      - checkout
+      - run:
+          name: "Deploy Frontend S3"
+          command: |
+            curl -sL https://sentry.io/get-cli/ | SENTRY_CLI_VERSION="2.7.0" bash
+            cd frontend
+            S3BUCKET=$CLOUD_FRONT_S3_BUCKET ./s3deploy.sh
+
+  start_ec2:
+    docker:
+      - image: amazon/aws-cli
+    steps:
+      - checkout
+      - run:
+          name: "Start EC2 instance"
+          command: |
+            EC2_INSTANCE_ID=$(aws ssm get-parameter --name "/mytd2/config/stacks/ec2_test/instance_id" --query 'Parameter.Value' --output text)
+            aws ec2 start-instances --instance-ids $EC2_INSTANCE_ID
+            aws ec2 wait instance-running --instance-ids $EC2_INSTANCE_ID
+
+  deploy_ec2:
+    docker:
+      - image: amazon/aws-cli
+    steps:
+      - checkout
+      - run:
+          name: "Deploy to EC2"
+          command: |
+            curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.4.18.zip" -o "awscliv2.zip"
+            unzip awscliv2.zip
+            ./aws/install
+            COMMIT_HASH=$(echo ${CIRCLE_SHA1} | head -c7)
+            echo "API_IMAGE_TAG=${COMMIT_HASH}" > deploy/aws-ec2/.env
+            echo "ENVIRONMENT=$ENVIRONMENT" >> deploy/aws-ec2/.env
+            echo "ENVIRONMENT_KEY=${ENV_SHORT}" >> deploy/aws-ec2/.env
+            echo "AWS_REGION_NAME=${AWS_DEFAULT_REGION}" >> deploy/aws-ec2/.env
+            echo "AWS_ACCOUNT_ID=$(aws sts get-caller-identity | jq -r '.Account')" >> deploy/aws-ec2/.env
+            cd deploy/aws-ec2/
+            zip -r ../../deploy.zip .
+            cd ../..
+            zip -r deploy.zip frontend/build dockerservices/revpro dockerservices/grafana dockerservices/influxdb
+            aws s3 cp deploy.zip s3://$CODE_DEPLOY_S3_BUCKET/deploy.zip
+            aws deploy create-deployment --application-name $CODE_DEPLOY_APPLICATION_NAME --deployment-group-name $CODE_DEPLOY_DEPLOYMENT_GROUP --s3-location bucket=$CODE_DEPLOY_S3_BUCKET,key=deploy.zip,bundleType=zip --file-exists-behavior OVERWRITE
+
+  deploy_stacks:
+    executor: docker-executor
+    steps:
+      - checkout
+      - run:
+          name: "Deploy stacks"
+          command: |
+            cd aws/stacks
+            npm i -g aws-cdk
+            pip install -r requirements-dev.txt
+            sed -i 's/ --mount[^[:space:]]*//g' assets/argos_permanent/custom.Dockerfile
+            DOCKER_BUILDKIT=0 AWS_REGION_NAME=$AWS_DEFAULT_REGION AWS_NO_PROFILE=1 TARGET_ENVIRONMENT=${ENV_SHORT} cdk deploy --all --require-approval never
+
+workflows:
+  version: 2
+  pull-requests:
+    jobs:
+      - build_and_test_backend
+      - test_argos_permanent_lambda
+      - test_frontend
+
+  deploy-to-development:
+    when: { equal: [ deploy-to-development, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - deploy_stacks
+      - build_frontend
+      - build_backend
+      - start_ec2
+      - push_backend:
+          requires:
+            - build_backend
+      - deploy_ec2
+      - deploy_backend_ecs:
+          requires:
+            - push_backend
+
+  deploy-to-development-stacks-only:
+    when: { equal: [ deploy-to-development-stacks-only, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - deploy_stacks
+
+  deploy-to-test:
+    when: { equal: [ deploy-to-test, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - test_argos_permanent_lambda
+      - deploy_stacks
+      - build_frontend
+      - build_backend
+      - start_ec2
+      - test_backend:
+          requires:
+            - build_backend
+      - push_backend:
+          requires:
+            - test_backend
+      - deploy_ec2
+      - deploy_backend_ecs:
+          requires:
+            - push_backend
+
+  deploy-to-test-stacks-only:
+    when: { equal: [ deploy-to-test-stacks-only, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - test_argos_permanent_lambda
+      - deploy_stacks
+
+  deploy-to-production:
+    when: { equal: [ deploy-to-production, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - build_frontend
+      - build_backend
+      - test_argos_permanent_lambda
+      - test_backend:
+          requires:
+            - build_backend
+      - push_backend:
+          requires:
+            - test_backend
+      - deploy_backend_ecs:
+          requires:
+            - push_backend
+      - deploy_frontend_s3
+
+  deploy-to-production-frontend-only:
+    when: { equal: [ deploy-to-production-frontend-only, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - build_frontend
+      - deploy_frontend_s3
+
+  deploy-to-production-backend-only:
+    when: { equal: [ deploy-to-production-backend-only, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - build_backend
+      - test_backend:
+          requires:
+            - build_backend
+      - push_backend:
+          requires:
+            - test_backend
+      - deploy_backend_ecs
+
+  test-lambda-function-only:
+    when: { equal: [ test-lambda-function-only, << pipeline.parameters.workflow >> ] }
+    jobs:
+      - test_argos_permanent_lambda

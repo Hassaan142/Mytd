@@ -1,0 +1,91 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="ui middle aligned equal width grid"
+  style={
+    Object {
+      "minHeight": 65,
+    }
+  }
+>
+  <div
+    className="row"
+  >
+    <div
+      className="column"
+    >
+      <h4
+        className="ui header"
+      >
+        <div
+          aria-busy={true}
+          aria-disabled={true}
+          aria-expanded={false}
+          className="ui disabled loading fluid search selection dropdown"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onMouseDown={[Function]}
+          role="combobox"
+        >
+          <input
+            aria-autocomplete="list"
+            autoComplete="off"
+            className="search"
+            onChange={[Function]}
+            style={
+              Object {
+                "width": undefined,
+              }
+            }
+            tabIndex={-1}
+            type="text"
+            value=""
+          />
+          <div
+            aria-atomic={true}
+            aria-live="polite"
+            className="divider default text"
+            role="alert"
+          >
+            Please choose a measuring site
+          </div>
+          <i
+            aria-hidden="true"
+            className="dropdown icon"
+            onClick={[Function]}
+          />
+          <div
+            className="menu transition"
+            role="listbox"
+          >
+            <div
+              className="message"
+            >
+              No results found.
+            </div>
+          </div>
+        </div>
+      </h4>
+    </div>
+    <div
+      className="right aligned column"
+    >
+      <button
+        className="ui green mini basic button"
+        onClick={[Function]}
+      >
+        <i
+          aria-hidden="true"
+          className="plus icon"
+          onClick={[Function]}
+        />
+        Upload
+      </button>
+    </div>
+  </div>
+</div>
+`;

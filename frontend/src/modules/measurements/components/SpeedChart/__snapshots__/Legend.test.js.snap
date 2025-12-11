@@ -1,0 +1,458 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="ui inverted segment"
+>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "red",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Bicycle
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "olive",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Bus
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "orange",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Car
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "green",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Car with trailer
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "teal",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Motorbike
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "purple",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Semi-trailer truck
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "pink",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Transporter with window
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "brown",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Transporter without window
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "grey",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Truck
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "violet",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Truck with trailer
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "blue",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Pedestrian
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "orange",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Passenger car
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "grey",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Light truck
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "pink",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Single unit truck
+    </span>
+  </div>
+  <div
+    style={
+      Object {
+        "display": "inline-block",
+        "marginRight": 8,
+        "verticalAlign": "middle",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "backgroundColor": "violet",
+          "display": "inline-block",
+          "height": 16,
+          "marginRight": 8,
+          "width": 16,
+        }
+      }
+    />
+    <span
+      style={
+        Object {
+          "marginTop": -4,
+        }
+      }
+    >
+      Combination unit truck
+    </span>
+  </div>
+</div>
+`;

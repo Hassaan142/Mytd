@@ -1,0 +1,4 @@
+SELECT add_compression_policy('data_argosmeasurementobject', compress_after => INTERVAL '60d');
+ALTER TABLE data_argosmeasurementobject SET (timescaledb.compress, timescaledb.compress_orderby = 'timestamp DESC', timescaledb.compress_segmentby = 'data_set_id');
+
+docker-compose run --rm -u root db chown -R 1000:1000 /home/postgres/pgdata/data

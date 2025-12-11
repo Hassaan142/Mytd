@@ -1,0 +1,36 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div>
+  <div
+    style={
+      Object {
+        "marginBottom": 8,
+      }
+    }
+  >
+    <div
+      className="ui checked toggle checkbox"
+      onChange={[Function]}
+      onClick={[Function]}
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
+    >
+      <input
+        checked={true}
+        className="hidden"
+        disabled={false}
+        name="format"
+        readOnly={true}
+        tabIndex={0}
+        type="radio"
+        value="pdf"
+      />
+      <label>
+        PDF
+      </label>
+    </div>
+    <br />
+  </div>
+</div>
+`;

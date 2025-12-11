@@ -1,0 +1,558 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  style={
+    Object {
+      "marginTop": 16,
+    }
+  }
+>
+  <div>
+    <div
+      className="ui attached tabular menu"
+    >
+      <a
+        className="active item"
+        onClick={[Function]}
+      >
+        Selection
+      </a>
+      <a
+        className="item"
+        onClick={[Function]}
+      >
+        Map
+      </a>
+      <a
+        className="item"
+        onClick={[Function]}
+      >
+        Image
+      </a>
+    </div>
+    <div
+      className="ui bottom attached segment active tab"
+    >
+      <h3
+        style={
+          Object {
+            "marginLeft": 8,
+          }
+        }
+      >
+        Selected timeframe
+      </h3>
+      <div>
+        <table
+          className="ui table"
+        >
+          <tbody
+            className=""
+          >
+            <tr
+              className=""
+            >
+              <td
+                className=""
+              >
+                Start date
+              </td>
+              <td
+                className=""
+              >
+                ---
+              </td>
+            </tr>
+            <tr
+              className=""
+            >
+              <td
+                className=""
+              >
+                End date
+              </td>
+              <td
+                className=""
+              >
+                ---
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h3
+          style={
+            Object {
+              "marginLeft": 8,
+            }
+          }
+        >
+          Objects Analysis
+        </h3>
+        <h4
+          style={
+            Object {
+              "marginLeft": 8,
+            }
+          }
+        >
+          Vehicles
+        </h4>
+        <table
+          className="ui sixteen column table"
+        >
+          <tbody
+            className=""
+          >
+            <tr
+              className=""
+            >
+              <td
+                className="positive six wide"
+              >
+                Vehicles
+              </td>
+              <td
+                className="positive ten wide"
+              >
+                97.8%
+                 (
+                10653
+                )
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Bus
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    2.9 % (316)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "2.9%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Car
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    69.7 % (7586)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "69.7%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Car with trailer
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    2.1 % (226)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "2.1%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Motorbike
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    5.1 % (556)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "5.1%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Semi-trailer truck
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    1.0 % (113)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "1.0%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Transporter with window
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    4.0 % (436)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "4.0%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Transporter without window
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    1.1 % (116)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "1.1%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Truck
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    10.1 % (1101)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "10.1%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+            <tr
+              className=""
+              style={
+                Object {
+                  "display": "none",
+                }
+              }
+            >
+              <td
+                className="six wide"
+              >
+                Truck with trailer
+              </td>
+              <td
+                className="ten wide"
+                style={
+                  Object {
+                    "minWidth": "40%",
+                  }
+                }
+              >
+                <div
+                  className="sc-iGgVNO clHwzy"
+                >
+                  <div
+                    className="sc-gsFSjX hEVmKO"
+                  >
+                    1.9 % (203)
+                  </div>
+                  <div
+                    className="sc-kAycRU dAlJvN"
+                    style={
+                      Object {
+                        "width": "1.9%",
+                      }
+                    }
+                  />
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h4
+          style={
+            Object {
+              "marginLeft": 8,
+            }
+          }
+        >
+          Bicycles
+        </h4>
+        <table
+          className="ui sixteen column table"
+        >
+          <tbody
+            className=""
+          >
+            <tr
+              className=""
+            >
+              <td
+                className="positive six wide"
+              >
+                Bicycles
+              </td>
+              <td
+                className="positive ten wide"
+              >
+                2.1%
+                 (
+                232
+                )
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <h4
+          style={
+            Object {
+              "marginLeft": 8,
+            }
+          }
+        >
+          Pedestrians
+        </h4>
+        <table
+          className="ui sixteen column table"
+        >
+          <tbody
+            className=""
+          >
+            <tr
+              className=""
+            >
+              <td
+                className="positive six wide"
+              >
+                Pedestrians
+              </td>
+              <td
+                className="positive ten wide"
+              >
+                0.1%
+                 (
+                6
+                )
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+`;

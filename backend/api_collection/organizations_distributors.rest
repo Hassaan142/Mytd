@@ -1,0 +1,123 @@
+# @name: List distributor
+GET {{base_url}}/organizations/distributors/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributors listed", 200);
+%}
+
+###
+
+# @name: Create distributor
+POST {{base_url}}/organizations/distributors/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "API Test Distributor",
+  "timezone": "Europe/Berlin",
+  "periodOfValidityStart": "1990-01-01 12:00:00",
+  "periodOfValidityEnd": "2050-01-01 12:00:00"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor created", 201);
+    client.global.set("test_distributor_id", response.body.id)
+%}
+
+###
+
+# @name: Get distributor by id
+GET {{base_url}}/organizations/distributors/{{test_distributor_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor retrieved", 200);
+%}
+
+###
+
+# @name: Update distributor
+PUT {{base_url}}/organizations/distributors/{{test_distributor_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "name": "API Test Distributor Name Updated",
+  "timezone": "Europe/Berlin",
+  "periodOfValidityStart": "1990-01-01 12:00:00",
+  "periodOfValidityEnd": "2045-01-01 12:00:00"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor updated", 200);
+%}
+
+###
+
+# @name: Partial update distributor
+PATCH {{base_url}}/organizations/distributors/{{test_distributor_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "timezone": "Europe/Dublin"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor updated partially", 200);
+%}
+
+###
+
+# @name: Upload logo to distributor organization
+PUT {{base_url}}/organizations/distributors/{{test_distributor_id}}/upload-logo/
+Content-Type: image/png; boundary=boundary
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+< ./data/test_logo.png
+
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor updated partially", 204);
+%}
+
+###
+
+# @name: Remove logo from distributor organization
+DELETE {{base_url}}/organizations/distributors/{{test_distributor_id}}/remove-logo/
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Distributor updated partially", 204);
+%}
+
+###
+
+# @name: Remove distributor organization
+DELETE {{base_url}}/organizations/distributors/{{test_distributor_id}}/
+Authorization: Bearer {{auth_token}}
+
+> {%
+import {testStatus} from "./test_functions";
+
+    testStatus("Customer updated partially", 204);
+    client.global.clear("test_distributor_id")
+%}

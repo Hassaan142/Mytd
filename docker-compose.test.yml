@@ -1,0 +1,39 @@
+# docker-compose file for running tests in pipelines.
+
+services:
+
+  api-test:
+    image: mytrafficdata2/app
+    command: >
+      /bin/sh -c '
+      if [ "$PARALLEL_TESTS" = "true" ]; then
+        echo "Run parallel test command...";
+        python3 manage.py wait-for-db --cmd="python3 manage.py test --verbosity=2 --parallel";
+      else
+        echo "Run non-parallel test command...";
+        python3 manage.py wait-for-db --cmd="python3 manage.py test --verbosity=2";
+      fi;'
+    depends_on:
+      - db
+      - timescale
+      - cache
+      - queue
+    environment:
+      SERVICE_ID: api
+      PARALLEL_TESTS: ${PARALLEL_TESTS:-false}
+
+  db:
+    image: postgis/postgis:16-3.4-alpine
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+
+  timescale:
+    image: timescaledev/timescaledb-ha:pg16.2-ts2.14.2-all
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+
+  cache:
+    image: memcached:1.5.10-alpine
+
+  queue:
+    image: s12v/elasticmq

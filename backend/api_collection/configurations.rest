@@ -1,0 +1,34 @@
+# @name: Get current user's configuration
+GET {{base_url}}/configurations/configuration/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Configuration retrieved", 200);
+%}
+
+###
+
+# @name: Update current user's configuration
+PATCH {{base_url}}/configurations/configuration/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "percentiles": [
+    15,
+    50,
+    85,
+    95
+  ]
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Configuration updated", 200);
+%}
+
+###

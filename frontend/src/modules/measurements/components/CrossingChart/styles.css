@@ -1,0 +1,51 @@
+.path {
+  cursor: pointer;
+}
+
+.normal {
+  stroke-opacity: .7;
+  transition: stroke-opacity .6s linear;
+}
+
+.active {
+  stroke-opacity: .9;
+  transition: stroke-opacity .6s linear;
+}
+
+.inactive {
+  stroke-opacity: .3;
+  transition: stroke-opacity .6s linear;
+}
+
+.edgeLabel {
+  cursor: pointer;
+}
+
+.animating {
+  stroke: white;
+  stroke-opacity: .9;
+  stroke-dasharray: 10;
+  animation-name: dash;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  transition: stroke .3s ease-out;
+}
+
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+.arrowhead {
+  fill: black;
+  fill-opacity: .2;
+  transition: fill-opacity .2s linear;
+}
+
+.arrowheadActive {
+  fill-opacity: 1;
+  transition: fill-opacity .3s linear;
+}

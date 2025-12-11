@@ -1,0 +1,341 @@
+image: atlassian/default-image:4
+
+definitions:
+
+  caches:
+    nodecustom: ./node_modules
+    yarn: /usr/local/share/.cache/yarn
+
+  steps:
+    - step: &build_backend
+        name: "Build Backend"
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+          - sed -i 's/ --mount[^[:space:]]*//g' backend/Dockerfile  # Remove BuildKit features (e.g. --mount=)
+          - DOCKER_BUILDKIT=0 make docker-build-backend
+          - docker save --output tmp-image.docker mytrafficdata2/app
+        artifacts:
+          - tmp-image.docker
+
+    - step: &deploy_backend_ecs
+        name: "Deploy Backend to ECS"
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+          - export ENVIRONMENT=$ENVIRONMENT
+          - export AWS_ACCOUNT_ID=`aws sts get-caller-identity | jq -r '.Account'`
+          - make deploy-backend-to-ecs
+
+    - step: &test_backend
+        name: "Test Backend"
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+          - docker load --input ./tmp-image.docker
+          - make docker-run-test-backend
+          - docker-compose -f docker-compose.test.yml down
+
+    - step: &test_argos_permanent_lambda
+        name: "Test Argos Permanent Lambda"
+        image: python:3.11-slim-bookworm
+        caches:
+          - pip
+        script:
+          - apt-get update && apt-get install -y make git curl
+          - make run-test-argos-permanent-lambda
+
+    - step: &push_backend
+        name: "Push Backend"
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+        - docker load --input ./tmp-image.docker
+        - COMMIT_HASH="`echo ${BITBUCKET_COMMIT} | head -c7`"
+        - BRANCH_NAME_SANITIZED=`echo ${BITBUCKET_BRANCH} | tr / -`
+        # use the pipe to push the image to AWS ECR
+        - pipe: atlassian/aws-ecr-push-image:1.4.2
+          variables:
+            AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+            AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+            AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
+            IMAGE_NAME: mytrafficdata2/app
+            TAGS: '${COMMIT_HASH} ${BITBUCKET_TAG#"release-"} ${BRANCH_NAME_SANITIZED} $Tag'
+
+    - step: &build_frontend
+        size: 2x
+        name: "Build & Test Frontend"
+        image: node:lts
+        caches:
+          - nodecustom
+          - yarn
+        script:
+          - cd frontend
+          - yarn
+          - yarn test
+          - yarn typecheck
+          - yarn lint
+          - REACT_APP_SENTRY_ENVIRONMENT=$ENVIRONMENT yarn build
+        artifacts:
+          - frontend/build/**
+          - frontend/src/generatedReleaseInfo.json
+
+    - step: &test_frontend
+        name: "Test Frontend"
+        image: node:lts
+        caches:
+          - nodecustom
+          - yarn
+        script:
+          - make run-test-frontend-local
+
+    - step: &deploy_frontend_s3
+        name: "Deploy Frontend S3"
+        image: amazon/aws-cli
+        script:
+          - curl -sL https://sentry.io/get-cli/ | SENTRY_CLI_VERSION="2.7.0" bash
+          - cd frontend
+          - S3BUCKET=$CLOUD_FRONT_S3_BUCKET ./s3deploy.sh
+
+    - step: &start_ec2
+        name: "Start EC2 instance"
+        image: amazon/aws-cli
+        script:
+        - EC2_INSTANCE_ID=$(aws ssm get-parameter --name "/mytd2/config/stacks/ec2_test/instance_id" --query 'Parameter.Value' --output text)
+        - aws ec2 start-instances --instance-ids $EC2_INSTANCE_ID
+        - aws ec2 wait instance-running --instance-ids $EC2_INSTANCE_ID
+
+    - step: &deploy_ec2
+        name: "Deploy to EC2"
+        script:
+          #- export BITBUCKET_PIPELINES_DEBUG=true
+          - curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.4.18.zip" -o "awscliv2.zip"
+          - unzip awscliv2.zip
+          - ./aws/install
+          - COMMIT_HASH="`echo ${BITBUCKET_COMMIT} | head -c7`"
+          - echo "API_IMAGE_TAG=${COMMIT_HASH}" > deploy/aws-ec2/.env
+          - echo "ENVIRONMENT=$ENVIRONMENT" >> deploy/aws-ec2/.env
+          - echo "ENVIRONMENT_KEY=${ENV_SHORT}" >> deploy/aws-ec2/.env
+          - echo "AWS_REGION_NAME=${AWS_DEFAULT_REGION}" >> deploy/aws-ec2/.env
+          - echo "AWS_ACCOUNT_ID=`aws sts get-caller-identity | jq -r '.Account'`" >> deploy/aws-ec2/.env
+          - cd deploy/aws-ec2/
+          - zip -r ../../deploy.zip .
+          - cd ../..
+          - zip -r deploy.zip frontend/build dockerservices/revpro dockerservices/grafana dockerservices/influxdb
+          - pipe: atlassian/aws-code-deploy:0.2.5
+            variables:
+              AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
+              AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+              AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+              APPLICATION_NAME: $CODE_DEPLOY_APPLICATION_NAME
+              S3_BUCKET: $CODE_DEPLOY_S3_BUCKET
+              COMMAND: 'upload'
+              ZIP_FILE: 'deploy.zip'
+              VERSION_LABEL: 'mytrafficdata2-${BITBUCKET_COMMIT}'
+          - pipe: atlassian/aws-code-deploy:0.2.5
+            variables:
+              AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
+              AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+              AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+              APPLICATION_NAME: $CODE_DEPLOY_APPLICATION_NAME
+              DEPLOYMENT_GROUP: $CODE_DEPLOY_DEPLOYMENT_GROUP
+              S3_BUCKET: $CODE_DEPLOY_S3_BUCKET
+              COMMAND: 'deploy'
+              WAIT: 'true'
+              VERSION_LABEL: 'mytrafficdata2-${BITBUCKET_COMMIT}'
+              IGNORE_APPLICATION_STOP_FAILURES: 'true'
+              FILE_EXISTS_BEHAVIOR: 'OVERWRITE'
+
+    - step: &deploy_stacks
+        name: "Deploy stacks"
+        image: nikolaik/python-nodejs:python3.9-nodejs22
+        services:
+          - docker
+        caches:
+          - docker
+        script:
+          - cd aws/stacks
+          - npm i -g aws-cdk
+          - pip install -r requirements-dev.txt
+          - sed -i 's/ --mount[^[:space:]]*//g' assets/argos_permanent/custom.Dockerfile  # Remove BuildKit features (e.g. --mount=)
+          - DOCKER_BUILDKIT=0 AWS_REGION_NAME=$AWS_DEFAULT_REGION AWS_NO_PROFILE=1 TARGET_ENVIRONMENT=${ENV_SHORT} cdk deploy --all --require-approval never
+
+pipelines:
+
+# # # # # # # # MOVED TO CIRCLE CI # # # # # # # #
+#  pull-requests:
+#    '*/*':
+#      - parallel:
+#        - step: *test_frontend
+#        - step: *build_backend
+#        - step: *test_argos_permanent_lambda
+#      - step: *test_backend
+# # # # # # # # # # # # # # # # # # # # # # # # #
+
+  custom:
+
+  # NOT working: Same deployment environment cannot occur multiple times in the pipeline.
+  # Reference:
+  #   - https://jira.atlassian.com/browse/BCLOUD-22214
+  #   - https://jira.atlassian.com/browse/BCLOUD-22216
+  #   - https://jira.atlassian.com/browse/BCLOUD-22223
+#    deploy-to-testing:
+#      - variables:
+#        - name: Tag
+#          default: latest
+#      - parallel:
+#        - step:
+#            <<: *build_frontend
+#            deployment: Test
+#        - step:
+#            <<: *build_backend
+#            deployment: Test
+#        - step: *start_ec2
+#      - step: *test_backend
+#      - step:
+#          <<: *push_backend
+#          deployment: Test
+#      - step: *deploy_ec2
+
+#    deploy-to-production:
+#      - variables:
+#        - name: Tag
+#          default: latest
+#      - parallel:
+#        - step:
+#            <<: *build_frontend
+#            deployment: Production
+#        - step:
+#            <<: *build_backend
+#            deployment: Production
+#      - step: *test_backend
+#      - step:
+#          <<: *push_backend
+#          deployment: Production
+#      - parallel:
+#        - step: *deploy_backend_ecs
+#        - step: *deploy_frontend_s3
+#
+#    deploy-to-production-frontend-only:
+#      - step:
+#          <<: *build_frontend
+#          deployment: Production
+#      - step: *deploy_frontend_s3
+#
+#    deploy-to-production-backend-only:
+#      - variables:
+#        - name: Tag
+#          default: latest
+#      - step:
+#          <<: *build_backend
+#          deployment: Production
+#      - step: *test_backend
+#      - step:
+#          <<: *push_backend
+#          deployment: Production
+#      - step: *deploy_backend_ecs
+
+  # To enable deployment across multiple steps, we must use stages.
+  # However, stages do not support parallel steps.
+  # Reference: https://jira.atlassian.com/browse/BCLOUD-22214.
+
+    deploy-to-development:
+      # Let's make this deployment fast by removing tests since this is for developers and not related to prod
+      # or prod's testing environment.
+      - variables:
+        - name: Tag
+          default: latest
+      - stage:
+          name: Deploy to Development
+          deployment: Development
+          steps:
+          - step: *deploy_stacks
+          - step: *build_frontend
+          - step: *build_backend
+          - step: *start_ec2
+          - step: *push_backend
+          - step: *deploy_ec2
+
+    deploy-to-development-stacks-only:
+      - stage:
+          name: Deploy to Development (AWS stacks only)
+          deployment: Development
+          steps:
+          - step: *deploy_stacks
+
+    deploy-to-test:
+      - variables:
+        - name: Tag
+          default: latest
+      - stage:
+          name: Deploy to Test
+          deployment: Test
+          steps:
+          - step: *test_argos_permanent_lambda
+          - step: *deploy_stacks
+          - step: *build_frontend
+          - step: *build_backend
+          - step: *start_ec2
+          - step: *test_backend
+          - step: *push_backend
+          - step: *deploy_ec2
+
+    deploy-to-test-stacks-only:
+      - stage:
+          name: Deploy to Test (AWS stacks only)
+          deployment: Test
+          steps:
+          - step: *test_argos_permanent_lambda
+          - step: *deploy_stacks
+
+    deploy-to-production:
+      - variables:
+        - name: Tag
+          default: latest
+      - stage:
+          name: Deploy to Production
+          deployment: Production
+          steps:
+          - step: *build_frontend
+          - step: *build_backend
+          - step: *test_argos_permanent_lambda
+          - step: *test_backend
+          - step: *push_backend
+          - step: *deploy_backend_ecs
+          - step: *deploy_frontend_s3
+
+    deploy-to-production-frontend-only:
+      - stage:
+          name: Deploy to Production (FE only)
+          deployment: Production
+          steps:
+          - step: *build_frontend
+          - step: *deploy_frontend_s3
+
+    deploy-to-production-backend-only:
+      - variables:
+        - name: Tag
+          default: latest
+      - stage:
+          name: Deploy to Production (BE only)
+          deployment: Production
+          steps:
+          - step: *build_backend
+          - step: *test_backend
+          - step: *push_backend
+          - step: *deploy_backend_ecs
+
+    test-lambda-function-only:
+      - stage:
+          name: Test
+          deployment: Test
+          steps:
+            - step: *test_argos_permanent_lambda

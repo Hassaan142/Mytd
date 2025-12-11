@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<ContextProvider
+  value={
+    Object {
+      "getServerState": undefined,
+      "identityFunctionCheck": "once",
+      "stabilityCheck": "once",
+      "store": Object {
+        "@@observable": [Function],
+        "dispatch": [Function],
+        "getState": [Function],
+        "replaceReducer": [Function],
+        "subscribe": [Function],
+      },
+      "subscription": Object {
+        "addNestedSub": [Function],
+        "getListeners": [Function],
+        "handleChangeWrapper": [Function],
+        "isSubscribed": [Function],
+        "notifyNestedSubs": [Function],
+        "trySubscribe": [Function],
+        "tryUnsubscribe": [Function],
+      },
+    }
+  }
+>
+  <EditEntityScreen
+    FormComponent={<div />}
+    entity={Object {}}
+    getSubTitle={[Function]}
+    hideTitle={false}
+    id={1}
+    modelName="somemodel"
+    onClearSaveStatus={[Function]}
+    onDelete={[Function]}
+    onGoBack={[Function]}
+    onLoad={[Function]}
+    onSave={[Function]}
+    saveStatusCreate={
+      Object {
+        "pending": false,
+      }
+    }
+    saveStatusUpdate={
+      Object {
+        "pending": false,
+      }
+    }
+    t={[Function]}
+  />
+</ContextProvider>
+`;

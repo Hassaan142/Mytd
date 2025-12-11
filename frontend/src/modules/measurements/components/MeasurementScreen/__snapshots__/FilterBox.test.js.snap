@@ -1,0 +1,293 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div>
+  <h3>
+    Object classes
+  </h3>
+  <div
+    aria-expanded={false}
+    aria-multiselectable={true}
+    className="ui multiple selection dropdown"
+    onBlur={[Function]}
+    onChange={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onKeyDown={[Function]}
+    onMouseDown={[Function]}
+    role="listbox"
+    tabIndex={0}
+  >
+    <div
+      aria-atomic={true}
+      aria-live="polite"
+      className="divider default text"
+      role="alert"
+    >
+      Vehicle classes
+    </div>
+    <i
+      aria-hidden="true"
+      className="dropdown icon"
+      onClick={[Function]}
+    />
+    <div
+      className="menu transition"
+    >
+      <div
+        aria-checked={false}
+        aria-selected={true}
+        className="selected item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "red",
+            }
+          }
+        />
+        Bicycle
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "olive",
+            }
+          }
+        />
+        Bus
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "orange",
+            }
+          }
+        />
+        Car
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "green",
+            }
+          }
+        />
+        Car with trailer
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "teal",
+            }
+          }
+        />
+        Motorbike
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "purple",
+            }
+          }
+        />
+        Semi-trailer truck
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "pink",
+            }
+          }
+        />
+        Transporter with window
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "brown",
+            }
+          }
+        />
+        Transporter without window
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "grey",
+            }
+          }
+        />
+        Truck
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "violet",
+            }
+          }
+        />
+        Truck with trailer
+      </div>
+      <div
+        aria-checked={false}
+        aria-selected={false}
+        className="item"
+        onClick={[Function]}
+        role="option"
+        style={
+          Object {
+            "pointerEvents": "all",
+          }
+        }
+      >
+        <div
+          className="ui label"
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "blue",
+            }
+          }
+        />
+        Pedestrian
+      </div>
+    </div>
+  </div>
+</div>
+`;

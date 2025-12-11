@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CheckboxFormField renders correctly 1`] = `
+<DocumentFragment>
+  <div
+    class="ui checked disabled toggle checkbox"
+  >
+    <input
+      checked=""
+      class="hidden"
+      disabled=""
+      name="testCheckbox"
+      readonly=""
+      tabindex="-1"
+      type="checkbox"
+      value=""
+    />
+    <label>
+      Test Label
+    </label>
+  </div>
+</DocumentFragment>
+`;

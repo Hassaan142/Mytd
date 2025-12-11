@@ -1,0 +1,166 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div
+  className="ui header"
+>
+  <div
+    className="ui basic buttons"
+  >
+    <button
+      className="ui basic button"
+      onClick={[Function]}
+    >
+      <i
+        aria-hidden="true"
+        className="arrow left icon"
+        onClick={[Function]}
+      />
+      Back to the map
+    </button>
+    <button
+      className="ui basic button"
+      onClick={[Function]}
+    >
+      <i
+        aria-hidden="true"
+        className="edit icon"
+        onClick={[Function]}
+      />
+      Edit
+    </button>
+    <button
+      className="ui basic button"
+      onClick={[Function]}
+    >
+      <i
+        aria-hidden="true"
+        className="map icon"
+        onClick={[Function]}
+      />
+      Measuring site
+    </button>
+    <button
+      className="ui basic button"
+      onClick={[Function]}
+    >
+      <i
+        aria-hidden="true"
+        className="file pdf outline icon"
+        onClick={[Function]}
+      />
+      Create report
+    </button>
+    <div
+      aria-expanded={false}
+      className="ui button labeled simple dropdown icon button basic"
+      onBlur={[Function]}
+      onChange={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onKeyDown={[Function]}
+      onMouseDown={[Function]}
+      role="listbox"
+      tabIndex={0}
+    >
+      <div
+        aria-atomic={true}
+        aria-live="polite"
+        className="divider text"
+        role="alert"
+      >
+        CSV Report
+      </div>
+      <i
+        aria-hidden="true"
+        className="file outline icon"
+        onClick={[Function]}
+      />
+      <div
+        className="menu transition"
+      >
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="file outline icon"
+            onClick={[Function]}
+          />
+          <span
+            className="text"
+          >
+            Default
+          </span>
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="file outline icon"
+            onClick={[Function]}
+          />
+          <span
+            className="text"
+          >
+            Default + intermediate stations
+          </span>
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="file alternate outline icon"
+            onClick={[Function]}
+          />
+          <span
+            className="text"
+          >
+            Default + Meta / VZA Web
+          </span>
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="file excel outline icon"
+            onClick={[Function]}
+          />
+          <span
+            className="text"
+          >
+            Excel
+          </span>
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            aria-hidden="true"
+            className="file alternate outline icon"
+            onClick={[Function]}
+          />
+          <span
+            className="text"
+          >
+            LISA+
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

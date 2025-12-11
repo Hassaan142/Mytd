@@ -1,0 +1,163 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+Array [
+  <form
+    className="ui form"
+    onSubmit={[Function]}
+  >
+    <div
+      className="field"
+    >
+      <div
+        className="ui fluid input"
+      >
+        <input
+          autoComplete="email"
+          id="email"
+          onChange={[Function]}
+          placeholder="E-Mail"
+          type="text"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      className="field"
+    >
+      <div
+        className="ui fluid input"
+      >
+        <input
+          autoComplete="current-password"
+          id="password"
+          onChange={[Function]}
+          placeholder="Password"
+          type="password"
+          value=""
+        />
+      </div>
+    </div>
+    <div
+      className="field"
+    >
+      <button
+        className="ui icon left labeled button"
+        onClick={[Function]}
+        style={
+          Object {
+            "width": "100%",
+          }
+        }
+        type="submit"
+      >
+        <i
+          aria-hidden="true"
+          className="checkmark icon"
+          onClick={[Function]}
+        />
+        Login
+      </button>
+    </div>
+  </form>,
+  <div
+    className="sc-aYaIB fyvsRd"
+  >
+    <a
+      href="/auth/resetPassword"
+      onClick={[Function]}
+    >
+      Forgot password?
+    </a>
+  </div>,
+  <div
+    className="sc-aYaIB fyvsRd"
+  >
+    <div
+      aria-expanded={false}
+      className="ui item dropdown"
+      onBlur={[Function]}
+      onChange={[Function]}
+      onClick={[Function]}
+      onFocus={[Function]}
+      onKeyDown={[Function]}
+      onMouseDown={[Function]}
+      role="listbox"
+      tabIndex={0}
+    >
+      <div
+        aria-atomic={true}
+        aria-live="polite"
+        className="divider text"
+        role="alert"
+      >
+        English
+      </div>
+      <i
+        aria-hidden="true"
+        className="dropdown icon"
+        onClick={[Function]}
+      />
+      <div
+        className="menu transition"
+      >
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            className="de flag"
+          />
+           
+          German
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            className="gb flag"
+          />
+           
+          English
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            className="es flag"
+          />
+           
+          Spanish
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            className="fr flag"
+          />
+           
+          France
+        </div>
+        <div
+          className="item"
+          onClick={[Function]}
+          role="option"
+        >
+          <i
+            className="pl flag"
+          />
+           
+          Polish
+        </div>
+      </div>
+    </div>
+  </div>,
+]
+`;

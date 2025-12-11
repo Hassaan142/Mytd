@@ -1,0 +1,32 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+Array [
+  <path
+    className="path normal"
+    d="M 0 0 Q NaN NaN 0 0"
+    data-from="N"
+    data-to="S"
+    fill="transparent"
+    onBlur={[Function]}
+    onFocus={[Function]}
+    onMouseOut={[Function]}
+    onMouseOver={[Function]}
+    pointerEvents="stroke"
+    stroke="black"
+    strokeWidth={100}
+  />,
+  <path
+    className="path "
+    d="M 0 0 Q NaN NaN 0 0"
+    fill="transparent"
+    onBlur={[Function]}
+    onFocus={[Function]}
+    onMouseOut={[Function]}
+    onMouseOver={[Function]}
+    pointerEvents="stroke"
+    stroke="black"
+    strokeWidth={50}
+  />,
+]
+`;

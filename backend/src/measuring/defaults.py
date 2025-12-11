@@ -1,0 +1,1 @@
+DEFAULT_GUI_ADMIN_USERNAME = "admin"

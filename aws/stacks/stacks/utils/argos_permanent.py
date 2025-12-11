@@ -1,0 +1,28 @@
+def get_lambda_env(
+    sorting_states_shelf_table_name: str,
+    counting_states_shelf_table_name: str,
+    discontinuous_events_shelf_table_name: str,
+    kinesis_output_stream_stream_name: str,
+    raw_counting_data_s3_bucket_bucket_name: str,
+    raw_counting_data_s3_bucket_base: str,
+    aws_account_region: str,
+    target_env: str,
+    sqs_input_queue_queue_name: str,
+    sqs_input_queue_queue_url: str,
+    is_lambda_function: str = 1,
+    lambda_logging_level: str = "INFO",
+):
+    return {
+        "DYNAMODB_SORTING_STATES_SHELF_NAME": sorting_states_shelf_table_name,
+        "DYNAMODB_COUNTING_STATES_SHELF_NAME": counting_states_shelf_table_name,
+        "DYNAMODB_DISCONTINUOUS_EVENTS_SHELF_NAME": discontinuous_events_shelf_table_name,
+        "KINESIS_OUTPUT_STREAM_NAME": kinesis_output_stream_stream_name,
+        "S3_RAW_COUNTING_DATA_BUCKET_NAME": raw_counting_data_s3_bucket_bucket_name,
+        "S3_RAW_COUNTING_DATA_BUCKET_BASE": raw_counting_data_s3_bucket_base,
+        "AWS_STACK_REGION": aws_account_region,
+        "TARGET_ENV": target_env,
+        "SQS_RAW_EVENTS_QUEUE_NAME": sqs_input_queue_queue_name,
+        "SQS_RAW_EVENTS_QUEUE_URL": sqs_input_queue_queue_url,
+        "IS_LAMBDA_FUNCTION": is_lambda_function,
+        "LAMBDA_LOGGING_LEVEL": lambda_logging_level,
+    }

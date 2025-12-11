@@ -1,0 +1,44 @@
+{
+    "family": "fargate-mytd2-tusd",
+    "networkMode": "awsvpc",
+    "taskRoleArn": "${ecs_task_execution_role_arn}",
+    "executionRoleArn": "${ecs_task_execution_role_arn}",
+    "containerDefinitions": [
+        {
+            "name": "${service_id}-app",
+            "image": "tusproject/tusd:v1.9.1",
+            "portMappings": [
+                {
+                    "containerPort": 1080,
+                    "hostPort": 1080,
+                    "protocol": "tcp"
+                }
+            ],
+            "command": [
+                "-verbose",
+                "-hooks-http=https://api.mytrafficdata2.com/tus/",
+                "-hooks-http-forward-headers=Authorization",
+                "-hooks-enabled-events=pre-create,post-finish",
+                "-behind-proxy",
+                "-show-greeting=true",
+                "-s3-bucket=com.mytrafficdata2.prod.media",
+                "-s3-object-prefix=/tusd/"
+            ],
+            "essential": true,
+            "environment": [],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-tusd-app",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-tusd"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "512",
+    "memory": "1024"
+}

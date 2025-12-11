@@ -1,0 +1,37 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<h1>Provision Instruments</h1>
+<form method="POST" action=".">
+    {% csrf_token %}
+
+    <p>Select the operation mode for provisioning the selected measuring instruments:</p>
+    <select name="operation_mode" required>
+        {% for mode in operation_modes %}
+        <option value="{{ mode }}">{{ mode }}</option>
+        {% endfor %}
+    </select>
+
+    <p>
+        <label for="id_jetpack_version">Jetpack Version:</label>
+        <input type="text" id="id_jetpack_version" name="jetpack_version" value="0.0.0"
+               maxlength="10" pattern="\d+\.\d+\.\d+"
+               title="Format: X.Y.Z">
+    </p>
+
+    <p>
+        <label for="id_jetson_version">Jetson Version:</label>
+        <input type="text" id="id_jetson_version" name="jetson_version" value="0.0.0"
+               maxlength="10" pattern="\d+\.\d+\.\d+"
+               title="Format: X.Y.Z">
+    </p>
+
+    <input type="hidden" name="action" value="provision_instruments">
+    {% for instrument in instruments %}
+    <input type="hidden" name="_selected_action" value="{{ instrument.pk }}">
+    {% endfor %}
+
+    <button type="submit" name="provision">Provision</button>
+    <a href="{% url 'admin:measuring_measuringinstrument_changelist' %}">Cancel</a>
+</form>
+{% endblock %}

@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<object
+  filters={Object {}}
+  measurementData={
+    Object {
+      "isLoading": true,
+      "total": Object {
+        "amount": 0,
+      },
+    }
+  }
+  t={[Function]}
+  vehicleClasses={Array []}
+/>
+`;

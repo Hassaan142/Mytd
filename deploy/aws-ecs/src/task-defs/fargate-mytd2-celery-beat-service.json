@@ -1,0 +1,28 @@
+{
+    "family": "fargate-mytd2-celery-beat",
+    "networkMode": "awsvpc",
+    "taskRoleArn": "${ecs_task_execution_role_arn}",
+    "executionRoleArn": "${ecs_task_execution_role_arn}",
+    "containerDefinitions": [
+        {
+            "name": "${service_id}-app",
+            "image": "475614049024.dkr.ecr.eu-central-1.amazonaws.com/mytrafficdata2/app:latest",
+            "command": ["/code/serve.sh"],
+            "essential": true,
+            "environment": [${environment}],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-celery-beat-app",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-celery-beat"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "256",
+    "memory": "512"
+}

@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<span>
+  <input
+    className="date_input"
+    disabled={false}
+    onClick={[Function]}
+    placeholder="Select day"
+    readOnly={true}
+    style={
+      Object {
+        "verticalAlign": "baseline",
+      }
+    }
+    type="text"
+    value=""
+  />
+</span>
+`;

@@ -1,0 +1,1 @@
+{"deps": {"jetpack": {"version": "4.6", "md5sum": ""}, "camera_driver": {"version": "e-CAM21_CUNX_PHOTON_L4T32.6.1_24-FEB-2022_R02", "md5sum": "e2142dda3bba8bfed894cdfad124b513"}}}

@@ -1,0 +1,197 @@
+# @name: Get measuring instruments
+GET {{base_url}}/measuring/measuring-instruments/?instrumentType=argos
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instruments listed", 200);
+%}
+
+###
+
+# @name: Create measuring instrument
+POST {{base_url}}/measuring/measuring-instruments/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "serial": "{{default_test_device_serial}}",
+  "instrumentType": "argos"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument created", 201);
+%}
+
+###
+
+# @name: Provision new measuring instrument
+PUT {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/provision/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "devicePublicKey": "{{default_test_device_public_key}}",
+  "systemUserPassword": "system_user_password",
+  "jetsonSerial": "4.4",
+  "jetpackVersion": "32.4.3",
+  "jetsonVersion": "unknown",
+  "operationMode": "mobile"
+}
+
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument provisioned", 200);
+%}
+
+###
+
+
+# @name: Get measuring instrument by serial
+GET {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("New instrument found", 200);
+%}
+
+###
+
+# @name: measuring instruments csv export
+GET {{base_url}}/measuring/measuring-instruments/csv-export/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("CSV download link provided", 200);
+%}
+
+###
+
+# @name: Partial update measuring instrument
+PATCH {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "postpaidEnabled": true,
+  "postpaidRatePerHour": 5
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument updated", 200);
+%}
+
+###
+
+# @name: Create instrument configuration
+POST {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/configurations/argos/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "guiUsername": "datacollecttrafficsystemsgmbh",
+  "guiPassword": "5s8StbtdyC",
+  "guiAdminUsername": "admin",
+  "guiAdminPassword": "NXPF8cLUuM",
+  "guiCustomerName": "DataCollect TrafficSystems GmbH",
+  "guiCustomerDescription": "http://www.datacollect.com",
+  "debugMode": false,
+  "recordVideo": false,
+  "videoQuality": null,
+  "distanceMeasurement": false,
+  "batteryType": 3,
+  "batteryTaHours": 24,
+  "batteryStandbyHours": 72,
+  "batteryCount": 1
+}
+
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Configuration created", 201);
+    client.global.set("configuration_id", response.body.id)
+%}
+
+
+###
+
+# @name: Get instrument configurations
+GET {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/configurations/argos/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Got configurations", 200);
+%}
+
+###
+
+# @name: Get instrument configuration by id
+GET {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/configurations/argos/{{configuration_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("New configuration found", 200);
+%}
+
+###
+
+# @name: Delete instrument configuration
+DELETE {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/configurations/argos/{{configuration_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Configuration deleted", 204);
+    client.global.clear("configuration_id")
+
+%}
+
+###
+
+# @name: Deprovision instrument
+DELETE {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/de-provision/argos/
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument deprovisioned", 204);
+%}
+
+
+###
+
+# @name: Delete measuring instrument
+DELETE {{base_url}}/measuring/measuring-instruments/{{default_test_device_serial}}/
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Instrument deleted", 204);
+%}
+
+###

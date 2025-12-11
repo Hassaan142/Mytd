@@ -1,0 +1,148 @@
+Content-Type: multipart/mixed; boundary="//"
+MIME-Version: 1.0
+
+--//
+Content-Type: text/cloud-config; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename="cloud-config.txt"
+
+#cloud-config
+cloud_final_modules:
+- [scripts-user, once]
+
+--//
+Content-Type: text/x-shellscript; charset="us-ascii"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 7bit
+Content-Disposition: attachment; filename="userdata.txt"
+#!/bin/bash
+sudo rm -f -- var/log/user-data.log
+exec > >(tee /var/log/user-data.log|logger - t user-data -s 2>/dev/console) 2>&1
+sudo rm -f -- tmp/crontab.txt
+yum -y update
+yum -y install docker
+yum -y install git
+yum -y install  crontabs
+sudo timedatectl set-timezone Europe/Berlin
+systemctl enable docker.service
+systemctl start docker.service
+usermod -aG docker $USER
+sudo usermod -a -G docker ec2-user
+systemctl enable crond
+systemctl restart crond
+chkconfig crond on
+echo '59 19 * * *  /usr/sbin/shutdown' >> /tmp/crontab.txt
+sudo -u root bash -c 'crontab /tmp/crontab.txt' >>/tmp/result.txt
+sudo curl -L https://github.com/docker/compose/releases/latest/download/docker-compose-$(uname -s)-$(uname -m) -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+
+# amazon-credential-helper
+# https://aws.amazon.com/blogs/compute/authenticating-amazon-ecr-repositories-for-docker-cli-with-credential-helper/
+amazon-linux-extras enable docker
+yum -y install amazon-ecr-credential-helper
+chmod 666 /var/run/docker.sock
+cd /root
+mkdir .docker
+cd .docker
+sudo rm -f -- /root/.docker/config.json
+/bin/echo "{ \"credsStore\" : \"ecr-login\" }" >> /root/.docker/config.json
+cd /
+
+
+
+AUTOUPDATE=true
+
+function installdep(){
+
+if [ ${PLAT} = "ubuntu" ]; then
+
+  apt-get -y update
+  # Satisfying even ubuntu older versions.
+  apt-get -y install jq awscli ruby2.0 || apt-get -y install jq awscli ruby
+
+
+
+elif [ ${PLAT} = "amz" ]; then
+  yum -y update
+  yum install -y aws-cli ruby jq
+
+fi
+
+}
+
+function platformize(){
+
+#Linux OS detection#
+ if hash lsb_release; then
+   echo "Ubuntu server OS detected"
+   export PLAT="ubuntu"
+
+
+elif hash yum; then
+  echo "Amazon Linux detected"
+  export PLAT="amz"
+
+ else
+   echo "Unsupported release"
+   exit 1
+
+ fi
+}
+
+
+function execute(){
+
+if [ ${PLAT} = "ubuntu" ]; then
+
+  cd /tmp/
+  wget https://aws-codedeploy-${REGION}.s3.amazonaws.com/latest/install
+  chmod +x ./install
+
+  if ./install auto; then
+    echo "Instalation completed"
+      if ! ${AUTOUPDATE}; then
+            echo "Disabling Auto Update"
+            sed -i '/@reboot/d' /etc/cron.d/codedeploy-agent-update
+            chattr +i /etc/cron.d/codedeploy-agent-update
+            rm -f /tmp/install
+      fi
+    exit 0
+  else
+    echo "Instalation script failed, please investigate"
+    rm -f /tmp/install
+    exit 1
+  fi
+
+elif [ ${PLAT} = "amz" ]; then
+
+  cd /tmp/
+  wget https://aws-codedeploy-${REGION}.s3.amazonaws.com/latest/install
+  chmod +x ./install
+
+    if ./install auto; then
+      echo "Instalation completed"
+        if ! ${AUTOUPDATE}; then
+            echo "Disabling auto update"
+            sed -i '/@reboot/d' /etc/cron.d/codedeploy-agent-update
+            chattr +i /etc/cron.d/codedeploy-agent-update
+            rm -f /tmp/install
+        fi
+      exit 0
+    else
+      echo "Instalation script failed, please investigate"
+      rm -f /tmp/install
+      exit 1
+    fi
+
+else
+  echo "Unsupported platform ''${PLAT}''"
+fi
+
+}
+
+platformize
+installdep
+REGION=$(curl -s 169.254.169.254/latest/dynamic/instance-identity/document | jq -r ".region")
+execute
+--//--

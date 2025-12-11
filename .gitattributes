@@ -1,0 +1,23 @@
+*                   text=auto
+
+*.crt               text
+*.csv               text
+*.dockerignore      text
+*.env               text
+*.gitignore         text
+*.git-credentials   text eol=lf
+*.html              text
+*.ico               binary
+*.ini               text
+*.json              text
+*.key               text
+*.md                text
+*.png               binary
+*.py                text
+*.sh                text eol=lf
+*.tar               binary
+*.tmpl              text
+*.txt               text
+*.xml               text
+*.yml               text
+*.zip               binary

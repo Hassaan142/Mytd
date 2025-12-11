@@ -1,0 +1,54 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<div>
+  <h3>
+    Peak hours
+     
+    <span
+      style={
+        Object {
+          "fontSize": "x-small",
+        }
+      }
+    >
+      Motorized traffic only
+    </span>
+  </h3>
+  <table
+    className="ui single line table"
+  >
+    <thead
+      className=""
+    >
+      <tr
+        className=""
+      >
+        <th
+          className=""
+        >
+          Phase
+        </th>
+        <th
+          className=""
+        >
+          Peak hour
+        </th>
+        <th
+          className=""
+        >
+          Amount
+        </th>
+        <th
+          className=""
+        >
+          PHF
+        </th>
+      </tr>
+    </thead>
+    <tbody
+      className=""
+    />
+  </table>
+</div>
+`;

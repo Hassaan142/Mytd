@@ -1,0 +1,30 @@
+{
+    "family": "fargate-mytd2-migrate",
+    "networkMode": "awsvpc",
+    "taskRoleArn": "${ecs_task_execution_role_arn}",
+    "executionRoleArn": "${ecs_task_execution_role_arn}",
+    "containerDefinitions": [
+        {
+            "name": "${service_id}-app",
+            "image": "475614049024.dkr.ecr.eu-central-1.amazonaws.com/mytrafficdata2/app:latest",
+            "essential": true,
+            "command": [
+                "./migrate.sh"
+            ],
+            "environment": [${environment}],
+            "logConfiguration": {
+                "logDriver": "awslogs",
+                "options": {
+                    "awslogs-group": "awslogs-mytrafficdata2-migrate-app",
+                    "awslogs-region": "eu-central-1",
+                    "awslogs-stream-prefix": "mytd2-migrate"
+                }
+            }
+        }
+    ],
+    "requiresCompatibilities": [
+        "FARGATE"
+    ],
+    "cpu": "1024",
+    "memory": "4096"
+}

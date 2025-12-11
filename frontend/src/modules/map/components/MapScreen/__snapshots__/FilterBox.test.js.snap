@@ -1,0 +1,109 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FilterBox component renders correctly 1`] = `
+<DocumentFragment>
+  <div
+    class="ui segment"
+    style="margin-top: 0px; margin-bottom: 0px;"
+  >
+    <div>
+      <div
+        class="ui sixteen column grid"
+      >
+        <div
+          class="eight wide column"
+        >
+          <div>
+            No date range selected
+          </div>
+        </div>
+        <div
+          class="right aligned eight wide column"
+        >
+          <button
+            class="ui mini basic button"
+          >
+            Select date range
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ui right aligned container"
+      style="margin-top: 20px;"
+    >
+      <div
+        aria-expanded="false"
+        class="ui search selection dropdown"
+        data-testid="list-organization"
+        name="organization filter"
+        role="combobox"
+      >
+        <input
+          aria-autocomplete="list"
+          autocomplete="off"
+          class="search"
+          tabindex="0"
+          type="text"
+          value=""
+        />
+        <div
+          aria-atomic="true"
+          aria-live="polite"
+          class="divider text"
+          role="alert"
+        >
+          Organization 1
+        </div>
+        <i
+          aria-hidden="true"
+          class="dropdown icon clear"
+        />
+        <div
+          class="menu transition"
+          role="listbox"
+        >
+          <div
+            aria-checked="true"
+            aria-selected="true"
+            class="active selected item"
+            role="option"
+            style="pointer-events: all;"
+          >
+            <span
+              class="text"
+            >
+              Organization 1
+            </span>
+          </div>
+          <div
+            aria-checked="false"
+            aria-selected="false"
+            class="item"
+            role="option"
+            style="pointer-events: all;"
+          >
+            <span
+              class="text"
+            >
+              Organization 2
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="ui segment"
+    style="margin-top: 0px;"
+  >
+    <div>
+      <div
+        class="ui small header"
+      >
+        Marked measurements
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

@@ -1,0 +1,122 @@
+# @name: List argos releases
+GET {{base_url}}/system/argos-releases/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customers listed", 200);
+%}
+
+###
+
+# @name: List system patches
+GET {{base_url}}/system/patches/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("Customers listed", 200);
+%}
+
+###
+
+# @name: Create system patch
+POST {{base_url}}/system/patches/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "level": 1,
+  "instrument_type": "argos",
+  "version_expr": ">9.9.0",
+  "description": "Api Test Patch"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch created", 201);
+    client.global.set("test_patch_id", response.body.id)
+%}
+
+###
+
+# @name: Get system patch by id
+GET {{base_url}}/system/patches/{{test_patch_id}}/
+Accept: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch retrieved", 200);
+%}
+
+###
+
+# @name: Update system patch
+PUT {{base_url}}/system/patches/{{test_patch_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "level": 3,
+  "instrument_type": "argos",
+  "version_expr": ">9.9.0",
+  "description": "Api Test Patch"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch updated", 200);
+%}
+
+###
+
+# @name: Partially update system patch
+PATCH {{base_url}}/system/patches/{{test_patch_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "description": "Api test patch updated description"
+}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch updated partially", 200);
+%}
+
+###
+
+# @name: Allocate system patch to instruments
+POST {{base_url}}/system/patches/{{test_patch_id}}/allocate/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch allocated successfully", 204);
+%}
+
+###
+
+# @name: Allocate system patch to instruments
+DELETE {{base_url}}/system/patches/{{test_patch_id}}/
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+> {%
+    import {testStatus} from "./test_functions";
+
+    testStatus("System patch deleted", 204);
+%}
+
+###

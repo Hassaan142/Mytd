@@ -1,0 +1,422 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArgosMeasurementScreenContent renders measurement screen content 1`] = `
+<DocumentFragment>
+  <div
+    class="sc-fqkwJk gHqDbX argosMeasurementScreenContent"
+  >
+    <div
+      class="ui header"
+    />
+    <div
+      class="ui header"
+    >
+      <div
+        class="ui basic buttons"
+      >
+        <button
+          class="ui basic button"
+        >
+          <i
+            aria-hidden="true"
+            class="arrow left icon"
+          />
+          Back to the map
+        </button>
+        <button
+          class="ui basic button"
+        >
+          <i
+            aria-hidden="true"
+            class="edit icon"
+          />
+          Edit
+        </button>
+        <button
+          class="ui basic button"
+        >
+          <i
+            aria-hidden="true"
+            class="map icon"
+          />
+          Measuring site
+        </button>
+        <button
+          class="ui basic button"
+        >
+          <i
+            aria-hidden="true"
+            class="file pdf outline icon"
+          />
+          Create report
+        </button>
+        <div
+          aria-busy="false"
+          aria-disabled="false"
+          aria-expanded="false"
+          class="ui button labeled simple dropdown icon button basic"
+          role="listbox"
+          tabindex="0"
+        >
+          <div
+            aria-atomic="true"
+            aria-live="polite"
+            class="divider text"
+            role="alert"
+          >
+            CSV Report
+          </div>
+          <i
+            aria-hidden="true"
+            class="file outline icon"
+          />
+          <div
+            class="menu transition"
+          >
+            <div
+              class="item"
+              role="option"
+            >
+              <i
+                aria-hidden="true"
+                class="file outline icon"
+              />
+              <span
+                class="text"
+              >
+                Default
+              </span>
+            </div>
+            <div
+              class="item"
+              role="option"
+            >
+              <i
+                aria-hidden="true"
+                class="file outline icon"
+              />
+              <span
+                class="text"
+              >
+                Default + intermediate stations
+              </span>
+            </div>
+            <div
+              class="item"
+              role="option"
+            >
+              <i
+                aria-hidden="true"
+                class="file alternate outline icon"
+              />
+              <span
+                class="text"
+              >
+                Default + Meta / VZA Web
+              </span>
+            </div>
+            <div
+              class="item"
+              role="option"
+            >
+              <i
+                aria-hidden="true"
+                class="file excel outline icon"
+              />
+              <span
+                class="text"
+              >
+                Excel
+              </span>
+            </div>
+            <div
+              class="item"
+              role="option"
+            >
+              <i
+                aria-hidden="true"
+                class="file alternate outline icon"
+              />
+              <span
+                class="text"
+              >
+                LISA+
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class=""
+    >
+      <div />
+      <div
+        class="ui sticky"
+      >
+        <div
+          class="ui segment"
+          style="margin-bottom: 8px;"
+        >
+          <div
+            class="sc-aYaIB kriAJR"
+          >
+            <div
+              class="ui active inline loader"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      class="ui sixteen column grid"
+    >
+      <div
+        class="five wide column"
+        style="min-width: 220px;"
+      >
+        <table
+          class="ui table"
+          style="margin-bottom: 8px;"
+        >
+          <tbody
+            class=""
+          >
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Measuring site
+              </td>
+              <td
+                class=""
+              >
+                <strong />
+              </td>
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Address
+              </td>
+              <td
+                class=""
+              >
+                not available
+              </td>
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Start date
+              </td>
+              <td
+                class=""
+              />
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                End date
+              </td>
+              <td
+                class=""
+              />
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Device
+              </td>
+              <td
+                class=""
+              >
+                 (undefined)
+              </td>
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Coordinates
+              </td>
+              <td
+                class=""
+              >
+                not available
+              </td>
+            </tr>
+            <tr
+              class=""
+            >
+              <td
+                class=""
+              >
+                Remark
+              </td>
+              <td
+                class=""
+              >
+                -
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div
+          style="margin-top: 16px;"
+        >
+          <div>
+            <div
+              class="ui attached tabular menu"
+            >
+              <a
+                class="active item"
+              >
+                Selection
+              </a>
+              <a
+                class="item"
+              >
+                Map
+              </a>
+              <a
+                class="item"
+              >
+                Image
+              </a>
+            </div>
+            <div
+              class="ui bottom attached segment active tab"
+            >
+              <h3
+                style="margin-left: 8px;"
+              >
+                Selected timeframe
+              </h3>
+              <div
+                class="sc-aYaIB kriAJR"
+              >
+                <div
+                  class="ui active inline loader"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="eleven wide column"
+      >
+        <div
+          class="ui segment"
+        >
+          <div
+            class="sc-aYaIB kriAJR"
+          >
+            <div
+              class="ui active inline loader"
+            />
+          </div>
+          <div
+            class="sc-aYaIB kriAJR"
+          >
+            <div
+              class="ui active inline loader"
+            />
+          </div>
+        </div>
+        <div
+          class="ui grid chartsGrid"
+        >
+          <div
+            class="two column row"
+          >
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            >
+              <div
+                class="ui segment chartSegment"
+              >
+                <div
+                  class="sc-aYaIB kriAJR"
+                >
+                  <div
+                    class="ui active inline loader"
+                  />
+                </div>
+              </div>
+            </div>
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            >
+              <div
+                class="ui segment chartSegment"
+              >
+                <div
+                  class="sc-aYaIB hbzOmg"
+                  height="350px"
+                >
+                  <div
+                    class="ui active inline loader"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="two column row"
+          >
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            />
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            />
+          </div>
+          <div
+            class="two column row"
+          >
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            />
+            <div
+              class="eight wide computer sixteen wide tablet column"
+            />
+          </div>
+          <div
+            class="sixteen wide computer sixteen wide tablet column"
+          >
+            <div
+              class="ui segment"
+            >
+              <div
+                class="sc-aYaIB kriAJR"
+              >
+                <div
+                  class="ui active inline loader"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

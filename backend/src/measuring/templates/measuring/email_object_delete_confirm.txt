@@ -1,0 +1,9 @@
+{% load i18n %}
+
+{% blocktrans %}
+{{ object_name }} `{{ name }}` and all related data has been deleted successfully.
+{% endblocktrans %}
+
+{% trans "Thanks for using our site!" %}
+
+{% blocktrans %}The {{ site_name }} team{% endblocktrans %}

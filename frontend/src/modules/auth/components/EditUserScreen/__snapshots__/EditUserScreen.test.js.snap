@@ -1,0 +1,135 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders correctly 1`] = `
+<DocumentFragment>
+  <div
+    class="ui basic segment"
+  >
+    <div>
+      <div
+        class="ui attached tabular menu"
+      >
+        <a
+          class="active item"
+        >
+          Base properties
+        </a>
+        <a
+          class="item"
+        >
+          Configuration
+        </a>
+      </div>
+      <div
+        class="ui bottom attached segment active tab"
+      >
+        <div
+          class="ui basic segment"
+        >
+          <div
+            style="margin-bottom: 24px;"
+          >
+            <div
+              class="ui header"
+              style="margin-bottom: 4px;"
+            >
+              <div
+                class="ui tiny active inline loader"
+              />
+            </div>
+            User
+          </div>
+          <form
+            class="ui form"
+          >
+            <div
+              class="inline fields"
+            >
+              <label
+                for="firstName"
+                style="user-select: none; min-width: 150px;"
+              >
+                First name
+              </label>
+              <div
+                class="ui disabled input"
+                style="min-width: 500px;"
+              >
+                <input
+                  autocomplete="none"
+                  disabled=""
+                  name="firstName"
+                  tabindex="-1"
+                  type="text"
+                  value=""
+                />
+              </div>
+              <i
+                aria-hidden="true"
+                class="star icon"
+                style="margin-left: 8px;"
+              />
+            </div>
+            <div
+              class="inline fields"
+            >
+              <label
+                for="lastName"
+                style="user-select: none; min-width: 150px;"
+              >
+                Last name
+              </label>
+              <div
+                class="ui disabled input"
+                style="min-width: 500px;"
+              >
+                <input
+                  autocomplete="none"
+                  disabled=""
+                  name="lastName"
+                  tabindex="-1"
+                  type="text"
+                  value=""
+                />
+              </div>
+              <i
+                aria-hidden="true"
+                class="star icon"
+                style="margin-left: 8px;"
+              />
+            </div>
+            <div
+              class="ui divider"
+            />
+            <div
+              class="field"
+            >
+              <button
+                class="ui basic icon loading positive disabled left labeled button"
+                disabled=""
+                tabindex="-1"
+                type="submit"
+              >
+                <i
+                  aria-hidden="true"
+                  class="checkmark icon"
+                />
+                Save
+              </button>
+              <button
+                class="ui basic icon left labeled button"
+              >
+                <i
+                  aria-hidden="true"
+                  class="lock icon"
+                />
+                Change password
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
